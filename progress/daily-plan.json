@@ -4,7 +4,7 @@
   "course": "IS6400",
   "as_of": "2026-12-01",
   "timezone": "Asia/Shanghai",
-  "source_revision": "cd82483bbca8b6edffc664b344fe043fe380bd9aef3f878380bccce3d2229544",
+  "source_revision": "67406d8edda6ef94b2d7df3d3b417704306e4adbd07fa77af651db0d1fefef38",
   "repository_url": "https://github.com/CercaTrovato/olist-repurchase-analysis",
   "stale": false,
   "scheduling_policy": {
@@ -50,6 +50,23 @@
       "date_state": "past_due_unverified"
     },
     {
+      "id": "write-role-06",
+      "title": "6号LI Binxiong报告子节与素材首稿（建议）",
+      "owner": "6号 · LI Binxiong",
+      "status": "needs_review",
+      "personal_action": "本人核阅6号内容，采用已核五岗素材和必要修补统一合稿；合并引用/自动编号与图表、补学号并核Canvas最新要求，组织实际全组通读。",
+      "readiness": "ready",
+      "target": {
+        "value": "2026-11-30T22:00:00+08:00",
+        "precision": "datetime",
+        "basis": "proposed"
+      },
+      "blocked_by": [],
+      "estimated_minutes": null,
+      "observed_on": "2026-12-01",
+      "date_state": "past_due_unverified"
+    },
+    {
       "id": "date-slides-target",
       "title": "补存已提交 Slides 的独立回执（不重交）",
       "owner": "本人或实际提交人提供记录",
@@ -68,10 +85,10 @@
     },
     {
       "id": "delivery",
-      "title": "五岗初稿已收，报告进入合稿准备",
+      "title": "六岗草稿已备，完整报告统一融合",
       "owner": "全组；本人负责统筹",
       "status": "in_progress",
-      "personal_action": "采用已核1–5号素材和局部修补，补齐本人6号部分后统一合稿；完成引用支持、自动编号/图表排版，再请全组实际通读。",
+      "personal_action": "本人核阅6号内容，采用已核五岗素材和必要修补统一合稿；合并引用/自动编号与图表、补学号并核Canvas最新要求，组织实际全组通读。",
       "readiness": "ready",
       "target": {
         "value": null,
@@ -102,10 +119,10 @@
     },
     {
       "id": "my-delivery",
-      "title": "本人下一步：补6号并统一合稿",
+      "title": "本人下一步：核6号并统一合稿",
       "owner": "本人 · 统筹",
       "status": "in_progress",
-      "personal_action": "采用已核1–5号素材和局部修补，补齐本人6号部分后统一合稿；完成引用支持、自动编号/图表排版，再请全组实际通读。",
+      "personal_action": "本人核阅6号内容，采用已核五岗素材和必要修补统一合稿；合并引用/自动编号与图表、补学号并核Canvas最新要求，组织实际全组通读。",
       "readiness": "ready",
       "target": {
         "value": null,
@@ -116,23 +133,6 @@
       "estimated_minutes": null,
       "observed_on": "2026-11-27",
       "date_state": "unscheduled"
-    },
-    {
-      "id": "write-role-06",
-      "title": "6号LI Binxiong报告子节与素材首稿（建议）",
-      "owner": "6号 · LI Binxiong",
-      "status": "planned",
-      "personal_action": "按6号卡写业务/扩展/合稿材料。",
-      "readiness": "verify",
-      "target": {
-        "value": "2026-11-30T22:00:00+08:00",
-        "precision": "datetime",
-        "basis": "proposed"
-      },
-      "blocked_by": [],
-      "estimated_minutes": null,
-      "observed_on": "2026-11-27",
-      "date_state": "past_due_unverified"
     },
     {
       "id": "date-report-full-read",

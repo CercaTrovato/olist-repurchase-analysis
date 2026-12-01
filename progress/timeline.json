@@ -4,9 +4,9 @@
   "course": "IS6400",
   "timezone": "Asia/Shanghai",
   "as_of": "2026-12-01",
-  "basis_revision": "3119988685568513b832535d54cb7690b0743dd4f23583e3c51ce2d1d5ce1575",
+  "basis_revision": "e8916ca3751e11cec20e0c8544110740a41617c3073c657e9f7cc7930c8a604b",
   "repository_url": "https://github.com/CercaTrovato/olist-repurchase-analysis",
-  "summary": "12/1本人提供1–5号报告初稿6附件，已精确归档并核读5份不同Word/22页。1/4号主体可用；2号漏式可从MD恢复；3号同人数表述/CV变体标签、5号CV正例与容量方向等需修，已备英文辅助修订和完整表。收件与修订不冒称成员重交确认；6号部分、合稿/引用绑定/全组通读和正式提交仍待。",
+  "summary": "按本人已认可模板完成6号英文初稿：摘要244词、正文979词，8页独立组件，含2矢量图/2表/3式/5引用，自动交叉引用和BibTeX已编译核阅，独立风险抽检通过。六岗主要子节现齐，整份报告仍待统一合稿/引用支持/本人及全组通读。封面学号待核；本轮Canvas侧栏停登录页，最新增量未核，不标可提交。",
   "date_policy": "日期建议不等于承诺；未知实际开始、完成日期与工时保留 null。",
   "items": [
     {
@@ -709,15 +709,15 @@
     },
     {
       "id": "delivery",
-      "title": "五岗初稿已收，报告进入合稿准备",
+      "title": "六岗草稿已备，完整报告统一融合",
       "status": "in_progress",
       "owner": "全组；本人负责统筹",
       "owner_role": "team",
       "scope": "team",
-      "summary": "12/1本人提供1–5号报告初稿6附件，已精确归档并核读5份不同Word/22页。1/4号主体可用；2号漏式可从MD恢复；3号同人数表述/CV变体标签、5号CV正例与容量方向等需修，已备英文辅助修订和完整表。收件与修订不冒称成员重交确认；6号部分、合稿/引用绑定/全组通读和正式提交仍待。",
+      "summary": "按本人已认可模板完成6号英文初稿：摘要244词、正文979词，8页独立组件，含2矢量图/2表/3式/5引用，自动交叉引用和BibTeX已编译核阅，独立风险抽检通过。六岗主要子节现齐，整份报告仍待统一合稿/引用支持/本人及全组通读。封面学号待核；本轮Canvas侧栏停登录页，最新增量未核，不标可提交。",
       "deliverable": "按同一版结论交 Slides、讲稿与报告，再核排练和提交回执。",
-      "next_action": "采用已核1–5号素材和局部修补，补齐本人6号部分后统一合稿；完成引用支持、自动编号/图表排版，再请全组实际通读。",
-      "my_next_action": "采用已核1–5号素材和局部修补，补齐本人6号部分后统一合稿；完成引用支持、自动编号/图表排版，再请全组实际通读。",
+      "next_action": "本人核阅6号内容，采用已核五岗素材和必要修补统一合稿；合并引用/自动编号与图表、补学号并核Canvas最新要求，组织实际全组通读。",
+      "my_next_action": "本人核阅6号内容，采用已核五岗素材和必要修补统一合稿；合并引用/自动编号与图表、补学号并核Canvas最新要求，组织实际全组通读。",
       "depends_on": [
         "ppt-a-first-draft-review",
         "date-slides"
@@ -925,15 +925,15 @@
     },
     {
       "id": "my-delivery",
-      "title": "本人下一步：补6号并统一合稿",
+      "title": "本人下一步：核6号并统一合稿",
       "status": "in_progress",
       "owner": "本人 · 统筹",
       "owner_role": "me",
       "scope": "team",
-      "summary": "12/1本人提供1–5号报告初稿6附件，已精确归档并核读5份不同Word/22页。1/4号主体可用；2号漏式可从MD恢复；3号同人数表述/CV变体标签、5号CV正例与容量方向等需修，已备英文辅助修订和完整表。收件与修订不冒称成员重交确认；6号部分、合稿/引用绑定/全组通读和正式提交仍待。",
+      "summary": "按本人已认可模板完成6号英文初稿：摘要244词、正文979词，8页独立组件，含2矢量图/2表/3式/5引用，自动交叉引用和BibTeX已编译核阅，独立风险抽检通过。六岗主要子节现齐，整份报告仍待统一合稿/引用支持/本人及全组通读。封面学号待核；本轮Canvas侧栏停登录页，最新增量未核，不标可提交。",
       "deliverable": "完成核对或交接，并将实际答复更新回任务记录。",
-      "next_action": "采用已核1–5号素材和局部修补，补齐本人6号部分后统一合稿；完成引用支持、自动编号/图表排版，再请全组实际通读。",
-      "my_next_action": "采用已核1–5号素材和局部修补，补齐本人6号部分后统一合稿；完成引用支持、自动编号/图表排版，再请全组实际通读。",
+      "next_action": "本人核阅6号内容，采用已核五岗素材和必要修补统一合稿；合并引用/自动编号与图表、补学号并核Canvas最新要求，组织实际全组通读。",
+      "my_next_action": "本人核阅6号内容，采用已核五岗素材和必要修补统一合稿；合并引用/自动编号与图表、补学号并核Canvas最新要求，组织实际全组通读。",
       "depends_on": [],
       "dependency_gates": [],
       "acceptance": [
@@ -1943,9 +1943,9 @@
       "owner": "全组；提交代表待确认",
       "owner_role": "team",
       "scope": "team",
-      "summary": "1–5号实际初稿已观察收到，6号部分未齐；11/30旧内部建议不当迟交裁定。",
+      "summary": "六岗主要子节初稿现齐，2/3/5号修补和6号本人核阅待统一合稿；不是完整报告定稿。",
       "deliverable": "交完整报告段落与复跑入口（建议）",
-      "next_action": "采用已核1–5号素材和局部修补，补齐本人6号部分后统一合稿；完成引用支持、自动编号/图表排版，再请全组实际通读。",
+      "next_action": "本人核阅6号内容，采用已核五岗素材和必要修补统一合稿；合并引用/自动编号与图表、补学号并核Canvas最新要求，组织实际全组通读。",
       "my_next_action": null,
       "depends_on": [
         "report-writing-release-20261127"
@@ -4426,22 +4426,38 @@
     {
       "id": "write-role-06",
       "title": "6号LI Binxiong报告子节与素材首稿（建议）",
-      "status": "planned",
+      "status": "needs_review",
       "owner": "6号 · LI Binxiong",
       "owner_role": "me",
       "scope": "team",
-      "summary": "按role-06岗位卡写指定英文子节，交可编辑图表/公式/底数据与引用；承接待本人发群后反馈。",
+      "summary": "按本人已认可模板完成6号英文初稿：摘要244词、正文979词，8页独立组件，含2矢量图/2表/3式/5引用，自动交叉引用和BibTeX已编译核阅，独立风险抽检通过。六岗主要子节现齐，整份报告仍待统一合稿/引用支持/本人及全组通读。封面学号待核；本轮Canvas侧栏停登录页，最新增量未核，不标可提交。",
       "deliverable": "Word/Markdown英文稿、图表/公式/底数据/图源/引用及未决问题。",
-      "next_action": "阅读岗位卡role-06，向本人回报承接和时间，再按卡交首稿。",
-      "my_next_action": "按6号卡写业务/扩展/合稿材料。",
+      "next_action": "本人核阅6号内容，采用已核五岗素材和必要修补统一合稿；合并引用/自动编号与图表、补学号并核Canvas最新要求，组织实际全组通读。",
+      "my_next_action": "本人核阅6号内容，采用已核五岗素材和必要修补统一合稿；合并引用/自动编号与图表、补学号并核Canvas最新要求，组织实际全组通读。",
       "depends_on": [
         "report-writing-release-20261127"
       ],
       "dependency_gates": [],
       "acceptance": [
         {
-          "id": "received",
-          "label": "实际收到完整英文素材包",
+          "id": "produced",
+          "label": "实际英文组件及素材已制作",
+          "status": "pass",
+          "evidence": [
+            "role06-draft-20261201"
+          ]
+        },
+        {
+          "id": "review",
+          "label": "独立风险样本已核",
+          "status": "pass",
+          "evidence": [
+            "role06-review-20261201"
+          ]
+        },
+        {
+          "id": "user",
+          "label": "本人核正文与确认合入",
           "status": "unknown"
         }
       ],
@@ -4452,13 +4468,13 @@
       },
       "started_on": null,
       "completed_on": null,
-      "observed_on": "2026-11-27",
+      "observed_on": "2026-12-01",
       "estimated_minutes": null,
       "state_basis": "沿用原截止记录；内部节点为建议，日期已过不自动标迟交。",
       "evidence": [
         {
-          "label": "6号岗位卡",
-          "url": "https://github.com/CercaTrovato/olist-repurchase-analysis/blob/main/docs/team/report-writing-20261127/roles/role-06.md"
+          "label": "6号稿",
+          "url": "https://github.com/CercaTrovato/olist-repurchase-analysis/blob/main/research/role06-report-20261201/README.md"
         }
       ],
       "history": [
@@ -4466,6 +4482,12 @@
           "observed_on": "2026-11-27",
           "status": "planned",
           "note": "写作安排已拟，成员承接和内部日期待实际确认。"
+        },
+        {
+          "observed_on": "2026-12-01",
+          "status": "needs_review",
+          "note": "组件制作/机器核对/独立样本已完成，本人核阅未发生。",
+          "previous_status": "planned"
         }
       ],
       "milestone_kind": "internal"
@@ -4519,7 +4541,57 @@
           "note": "本环节完成，不代表完整报告或成员修订认可。"
         }
       ]
+    },
+    {
+      "id": "role06-draft-20261201",
+      "title": "6号报告组件制作与抽检已完成",
+      "status": "done",
+      "owner": "本人统一处理（Codex辅助）",
+      "owner_role": "me",
+      "scope": "supporting",
+      "summary": "按本人已认可模板完成6号英文初稿：摘要244词、正文979词，8页独立组件，含2矢量图/2表/3式/5引用，自动交叉引用和BibTeX已编译核阅，独立风险抽检通过。六岗主要子节现齐，整份报告仍待统一合稿/引用支持/本人及全组通读。封面学号待核；本轮Canvas侧栏停登录页，最新增量未核，不标可提交。",
+      "deliverable": "英文稿、8页PDF、2图2表3式、BibTeX及可编辑源/数据。",
+      "next_action": "本人核阅6号内容，采用已核五岗素材和必要修补统一合稿；合并引用/自动编号与图表、补学号并核Canvas最新要求，组织实际全组通读。",
+      "my_next_action": null,
+      "depends_on": [
+        "report-intake-20261201"
+      ],
+      "dependency_gates": [],
+      "acceptance": [
+        {
+          "id": "made",
+          "label": "组件已制作并回源/独立样本核查",
+          "status": "pass",
+          "evidence": [
+            "role06-draft-20261201",
+            "role06-review-20261201"
+          ]
+        }
+      ],
+      "target": {
+        "value": null,
+        "precision": "unknown",
+        "basis": "unknown"
+      },
+      "started_on": "2026-12-01",
+      "completed_on": "2026-12-01",
+      "observed_on": "2026-12-01",
+      "estimated_minutes": null,
+      "state_basis": "本环节只验收制作与发布准备，不推定成员承接/正文/正式提交。",
+      "evidence": [
+        {
+          "label": "6号组件",
+          "url": "https://github.com/CercaTrovato/olist-repurchase-analysis/blob/main/research/role06-report-20261201/README.md"
+        }
+      ],
+      "history": [
+        {
+          "observed_on": "2026-12-01",
+          "status": "done",
+          "note": "只完成制作与抽检，不推定本人已核正文或整稿可提交。"
+        }
+      ]
     }
   ],
-  "basis_management_revision": "7c3a9b382220e8d256b1bdee9d8ae35740a53635f931a810eba57164b57fe005"
+  "basis_management_revision": "978f8896d1fb2605fd82bc0de8b955d5c61ec4de60ae743622e05ce7eb4580b0"
 }

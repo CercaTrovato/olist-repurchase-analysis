@@ -7,20 +7,20 @@
   "board_scope": "active",
   "group": "Six Sigma",
   "my_role": "业务目标与项目统筹（6 号）",
-  "summary": "12/1本人提供1–5号报告初稿6附件，已精确归档并核读5份不同Word/22页。1/4号主体可用；2号漏式可从MD恢复；3号同人数表述/CV变体标签、5号CV正例与容量方向等需修，已备英文辅助修订和完整表。收件与修订不冒称成员重交确认；6号部分、合稿/引用绑定/全组通读和正式提交仍待。",
-  "stage": "五岗报告初稿已收｜定向核验与合稿修补已备",
-  "updated_at": "2026-12-01T11:00:56+08:00",
+  "summary": "按本人已认可模板完成6号英文初稿：摘要244词、正文979词，8页独立组件，含2矢量图/2表/3式/5引用，自动交叉引用和BibTeX已编译核阅，独立风险抽检通过。六岗主要子节现齐，整份报告仍待统一合稿/引用支持/本人及全组通读。封面学号待核；本轮Canvas侧栏停登录页，最新增量未核，不标可提交。",
+  "stage": "6号英文稿已备｜六岗素材进入统一合稿",
+  "updated_at": "2026-12-01T11:59:10+08:00",
   "reviewed_at": "2026-12-01",
   "progress_as_of": "2026-12-01",
   "task_scope_complete": false,
   "next_action": {
-    "title": "采用已核1–5号素材和局部修补，补齐本人6号部分后统一合稿；完成引用支持、自动编号/图表排版，再请全组实际通读。",
-    "owner": "本人统筹合稿；3/5号提供实际引用支持与针对反馈",
+    "title": "本人核阅6号内容，采用已核五岗素材和必要修补统一合稿；合并引用/自动编号与图表、补学号并核Canvas最新要求，组织实际全组通读。",
+    "owner": "本人统筹合稿与核阅",
     "basis": "proposed"
   },
   "blockers": [
-    "完整报告尚未合成：6号部分、引用支持绑定、统一图文和全组通读仍待。",
-    "3/5号原稿存在已定位事实/标签问题，合稿使用本轮修订，不原样拼接；成员尚未确认修订。"
+    "整份报告尚未统一合稿：引用支持、图表/公式自动编号、去重复、20–25页与实际全组通读未完成。",
+    "封面其他组员学号未核齐；Canvas当前需登录，最新格式/通知未在本轮回读。"
   ],
   "tasks": [
     {
@@ -148,7 +148,7 @@
       "title": "最终报告与复现核验",
       "status": "in_progress",
       "owner": "全组",
-      "note": "已收到1–5号初稿并备合稿修订；6号与完整合稿尚未完成，不是正式定稿/提交。",
+      "note": "1–5号已核收，6号本轮已写工作稿并独立抽样核；主要子节齐，完整报告尚未融合/全组通读/提交。",
       "evidence": [
         "local-team-guide",
         "report-page",
@@ -162,7 +162,9 @@
         "writing-start-20261127",
         "writing-roles-20261127",
         "report-intake-20261201",
-        "report-intake-findings-20261201"
+        "report-intake-findings-20261201",
+        "role06-draft-20261201",
+        "role06-pdf-20261201"
       ]
     },
     {
@@ -1694,6 +1696,38 @@
       "locator": "https://github.com/CercaTrovato/olist-repurchase-analysis/blob/main/research/report-intake-20261201/review/independent-review.md",
       "observed_at": "2026-12-01",
       "sha256": "265ab90bf5b6c7520ddbb137f6372ad1a5673cc6d9ad1217c32715aaee5013bf"
+    },
+    {
+      "id": "role06-draft-20261201",
+      "kind": "web",
+      "label": "6号英文初稿与素材",
+      "locator": "https://github.com/CercaTrovato/olist-repurchase-analysis/blob/main/research/role06-report-20261201/README.md",
+      "observed_at": "2026-12-01",
+      "sha256": "3c553a94cb07baa853ec87f29ce5e151c95b3c79c92330d5bc9d62d77dae690a"
+    },
+    {
+      "id": "role06-pdf-20261201",
+      "kind": "web",
+      "label": "6号已排版工作稿8页",
+      "locator": "https://github.com/CercaTrovato/olist-repurchase-analysis/blob/main/research/role06-report-20261201/Role06_Report_Draft.pdf",
+      "observed_at": "2026-12-01",
+      "sha256": "f4f9711c605f25d05ddf261a990eb8f3560744207c032fc71d11bf9a6a630a4c"
+    },
+    {
+      "id": "role06-protocol-20261201",
+      "kind": "web",
+      "label": "独立概率金额扩展协议",
+      "locator": "https://github.com/CercaTrovato/olist-repurchase-analysis/blob/main/research/role06-report-20261201/data/protocol.json",
+      "observed_at": "2026-12-01",
+      "sha256": "14fe3562ff2887ef4c22e52c5b0db73598dbd090d13ee80202b270d414351383"
+    },
+    {
+      "id": "role06-review-20261201",
+      "kind": "web",
+      "label": "6号定向独立抽检",
+      "locator": "https://github.com/CercaTrovato/olist-repurchase-analysis/blob/main/research/role06-report-20261201/review/independent-review.md",
+      "observed_at": "2026-12-01",
+      "sha256": "6601529c778571a2c10867917e8a246c1fa6d23d661007153a8314cac194877e"
     }
   ]
 }

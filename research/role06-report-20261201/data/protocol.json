@@ -1,0 +1,61 @@
+{
+  "Jan_single": {
+    "fit_customers": 16928,
+    "fit_events": 169,
+    "cal_customers": 4232,
+    "cal_events": 42,
+    "eval_customers": 29368,
+    "eval_events": 230,
+    "data_source": "extension-cell-support.csv",
+    "training_snapshot": "2017-10-01",
+    "evaluation_snapshot": "2018-01-01"
+  },
+  "probability_models": {
+    "LR": {
+      "base_features": 8,
+      "numeric_features": 7,
+      "state": "fit-only one-hot",
+      "C": 1,
+      "penalty": "L2",
+      "max_iter": 5000,
+      "tol": 1e-10,
+      "solver": "lbfgs",
+      "weights": [
+        "None",
+        "balanced"
+      ]
+    },
+    "native_CatBoost": {
+      "input_fields": 141,
+      "iterations": 300,
+      "depth": 3,
+      "learning_rate": 0.03,
+      "l2_leaf_reg": 10,
+      "seeds": [
+        2026,
+        2027,
+        2028
+      ],
+      "use_best_model": false,
+      "aggregation": "mean of separately calibrated seed probabilities"
+    }
+  },
+  "amount_model": {
+    "features": [
+      "F",
+      "M",
+      "average_order_value",
+      "max_order_value"
+    ],
+    "model": "GammaRegressor",
+    "alpha": 1,
+    "max_iter": 2000,
+    "tol": 1e-08,
+    "link": "log",
+    "fit_rows": "positive fit customers only",
+    "numeric_transform": "fit-only log1p and StandardScaler",
+    "target_scale": "mean positive fit G",
+    "cap": "maximum positive fit G"
+  },
+  "numerical_note": "Stored LR objective-change stop; requested gradient tolerance not met; no new fit performed for writing."
+}

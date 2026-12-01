@@ -1,0 +1,64 @@
+"""Frozen value layer. Read data/probability READY manifests; never load April.
+All individual rows and fitted objects remain under value/private/.
+"""
+from pathlib import Path
+import argparse, hashlib, json, math, warnings
+import numpy as np
+import pandas as pd
+from sklearn.preprocessing import StandardScaler
+from sklearn.linear_model import GammaRegressor
+import joblib
+
+ROOT=Path(__file__).resolve().parent.parent
+OUT=ROOT/'value'
+KEY=['customer_unique_id','snapshot_date']
+DATES=['2017-11-01','2017-12-01','2018-01-01']
+FEATURES=['F','M','average_order_value','max_order_value']
+PKEYS=['p_wlr','p_ulr','p_catboost']
+RULES=['p','repeat_Fminus1_M','purchase_F_M','historical_M','historical_AOV','expected_G']
+CAPS=[.01,.02,.05,.10,.20,.50,1.0]
+
+def sha(path): return hashlib.sha256(Path(path).read_bytes()).hexdigest()
+def write_json(path,obj):
+    path.parent.mkdir(parents=True,exist_ok=True)
+    path.write_text(json.dumps(obj,ensure_ascii=False,indent=2,allow_nan=False),encoding='utf-8')
+def read_csv(path): return pd.read_csv(path,dtype={k:str for k in KEY},float_precision='round_trip')
+def rank_order(score,frame):
+    assert np.isfinite(score).all()
+    return np.lexsort((frame[KEY[1]].to_numpy(),frame[KEY[0]].to_numpy(),-np.asarray(score)))
+def score_hash(frame,score):
+    z=frame[KEY].copy(); z['score']=score
+    return hashlib.sha256(z.to_csv(index=False,float_format='%.17g',lineterminator='\n').encode()).hexdigest()
+def rank_values(order):
+    a=np.empty(len(order),dtype=int); a[order]=np.arange(1,len(order)+1); return a
+
+def fit_amount(train,ev,private):
+    pos=train.loc[train.future_gmv>0].copy()
+    assert len(pos)>0
+    g=pos.future_gmv.to_numpy(float); mean=float(g.mean()); maximum=float(g.max())
+    info={'fit_rows':len(train),'fit_unique_customers':int(train.customer_unique_id.nunique()),
+          'positive_rows':len(pos),'positive_unique_customers':int(pos.customer_unique_id.nunique()),
+          'positive_G_mean':mean,'positive_G_max':maximum,'features':FEATURES,
+          'equal_weight_unit':'snapshot customer prediction opportunity; repeated source orders are not independent new transactions',
+          'config':{'alpha':1,'max_iter':2000,'tol':1e-8},'fallback':False}
+    try:
+        x=pos[FEATURES].to_numpy(float); e=ev[FEATURES].to_numpy(float)
+        assert np.isfinite(x).all() and np.isfinite(e).all() and (x>=0).all() and (e>=0).all()
+        scaler=StandardScaler().fit(np.log1p(x))
+        model=GammaRegressor(alpha=1,max_iter=2000,tol=1e-8)
+        with warnings.catch_warnings(record=True) as caught:
+            warnings.simplefilter('always'); model.fit(scaler.transform(np.log1p(x)),g/mean)
+            uncapped=model.predict(scaler.transform(np.log1p(e)))*mean
+        info['warnings']=[str(w.message) for w in caught]
+        info['n_iter']=int(model.n_iter_)
+        if not np.isfinite(uncapped).all(): raise ValueError('non-finite Gamma predictions')
+        joblib.dump({'scaler':scaler,'model':model,'target_scale':mean,'cap':maximum},private/'amount-model.joblib')
+    except Exception as exc:
+        info['fallback']=True; info['failure']=f'{type(exc).__name__}: {exc}'
+        uncapped=np.full(len(ev),mean)
+    pred=np.clip(uncapped,0,maximum)
+    info.update({'prediction_min_uncapped':float(uncapped.min()),'prediction_max_uncapped':float(uncapped.max()),
+                 'clip_low_count':int((uncapped<0).sum()),'clip_high_count':int((uncapped>maximum).sum()),
+                 'clip_total_absolute_change':float(np.abs(pred-uncapped).sum())})
+    write_json(private/'amount-fit.json',info)
+    return pred,uncapped,info

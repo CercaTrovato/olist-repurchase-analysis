@@ -25,3 +25,16 @@ docs/team/report-writing-20261127/**/*.json whitespace=cr-at-eol
 # Vendored IEEE class and reviewed generator retain their original whitespace.
 docs/team/report-writing-20261127/template/IEEEtran.cls whitespace=-blank-at-eol,-blank-at-eof
 docs/team/report-writing-20261127/template/make_figures.py whitespace=-blank-at-eof
+
+# Preserve checked scientific handoff bytes; generated/vector source whitespace is intentional.
+research/report-intake-20261201/** -text
+research/report-intake-20261201/**/*.csv whitespace=cr-at-eol
+research/report-intake-20261201/**/*.json whitespace=cr-at-eol
+research/report-intake-20261201/**/*.svg whitespace=-blank-at-eol,-blank-at-eof
+research/report-intake-20261201/**/*.py whitespace=-blank-at-eof
+
+# Original handoff text uses Windows CRLF; keep it without rewriting originals.
+research/report-intake-20261201/delivered/**/*.md whitespace=cr-at-eol
+research/report-intake-20261201/**/*.py whitespace=-blank-at-eof,cr-at-eol
+research/report-intake-20261201/**/*.bib whitespace=cr-at-eol
+research/report-intake-20261201/**/*.svg whitespace=-blank-at-eol,-blank-at-eof,cr-at-eol

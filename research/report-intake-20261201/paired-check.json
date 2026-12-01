@@ -1,0 +1,50 @@
+[
+  {
+    "snapshot_date": "2018-04-01",
+    "comparator": "frozen_unweighted_lr8",
+    "weighted_only_positive": 9,
+    "comparator_only_positive": 8,
+    "p": 1.0,
+    "matched": true
+  },
+  {
+    "snapshot_date": "2018-04-01",
+    "comparator": "recency_rule",
+    "weighted_only_positive": 39,
+    "comparator_only_positive": 19,
+    "p": 0.011928139715763179,
+    "matched": true
+  },
+  {
+    "snapshot_date": "2018-05-01",
+    "comparator": "frozen_unweighted_lr8",
+    "weighted_only_positive": 7,
+    "comparator_only_positive": 9,
+    "p": 0.803619384765625,
+    "matched": true
+  },
+  {
+    "snapshot_date": "2018-05-01",
+    "comparator": "recency_rule",
+    "weighted_only_positive": 34,
+    "comparator_only_positive": 26,
+    "p": 0.36629400670329104,
+    "matched": true
+  },
+  {
+    "snapshot_date": "2018-06-01",
+    "comparator": "frozen_unweighted_lr8",
+    "weighted_only_positive": 11,
+    "comparator_only_positive": 5,
+    "p": 0.210113525390625,
+    "matched": true
+  },
+  {
+    "snapshot_date": "2018-06-01",
+    "comparator": "recency_rule",
+    "weighted_only_positive": 28,
+    "comparator_only_positive": 17,
+    "p": 0.1351564508456704,
+    "matched": true
+  }
+]

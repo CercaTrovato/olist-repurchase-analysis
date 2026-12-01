@@ -3,10 +3,10 @@
   "assignment_id": "IS6400-A06",
   "course": "IS6400",
   "timezone": "Asia/Shanghai",
-  "as_of": "2026-11-27",
-  "basis_revision": "78d50832b3506e14f8785e65e56342d0675c4a5df32b83e47ab7604724e9c979",
+  "as_of": "2026-12-01",
+  "basis_revision": "3119988685568513b832535d54cb7690b0743dd4f23583e3c51ce2d1d5ce1575",
   "repository_url": "https://github.com/CercaTrovato/olist-repurchase-analysis",
-  "summary": "本人已认可7页单栏IEEE样张；严谨写作规则、更新编号样张、六章23页结构、六人岗位卡及10篇期刊DOI候选已整理并定向抽检。下一步本人发群收承接/时间反馈，六岗交英文素材、本人统一合稿；不要求组员LaTeX。完整报告待写，成员认领/内部日期未冒称确认，正式提交未发生。",
+  "summary": "12/1本人提供1–5号报告初稿6附件，已精确归档并核读5份不同Word/22页。1/4号主体可用；2号漏式可从MD恢复；3号同人数表述/CV变体标签、5号CV正例与容量方向等需修，已备英文辅助修订和完整表。收件与修订不冒称成员重交确认；6号部分、合稿/引用绑定/全组通读和正式提交仍待。",
   "date_policy": "日期建议不等于承诺；未知实际开始、完成日期与工时保留 null。",
   "items": [
     {
@@ -709,15 +709,15 @@
     },
     {
       "id": "delivery",
-      "title": "展示已完成，报告进入六岗写作准备",
+      "title": "五岗初稿已收，报告进入合稿准备",
       "status": "in_progress",
       "owner": "全组；本人负责统筹",
       "owner_role": "team",
       "scope": "team",
-      "summary": "本人已认可7页单栏IEEE样张；严谨写作规则、更新编号样张、六章23页结构、六人岗位卡及10篇期刊DOI候选已整理并定向抽检。下一步本人发群收承接/时间反馈，六岗交英文素材、本人统一合稿；不要求组员LaTeX。完整报告待写，成员认领/内部日期未冒称确认，正式提交未发生。",
+      "summary": "12/1本人提供1–5号报告初稿6附件，已精确归档并核读5份不同Word/22页。1/4号主体可用；2号漏式可从MD恢复；3号同人数表述/CV变体标签、5号CV正例与容量方向等需修，已备英文辅助修订和完整表。收件与修订不冒称成员重交确认；6号部分、合稿/引用绑定/全组通读和正式提交仍待。",
       "deliverable": "按同一版结论交 Slides、讲稿与报告，再核排练和提交回执。",
-      "next_action": "本人发群提供写作入口，确认六人子节和建议11/30 22:00 HKT首稿时间；按岗位卡写英文稿/图表/公式/底数据/引用，统一融合。",
-      "my_next_action": "本人发群提供写作入口，确认六人子节和建议11/30 22:00 HKT首稿时间；按岗位卡写英文稿/图表/公式/底数据/引用，统一融合。",
+      "next_action": "采用已核1–5号素材和局部修补，补齐本人6号部分后统一合稿；完成引用支持、自动编号/图表排版，再请全组实际通读。",
+      "my_next_action": "采用已核1–5号素材和局部修补，补齐本人6号部分后统一合稿；完成引用支持、自动编号/图表排版，再请全组实际通读。",
       "depends_on": [
         "ppt-a-first-draft-review",
         "date-slides"
@@ -925,15 +925,15 @@
     },
     {
       "id": "my-delivery",
-      "title": "本人下一步：发群确认承接并组织英文素材交件",
+      "title": "本人下一步：补6号并统一合稿",
       "status": "in_progress",
       "owner": "本人 · 统筹",
       "owner_role": "me",
       "scope": "team",
-      "summary": "本人已认可7页单栏IEEE样张；严谨写作规则、更新编号样张、六章23页结构、六人岗位卡及10篇期刊DOI候选已整理并定向抽检。下一步本人发群收承接/时间反馈，六岗交英文素材、本人统一合稿；不要求组员LaTeX。完整报告待写，成员认领/内部日期未冒称确认，正式提交未发生。",
+      "summary": "12/1本人提供1–5号报告初稿6附件，已精确归档并核读5份不同Word/22页。1/4号主体可用；2号漏式可从MD恢复；3号同人数表述/CV变体标签、5号CV正例与容量方向等需修，已备英文辅助修订和完整表。收件与修订不冒称成员重交确认；6号部分、合稿/引用绑定/全组通读和正式提交仍待。",
       "deliverable": "完成核对或交接，并将实际答复更新回任务记录。",
-      "next_action": "本人发群提供写作入口，确认六人子节和建议11/30 22:00 HKT首稿时间；按岗位卡写英文稿/图表/公式/底数据/引用，统一融合。",
-      "my_next_action": "本人发群提供写作入口，确认六人子节和建议11/30 22:00 HKT首稿时间；按岗位卡写英文稿/图表/公式/底数据/引用，统一融合。",
+      "next_action": "采用已核1–5号素材和局部修补，补齐本人6号部分后统一合稿；完成引用支持、自动编号/图表排版，再请全组实际通读。",
+      "my_next_action": "采用已核1–5号素材和局部修补，补齐本人6号部分后统一合稿；完成引用支持、自动编号/图表排版，再请全组实际通读。",
       "depends_on": [],
       "dependency_gates": [],
       "acceptance": [
@@ -1939,13 +1939,13 @@
     {
       "id": "date-report-sections",
       "title": "六人英文首稿与可编辑素材（建议）",
-      "status": "planned",
+      "status": "in_progress",
       "owner": "全组；提交代表待确认",
       "owner_role": "team",
       "scope": "team",
-      "summary": "按六岗位卡交文字/图表/公式/数据/引用；是否承接与时间待本人发群确认。",
+      "summary": "1–5号实际初稿已观察收到，6号部分未齐；11/30旧内部建议不当迟交裁定。",
       "deliverable": "交完整报告段落与复跑入口（建议）",
-      "next_action": "本人发群提供写作入口，确认六人子节和建议11/30 22:00 HKT首稿时间；按岗位卡写英文稿/图表/公式/底数据/引用，统一融合。",
+      "next_action": "采用已核1–5号素材和局部修补，补齐本人6号部分后统一合稿；完成引用支持、自动编号/图表排版，再请全组实际通读。",
       "my_next_action": null,
       "depends_on": [
         "report-writing-release-20261127"
@@ -2007,13 +2007,13 @@
     {
       "id": "date-report-review",
       "title": "交叉核数、引用支持与证据补齐（建议）",
-      "status": "planned",
+      "status": "in_progress",
       "owner": "全组；提交代表待确认",
       "owner_role": "team",
       "scope": "team",
-      "summary": "渠道：组内拟定。这是交付节点；实际制作、审批和提交状态须分别核验。",
+      "summary": "已对五岗做本轮定向核收和局部修补；整稿引用/核数/通读待融合后完成。",
       "deliverable": "报告合稿、复跑与核数（建议）",
-      "next_action": "核对本节点交件负责人、前置版本与实际回执。",
+      "next_action": "采用已核1–5号素材和局部修补，补齐本人6号部分后统一合稿；完成引用支持、自动编号/图表排版，再请全组实际通读。",
       "my_next_action": null,
       "depends_on": [
         "date-report-sections"
@@ -2031,7 +2031,7 @@
         "precision": "datetime",
         "basis": "proposed"
       },
-      "started_on": null,
+      "started_on": "2026-12-01",
       "completed_on": null,
       "observed_on": "2026-11-26",
       "estimated_minutes": null,
@@ -4106,13 +4106,13 @@
     {
       "id": "write-role-01",
       "title": "1号YE Yuhan报告子节与素材首稿（建议）",
-      "status": "planned",
+      "status": "done",
       "owner": "1号 · YE Yuhan",
       "owner_role": "team",
       "scope": "team",
-      "summary": "按role-01岗位卡写指定英文子节，交可编辑图表/公式/底数据与引用；承接待本人发群后反馈。",
+      "summary": "对应英文首稿与素材已收到并核读；主体可进入合稿。",
       "deliverable": "Word/Markdown英文稿、图表/公式/底数据/图源/引用及未决问题。",
-      "next_action": "阅读岗位卡role-01，向本人回报承接和时间，再按卡交首稿。",
+      "next_action": "本人按核收报告合稿；针对具体问题核引用支持和修订。",
       "my_next_action": null,
       "depends_on": [
         "report-writing-release-20261127"
@@ -4121,8 +4121,19 @@
       "acceptance": [
         {
           "id": "received",
-          "label": "实际收到完整英文素材包",
-          "status": "unknown"
+          "label": "实际收到对应英文首稿",
+          "status": "pass",
+          "evidence": [
+            "report-intake-receipt-20261201"
+          ]
+        },
+        {
+          "id": "merge",
+          "label": "主体可用或需修补部分已明示",
+          "status": "pass",
+          "evidence": [
+            "report-intake-findings-20261201"
+          ]
         }
       ],
       "target": {
@@ -4131,14 +4142,14 @@
         "basis": "proposed"
       },
       "started_on": null,
-      "completed_on": null,
-      "observed_on": "2026-11-27",
+      "completed_on": "2026-12-01",
+      "observed_on": "2026-12-01",
       "estimated_minutes": null,
       "state_basis": "沿用原截止记录；内部节点为建议，日期已过不自动标迟交。",
       "evidence": [
         {
-          "label": "1号岗位卡",
-          "url": "https://github.com/CercaTrovato/olist-repurchase-analysis/blob/main/docs/team/report-writing-20261127/roles/role-01.md"
+          "label": "本批回传与核收",
+          "url": "https://github.com/CercaTrovato/olist-repurchase-analysis/blob/main/research/report-intake-20261201/AUDIT.md"
         }
       ],
       "history": [
@@ -4146,6 +4157,12 @@
           "observed_on": "2026-11-27",
           "status": "planned",
           "note": "写作安排已拟，成员承接和内部日期待实际确认。"
+        },
+        {
+          "observed_on": "2026-12-01",
+          "status": "done",
+          "note": "本人提供实际回传；收件与合稿修订/成员认可分开。",
+          "previous_status": "planned"
         }
       ],
       "milestone_kind": "internal"
@@ -4153,13 +4170,13 @@
     {
       "id": "write-role-02",
       "title": "2号LIU Xiuqi报告子节与素材首稿（建议）",
-      "status": "planned",
+      "status": "needs_review",
       "owner": "2号 · LIU Xiuqi",
       "owner_role": "team",
       "scope": "team",
-      "summary": "按role-02岗位卡写指定英文子节，交可编辑图表/公式/底数据与引用；承接待本人发群后反馈。",
+      "summary": "对应英文首稿与素材已收到并核读；原稿需采用本轮局部修订融合，修订稿不冒称成员重交。",
       "deliverable": "Word/Markdown英文稿、图表/公式/底数据/图源/引用及未决问题。",
-      "next_action": "阅读岗位卡role-02，向本人回报承接和时间，再按卡交首稿。",
+      "next_action": "本人按核收报告合稿；针对具体问题核引用支持和修订。",
       "my_next_action": null,
       "depends_on": [
         "report-writing-release-20261127"
@@ -4168,8 +4185,19 @@
       "acceptance": [
         {
           "id": "received",
-          "label": "实际收到完整英文素材包",
-          "status": "unknown"
+          "label": "实际收到对应英文首稿",
+          "status": "pass",
+          "evidence": [
+            "report-intake-receipt-20261201"
+          ]
+        },
+        {
+          "id": "merge",
+          "label": "主体可用或需修补部分已明示",
+          "status": "gap",
+          "evidence": [
+            "report-intake-findings-20261201"
+          ]
         }
       ],
       "target": {
@@ -4179,13 +4207,13 @@
       },
       "started_on": null,
       "completed_on": null,
-      "observed_on": "2026-11-27",
+      "observed_on": "2026-12-01",
       "estimated_minutes": null,
       "state_basis": "沿用原截止记录；内部节点为建议，日期已过不自动标迟交。",
       "evidence": [
         {
-          "label": "2号岗位卡",
-          "url": "https://github.com/CercaTrovato/olist-repurchase-analysis/blob/main/docs/team/report-writing-20261127/roles/role-02.md"
+          "label": "本批回传与核收",
+          "url": "https://github.com/CercaTrovato/olist-repurchase-analysis/blob/main/research/report-intake-20261201/AUDIT.md"
         }
       ],
       "history": [
@@ -4193,6 +4221,12 @@
           "observed_on": "2026-11-27",
           "status": "planned",
           "note": "写作安排已拟，成员承接和内部日期待实际确认。"
+        },
+        {
+          "observed_on": "2026-12-01",
+          "status": "needs_review",
+          "note": "本人提供实际回传；收件与合稿修订/成员认可分开。",
+          "previous_status": "planned"
         }
       ],
       "milestone_kind": "internal"
@@ -4200,13 +4234,13 @@
     {
       "id": "write-role-03",
       "title": "3号SUN Bo报告子节与素材首稿（建议）",
-      "status": "planned",
+      "status": "needs_review",
       "owner": "3号 · SUN Bo",
       "owner_role": "team",
       "scope": "team",
-      "summary": "按role-03岗位卡写指定英文子节，交可编辑图表/公式/底数据与引用；承接待本人发群后反馈。",
+      "summary": "对应英文首稿与素材已收到并核读；原稿需采用本轮局部修订融合，修订稿不冒称成员重交。",
       "deliverable": "Word/Markdown英文稿、图表/公式/底数据/图源/引用及未决问题。",
-      "next_action": "阅读岗位卡role-03，向本人回报承接和时间，再按卡交首稿。",
+      "next_action": "本人按核收报告合稿；针对具体问题核引用支持和修订。",
       "my_next_action": null,
       "depends_on": [
         "report-writing-release-20261127"
@@ -4215,8 +4249,19 @@
       "acceptance": [
         {
           "id": "received",
-          "label": "实际收到完整英文素材包",
-          "status": "unknown"
+          "label": "实际收到对应英文首稿",
+          "status": "pass",
+          "evidence": [
+            "report-intake-receipt-20261201"
+          ]
+        },
+        {
+          "id": "merge",
+          "label": "主体可用或需修补部分已明示",
+          "status": "gap",
+          "evidence": [
+            "report-intake-findings-20261201"
+          ]
         }
       ],
       "target": {
@@ -4226,13 +4271,13 @@
       },
       "started_on": null,
       "completed_on": null,
-      "observed_on": "2026-11-27",
+      "observed_on": "2026-12-01",
       "estimated_minutes": null,
       "state_basis": "沿用原截止记录；内部节点为建议，日期已过不自动标迟交。",
       "evidence": [
         {
-          "label": "3号岗位卡",
-          "url": "https://github.com/CercaTrovato/olist-repurchase-analysis/blob/main/docs/team/report-writing-20261127/roles/role-03.md"
+          "label": "本批回传与核收",
+          "url": "https://github.com/CercaTrovato/olist-repurchase-analysis/blob/main/research/report-intake-20261201/AUDIT.md"
         }
       ],
       "history": [
@@ -4240,6 +4285,12 @@
           "observed_on": "2026-11-27",
           "status": "planned",
           "note": "写作安排已拟，成员承接和内部日期待实际确认。"
+        },
+        {
+          "observed_on": "2026-12-01",
+          "status": "needs_review",
+          "note": "本人提供实际回传；收件与合稿修订/成员认可分开。",
+          "previous_status": "planned"
         }
       ],
       "milestone_kind": "internal"
@@ -4247,13 +4298,13 @@
     {
       "id": "write-role-04",
       "title": "4号CHEN Hanyu报告子节与素材首稿（建议）",
-      "status": "planned",
+      "status": "done",
       "owner": "4号 · CHEN Hanyu",
       "owner_role": "team",
       "scope": "team",
-      "summary": "按role-04岗位卡写指定英文子节，交可编辑图表/公式/底数据与引用；承接待本人发群后反馈。",
+      "summary": "对应英文首稿与素材已收到并核读；主体可进入合稿。",
       "deliverable": "Word/Markdown英文稿、图表/公式/底数据/图源/引用及未决问题。",
-      "next_action": "阅读岗位卡role-04，向本人回报承接和时间，再按卡交首稿。",
+      "next_action": "本人按核收报告合稿；针对具体问题核引用支持和修订。",
       "my_next_action": null,
       "depends_on": [
         "report-writing-release-20261127"
@@ -4262,8 +4313,19 @@
       "acceptance": [
         {
           "id": "received",
-          "label": "实际收到完整英文素材包",
-          "status": "unknown"
+          "label": "实际收到对应英文首稿",
+          "status": "pass",
+          "evidence": [
+            "report-intake-receipt-20261201"
+          ]
+        },
+        {
+          "id": "merge",
+          "label": "主体可用或需修补部分已明示",
+          "status": "pass",
+          "evidence": [
+            "report-intake-findings-20261201"
+          ]
         }
       ],
       "target": {
@@ -4272,14 +4334,14 @@
         "basis": "proposed"
       },
       "started_on": null,
-      "completed_on": null,
-      "observed_on": "2026-11-27",
+      "completed_on": "2026-12-01",
+      "observed_on": "2026-12-01",
       "estimated_minutes": null,
       "state_basis": "沿用原截止记录；内部节点为建议，日期已过不自动标迟交。",
       "evidence": [
         {
-          "label": "4号岗位卡",
-          "url": "https://github.com/CercaTrovato/olist-repurchase-analysis/blob/main/docs/team/report-writing-20261127/roles/role-04.md"
+          "label": "本批回传与核收",
+          "url": "https://github.com/CercaTrovato/olist-repurchase-analysis/blob/main/research/report-intake-20261201/AUDIT.md"
         }
       ],
       "history": [
@@ -4287,6 +4349,12 @@
           "observed_on": "2026-11-27",
           "status": "planned",
           "note": "写作安排已拟，成员承接和内部日期待实际确认。"
+        },
+        {
+          "observed_on": "2026-12-01",
+          "status": "done",
+          "note": "本人提供实际回传；收件与合稿修订/成员认可分开。",
+          "previous_status": "planned"
         }
       ],
       "milestone_kind": "internal"
@@ -4294,13 +4362,13 @@
     {
       "id": "write-role-05",
       "title": "5号LIU Yuwei报告子节与素材首稿（建议）",
-      "status": "planned",
+      "status": "needs_review",
       "owner": "5号 · LIU Yuwei",
       "owner_role": "team",
       "scope": "team",
-      "summary": "按role-05岗位卡写指定英文子节，交可编辑图表/公式/底数据与引用；承接待本人发群后反馈。",
+      "summary": "对应英文首稿与素材已收到并核读；原稿需采用本轮局部修订融合，修订稿不冒称成员重交。",
       "deliverable": "Word/Markdown英文稿、图表/公式/底数据/图源/引用及未决问题。",
-      "next_action": "阅读岗位卡role-05，向本人回报承接和时间，再按卡交首稿。",
+      "next_action": "本人按核收报告合稿；针对具体问题核引用支持和修订。",
       "my_next_action": null,
       "depends_on": [
         "report-writing-release-20261127"
@@ -4309,8 +4377,19 @@
       "acceptance": [
         {
           "id": "received",
-          "label": "实际收到完整英文素材包",
-          "status": "unknown"
+          "label": "实际收到对应英文首稿",
+          "status": "pass",
+          "evidence": [
+            "report-intake-receipt-20261201"
+          ]
+        },
+        {
+          "id": "merge",
+          "label": "主体可用或需修补部分已明示",
+          "status": "gap",
+          "evidence": [
+            "report-intake-findings-20261201"
+          ]
         }
       ],
       "target": {
@@ -4320,13 +4399,13 @@
       },
       "started_on": null,
       "completed_on": null,
-      "observed_on": "2026-11-27",
+      "observed_on": "2026-12-01",
       "estimated_minutes": null,
       "state_basis": "沿用原截止记录；内部节点为建议，日期已过不自动标迟交。",
       "evidence": [
         {
-          "label": "5号岗位卡",
-          "url": "https://github.com/CercaTrovato/olist-repurchase-analysis/blob/main/docs/team/report-writing-20261127/roles/role-05.md"
+          "label": "本批回传与核收",
+          "url": "https://github.com/CercaTrovato/olist-repurchase-analysis/blob/main/research/report-intake-20261201/AUDIT.md"
         }
       ],
       "history": [
@@ -4334,6 +4413,12 @@
           "observed_on": "2026-11-27",
           "status": "planned",
           "note": "写作安排已拟，成员承接和内部日期待实际确认。"
+        },
+        {
+          "observed_on": "2026-12-01",
+          "status": "needs_review",
+          "note": "本人提供实际回传；收件与合稿修订/成员认可分开。",
+          "previous_status": "planned"
         }
       ],
       "milestone_kind": "internal"
@@ -4384,7 +4469,57 @@
         }
       ],
       "milestone_kind": "internal"
+    },
+    {
+      "id": "report-intake-20261201",
+      "title": "五岗报告初稿核收和局部修补已备",
+      "status": "done",
+      "owner": "本人统一处理（Codex辅助）",
+      "owner_role": "me",
+      "scope": "supporting",
+      "summary": "12/1本人提供1–5号报告初稿6附件，已精确归档并核读5份不同Word/22页。1/4号主体可用；2号漏式可从MD恢复；3号同人数表述/CV变体标签、5号CV正例与容量方向等需修，已备英文辅助修订和完整表。收件与修订不冒称成员重交确认；6号部分、合稿/引用绑定/全组通读和正式提交仍待。",
+      "deliverable": "原件指纹/五岗收件表、11条实际问题与定位、辅助英文修订/完整表、独立抽检。",
+      "next_action": "采用已核1–5号素材和局部修补，补齐本人6号部分后统一合稿；完成引用支持、自动编号/图表排版，再请全组实际通读。",
+      "my_next_action": null,
+      "depends_on": [
+        "report-writing-release-20261127"
+      ],
+      "dependency_gates": [],
+      "acceptance": [
+        {
+          "id": "intake",
+          "label": "实际收件/核读/局部修补与独立样本明确",
+          "status": "pass",
+          "evidence": [
+            "report-intake-audit-20261201",
+            "report-intake-review-20261201"
+          ]
+        }
+      ],
+      "target": {
+        "value": null,
+        "precision": "unknown",
+        "basis": "unknown"
+      },
+      "started_on": "2026-12-01",
+      "completed_on": "2026-12-01",
+      "observed_on": "2026-12-01",
+      "estimated_minutes": null,
+      "state_basis": "本环节只验收制作与发布准备，不推定成员承接/正文/正式提交。",
+      "evidence": [
+        {
+          "label": "核收入口",
+          "url": "https://github.com/CercaTrovato/olist-repurchase-analysis/blob/main/research/report-intake-20261201/README.md"
+        }
+      ],
+      "history": [
+        {
+          "observed_on": "2026-12-01",
+          "status": "done",
+          "note": "本环节完成，不代表完整报告或成员修订认可。"
+        }
+      ]
     }
   ],
-  "basis_management_revision": "5bd73f500e61cd8593595039d78454c19ab280a8c4ae8046276d30e083dfd418"
+  "basis_management_revision": "7c3a9b382220e8d256b1bdee9d8ae35740a53635f931a810eba57164b57fe005"
 }

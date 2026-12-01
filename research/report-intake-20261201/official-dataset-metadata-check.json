@@ -1,0 +1,9 @@
+{
+  "checked_on": "2026-12-01",
+  "source": "https://www.kaggle.com/api/v1/datasets/view/olistbr/brazilian-ecommerce",
+  "title": "Brazilian E-Commerce Public Dataset by Olist",
+  "id": 55151,
+  "currentVersionNumber": 2,
+  "lastUpdated": "2021-10-01T19:08:27.97Z",
+  "scope": "Selected official API metadata keys, not a new raw-data download/recomputation."
+}

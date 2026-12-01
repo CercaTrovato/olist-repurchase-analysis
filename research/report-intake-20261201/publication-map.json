@@ -1,0 +1,173 @@
+{
+  "copies": [
+    {
+      "role": "role01",
+      "original_docx_sha256": "c8c773f1b1fbbc0d5a25d779bdb8611671b7d8e541b7f87fc93d73c5bbdbc5ea",
+      "public_docx_sha256": "c1409ef8bfa94d99c651b4ba4bc553ce51ed29486b55e060e5e080a2e52dc6e9",
+      "source_body_media_byte_unchanged": true,
+      "metadata_parts_changed": [
+        "docProps/core.xml",
+        "docProps/app.xml"
+      ],
+      "rendered_pdf_sha256": "3821b1236a4d705819ace60c20fa93d042909e20c1efbe964efab0c7c2481cb0",
+      "public_pdf_sha256": "2416268092af8db6661940181a9efed78d5760ffd3fffcd7d3f34bae14f37c61",
+      "pdf_page_content_unchanged": true,
+      "pages": 3
+    },
+    {
+      "role": "role02",
+      "original_docx_sha256": "ac8d2a2920f1b680bbb07ed5a7c299f56f4f60d12641681cfd89ea6d4099b6b4",
+      "public_docx_sha256": "1ee285b4bf40c2e0719e0d462a2a956c621c3213c2316117f0f4864f1c7ca80e",
+      "source_body_media_byte_unchanged": true,
+      "metadata_parts_changed": [
+        "docProps/core.xml",
+        "docProps/app.xml"
+      ],
+      "rendered_pdf_sha256": "76608b0ca7072a0484dc9bb04c05ea3f4e6afd5807cb62aee897ecb5788eac73",
+      "public_pdf_sha256": "434bf741c76f8538c69cd6e23896219b711faa5ea096096eaa83b711ba09acd3",
+      "pdf_page_content_unchanged": true,
+      "pages": 4
+    },
+    {
+      "role": "role03",
+      "original_docx_sha256": "a31ee81346f7f7ec60c12453c83921c8c0140c4d18e2202f177f22624a2e26d2",
+      "public_docx_sha256": "a062133ec4a3413df9a471374092f02342167a2e900acd90bf1da75eb3cd1fc2",
+      "source_body_media_byte_unchanged": true,
+      "metadata_parts_changed": [
+        "docProps/app.xml",
+        "docProps/core.xml"
+      ],
+      "rendered_pdf_sha256": "1c80b5697a665caa8be52d859f0b81e9c44ed6dbe9d92df9b0f3fd1feeac3524",
+      "public_pdf_sha256": "f69ceb612d8b87ddc6e182072b561c67a81e4fd03de678a95d66811a50939937",
+      "pdf_page_content_unchanged": true,
+      "pages": 5
+    },
+    {
+      "role": "role04",
+      "original_docx_sha256": "7fe858e478a2b108b8d60edae79f9b2453df3300559019719b8c5a02b2cf0182",
+      "public_docx_sha256": "7ff70b725fed6ce2d8658d6c111c54010660c2989f0b72c5900ba15dcc75e8dc",
+      "source_body_media_byte_unchanged": true,
+      "metadata_parts_changed": [
+        "docProps/core.xml",
+        "docProps/app.xml"
+      ],
+      "rendered_pdf_sha256": "73b1eae68350ef777e77f0e1700ed28c21004ca541d269db49371d5a6850c7d9",
+      "public_pdf_sha256": "8afe7d8c4cc5653119d93048adee71a4080f579677b64ecb38d65902df00e786",
+      "pdf_page_content_unchanged": true,
+      "pages": 4
+    },
+    {
+      "role": "role05",
+      "original_docx_sha256": "bc7fdff87faa0623081d88658bca3f19b289c308ba7dbcebadf5036ca4b5ca13",
+      "public_docx_sha256": "285f6558e60bd57de4c74fa6aa4b01454d73a39a04b15445438c1428b7b2105e",
+      "source_body_media_byte_unchanged": true,
+      "metadata_parts_changed": [
+        "docProps/app.xml",
+        "docProps/core.xml"
+      ],
+      "rendered_pdf_sha256": "c166a1bc6c903041424d9d72cd950c088feb198d86792123d23cf2dc33ba8e16",
+      "public_pdf_sha256": "f5e63d485dca7c6f09d7b7f4b2952627590bf9a71d2f3c0fc563cd437e27d45b",
+      "pdf_page_content_unchanged": true,
+      "pages": 6
+    }
+  ],
+  "excluded_archive_members": [
+    {
+      "role": "role01-zip",
+      "archive_path": "role-01-report/Report_role1_III.docx",
+      "reason": "Not needed public scientific sidecar / lock / raw Word / API-format payload / unreviewed document builder"
+    },
+    {
+      "role": "role03",
+      "archive_path": "Role03_Report_Delivery_20261130/build_delivery.py",
+      "reason": "Not needed public scientific sidecar / lock / raw Word / API-format payload / unreviewed document builder"
+    },
+    {
+      "role": "role03",
+      "archive_path": "Role03_Report_Delivery_20261130/README.md",
+      "reason": "Not needed public scientific sidecar / lock / raw Word / API-format payload / unreviewed document builder"
+    },
+    {
+      "role": "role03",
+      "archive_path": "Role03_Report_Delivery_20261130/Role 03 Report Draft.docx",
+      "reason": "Not needed public scientific sidecar / lock / raw Word / API-format payload / unreviewed document builder"
+    },
+    {
+      "role": "role03",
+      "archive_path": "Role03_Report_Delivery_20261130/word-count.txt",
+      "reason": "Not needed public scientific sidecar / lock / raw Word / API-format payload / unreviewed document builder"
+    },
+    {
+      "role": "role02",
+      "archive_path": "report-role02-20261130/GROUP_REPLY.md",
+      "reason": "Not needed public scientific sidecar / lock / raw Word / API-format payload / unreviewed document builder"
+    },
+    {
+      "role": "role02",
+      "archive_path": "report-role02-20261130/MANIFEST.sha256",
+      "reason": "Not needed public scientific sidecar / lock / raw Word / API-format payload / unreviewed document builder"
+    },
+    {
+      "role": "role02",
+      "archive_path": "report-role02-20261130/README.md",
+      "reason": "Not needed public scientific sidecar / lock / raw Word / API-format payload / unreviewed document builder"
+    },
+    {
+      "role": "role02",
+      "archive_path": "report-role02-20261130/Role 02 Report Draft.docx",
+      "reason": "Not needed public scientific sidecar / lock / raw Word / API-format payload / unreviewed document builder"
+    },
+    {
+      "role": "role02",
+      "archive_path": "report-role02-20261130/role-02/build_assets.py",
+      "reason": "Not needed public scientific sidecar / lock / raw Word / API-format payload / unreviewed document builder"
+    },
+    {
+      "role": "role02",
+      "archive_path": "report-role02-20261130/role-02/build_docx_html.py",
+      "reason": "Not needed public scientific sidecar / lock / raw Word / API-format payload / unreviewed document builder"
+    },
+    {
+      "role": "role02",
+      "archive_path": "report-role02-20261130/role-02/insert_args_v3.json",
+      "reason": "Not needed public scientific sidecar / lock / raw Word / API-format payload / unreviewed document builder"
+    },
+    {
+      "role": "role02",
+      "archive_path": "report-role02-20261130/role-02/role02_draft_styled.html",
+      "reason": "Not needed public scientific sidecar / lock / raw Word / API-format payload / unreviewed document builder"
+    },
+    {
+      "role": "role02",
+      "archive_path": "report-role02-20261130/role-02/save_args_v3.json",
+      "reason": "Not needed public scientific sidecar / lock / raw Word / API-format payload / unreviewed document builder"
+    },
+    {
+      "role": "role02",
+      "archive_path": "report-role02-20261130/role-02/SELF_CHECK.md",
+      "reason": "Not needed public scientific sidecar / lock / raw Word / API-format payload / unreviewed document builder"
+    },
+    {
+      "role": "role02",
+      "archive_path": "report-role02-20261130/role-02/style_args_v3.json",
+      "reason": "Not needed public scientific sidecar / lock / raw Word / API-format payload / unreviewed document builder"
+    },
+    {
+      "role": "role04",
+      "archive_path": "role-04/Role04_Report_Draft.docx",
+      "reason": "Not needed public scientific sidecar / lock / raw Word / API-format payload / unreviewed document builder"
+    },
+    {
+      "role": "role04",
+      "archive_path": "role-04/~$le04_Report_Draft.docx",
+      "reason": "Not needed public scientific sidecar / lock / raw Word / API-format payload / unreviewed document builder"
+    },
+    {
+      "role": "role04",
+      "archive_path": "role-04/~WRL0003.tmp",
+      "reason": "Not needed public scientific sidecar / lock / raw Word / API-format payload / unreviewed document builder"
+    }
+  ],
+  "raw_sources_stored_outside_public_vault": true,
+  "originals_preserved_exact": true
+}

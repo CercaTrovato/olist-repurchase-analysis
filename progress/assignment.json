@@ -7,20 +7,20 @@
   "board_scope": "active",
   "group": "Six Sigma",
   "my_role": "业务目标与项目统筹（6 号）",
-  "summary": "本人已认可7页单栏IEEE样张；严谨写作规则、更新编号样张、六章23页结构、六人岗位卡及10篇期刊DOI候选已整理并定向抽检。下一步本人发群收承接/时间反馈，六岗交英文素材、本人统一合稿；不要求组员LaTeX。完整报告待写，成员认领/内部日期未冒称确认，正式提交未发生。",
-  "stage": "模板与写作规则已定｜六人写作安排已备待发群",
-  "updated_at": "2026-11-27T00:30:23+08:00",
-  "reviewed_at": "2026-11-27",
-  "progress_as_of": "2026-11-27",
+  "summary": "12/1本人提供1–5号报告初稿6附件，已精确归档并核读5份不同Word/22页。1/4号主体可用；2号漏式可从MD恢复；3号同人数表述/CV变体标签、5号CV正例与容量方向等需修，已备英文辅助修订和完整表。收件与修订不冒称成员重交确认；6号部分、合稿/引用绑定/全组通读和正式提交仍待。",
+  "stage": "五岗报告初稿已收｜定向核验与合稿修补已备",
+  "updated_at": "2026-12-01T11:00:56+08:00",
+  "reviewed_at": "2026-12-01",
+  "progress_as_of": "2026-12-01",
   "task_scope_complete": false,
   "next_action": {
-    "title": "本人发群提供写作入口，确认六人子节和建议11/30 22:00 HKT首稿时间；按岗位卡写英文稿/图表/公式/底数据/引用，统一融合。",
-    "owner": "本人统筹；成员承接待实际反馈",
+    "title": "采用已核1–5号素材和局部修补，补齐本人6号部分后统一合稿；完成引用支持、自动编号/图表排版，再请全组实际通读。",
+    "owner": "本人统筹合稿；3/5号提供实际引用支持与针对反馈",
     "basis": "proposed"
   },
   "blockers": [
-    "六人写作承接、内部日期、稿件/素材收件和全组通读仍待真实回报；完整报告尚未合成。",
-    "现实触达/成本与源系统历史日志没有新证据，按本包披露，不编造完成。"
+    "完整报告尚未合成：6号部分、引用支持绑定、统一图文和全组通读仍待。",
+    "3/5号原稿存在已定位事实/标签问题，合稿使用本轮修订，不原样拼接；成员尚未确认修订。"
   ],
   "tasks": [
     {
@@ -146,9 +146,9 @@
     {
       "id": "report",
       "title": "最终报告与复现核验",
-      "status": "todo",
+      "status": "in_progress",
       "owner": "全组",
-      "note": "模板基线本人已认可，写作规则与六人章节任务已备；完整正文待成员交稿合稿。",
+      "note": "已收到1–5号初稿并备合稿修订；6号与完整合稿尚未完成，不是正式定稿/提交。",
       "evidence": [
         "local-team-guide",
         "report-page",
@@ -160,7 +160,9 @@
         "repair18-report-20261126",
         "repair18-register-20261126",
         "writing-start-20261127",
-        "writing-roles-20261127"
+        "writing-roles-20261127",
+        "report-intake-20261201",
+        "report-intake-findings-20261201"
       ]
     },
     {
@@ -1652,6 +1654,46 @@
       "locator": "https://github.com/CercaTrovato/olist-repurchase-analysis/blob/main/docs/team/report-writing-20261127/review/independent-review.md",
       "observed_at": "2026-11-27",
       "sha256": "e6a95e0b07f3aa4b949f034f7f2959596d911f9baac3f399f8a7235489903f48"
+    },
+    {
+      "id": "report-intake-20261201",
+      "kind": "web",
+      "label": "五岗报告初稿核收",
+      "locator": "https://github.com/CercaTrovato/olist-repurchase-analysis/blob/main/research/report-intake-20261201/README.md",
+      "observed_at": "2026-12-01",
+      "sha256": "d473b99d9ffe5a72cb3c74105cc453b3896e47a75299249405c95f61d84ca07c"
+    },
+    {
+      "id": "report-intake-audit-20261201",
+      "kind": "web",
+      "label": "逐岗审查与事实核验",
+      "locator": "https://github.com/CercaTrovato/olist-repurchase-analysis/blob/main/research/report-intake-20261201/AUDIT.md",
+      "observed_at": "2026-12-01",
+      "sha256": "470e4edd0b32516587d2363fa0acbad1c6c57eb4fe4df71654185c16d2b8b58a"
+    },
+    {
+      "id": "report-intake-findings-20261201",
+      "kind": "web",
+      "label": "问题位置与合稿修补",
+      "locator": "https://github.com/CercaTrovato/olist-repurchase-analysis/blob/main/research/report-intake-20261201/findings.csv",
+      "observed_at": "2026-12-01",
+      "sha256": "5cec42f909446e0556cb7c9660e84e41a6b1a5688880c9edb9330abf44233164"
+    },
+    {
+      "id": "report-intake-receipt-20261201",
+      "kind": "web",
+      "label": "6附件/5初稿接收记录",
+      "locator": "https://github.com/CercaTrovato/olist-repurchase-analysis/blob/main/research/report-intake-20261201/receipt.json",
+      "observed_at": "2026-12-01",
+      "sha256": "280c0a24223626fa1401d8eb23d8e278f48499db84aa0a2bdf640342619cc7e3"
+    },
+    {
+      "id": "report-intake-review-20261201",
+      "kind": "web",
+      "label": "独立风险抽检",
+      "locator": "https://github.com/CercaTrovato/olist-repurchase-analysis/blob/main/research/report-intake-20261201/review/independent-review.md",
+      "observed_at": "2026-12-01",
+      "sha256": "265ab90bf5b6c7520ddbb137f6372ad1a5673cc6d9ad1217c32715aaee5013bf"
     }
   ]
 }

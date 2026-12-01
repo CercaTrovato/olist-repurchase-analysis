@@ -1,0 +1,10 @@
+run_id,method,fraction_pct,N,positive_count,K,hits,precision_pct,recall_pct,AP,ROC_AUC,source
+repair-G1G2-20261126,F0,5,29368,230,1469,31,2.110,13.478,0.0298,0.5817,source-feature-experiment-results.csv
+repair-G1G2-20261126,F0,10,29368,230,2937,50,1.702,21.739,0.0298,0.5817,source-feature-experiment-results.csv
+repair-G1G2-20261126,F0,20,29368,230,5874,75,1.277,32.609,0.0298,0.5817,source-feature-experiment-results.csv
+repair-G1G2-20261126,G1,5,29368,230,1469,34,2.314,14.783,0.0264,0.5857,source-feature-experiment-results.csv
+repair-G1G2-20261126,G1,10,29368,230,2937,49,1.668,21.304,0.0264,0.5857,source-feature-experiment-results.csv
+repair-G1G2-20261126,G1,20,29368,230,5874,75,1.277,32.609,0.0264,0.5857,source-feature-experiment-results.csv
+repair-G1G2-20261126,G2,5,29368,230,1469,36,2.451,15.652,0.0220,0.5898,source-feature-experiment-results.csv
+repair-G1G2-20261126,G2,10,29368,230,2937,48,1.634,20.870,0.0220,0.5898,source-feature-experiment-results.csv
+repair-G1G2-20261126,G2,20,29368,230,5874,75,1.277,32.609,0.0220,0.5898,source-feature-experiment-results.csv

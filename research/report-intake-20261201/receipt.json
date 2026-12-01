@@ -1,0 +1,101 @@
+{
+  "observed_received_on": "2026-12-01",
+  "source_files": [
+    {
+      "role": "role01-docx",
+      "name": "Report_role1_III.docx",
+      "bytes": 109681,
+      "sha256": "c8c773f1b1fbbc0d5a25d779bdb8611671b7d8e541b7f87fc93d73c5bbdbc5ea",
+      "archive_members": 0
+    },
+    {
+      "role": "role01-zip",
+      "name": "role-01-report.zip",
+      "bytes": 225105,
+      "sha256": "010aeba65d7df579b2cface9f697f2e8698b2dae4839868506bbc97bdce242af",
+      "archive_members": 11
+    },
+    {
+      "role": "role03",
+      "name": "Role03_Report_Delivery_20261130(1).zip",
+      "bytes": 262876,
+      "sha256": "3a2800ac801ba2949c3c6bfb4673e4ff3ccf4a54332a538cf85168ce59e7b0b5",
+      "archive_members": 17
+    },
+    {
+      "role": "role02",
+      "name": "report-role02-v1_2026-11-30.zip",
+      "bytes": 87314,
+      "sha256": "7cf0c509a0ba5fcf98672a10edadb654cf8a2f6a5f5449514e4fbc9449ff22bb",
+      "archive_members": 26
+    },
+    {
+      "role": "role04",
+      "name": "Role04(1).zip",
+      "bytes": 403723,
+      "sha256": "431760cdd4cfb66ef63697e756b720fcf48582fd2c4d7b97e807e2b178a075e7",
+      "archive_members": 18
+    },
+    {
+      "role": "role05",
+      "name": "role5.docx",
+      "bytes": 338342,
+      "sha256": "bc7fdff87faa0623081d88658bca3f19b289c308ba7dbcebadf5036ca4b5ca13",
+      "archive_members": 0
+    }
+  ],
+  "role_receipts": [
+    {
+      "role": 1,
+      "member": "YE Yuhan",
+      "source_count": 2,
+      "word_pages": 3,
+      "status": "received-and-reviewed",
+      "reuse": "III-A/B/C主体及2表/1图/1公式可用；1号两份Word完全同字节。",
+      "material_gap": "无阻塞素材缺口，最终引用/编号统一。"
+    },
+    {
+      "role": 2,
+      "member": "LIU Xiuqi",
+      "source_count": 1,
+      "word_pages": 4,
+      "status": "received-with-local-repair-ready",
+      "reuse": "III-D/V-B及3表/数值来源可用，50/49/48九行比较吻合。",
+      "material_gap": "Word漏四式，从同包MD恢复；表格字体/引用由合稿统一。"
+    },
+    {
+      "role": 3,
+      "member": "SUN Bo",
+      "source_count": 1,
+      "word_pages": 5,
+      "status": "received-with-local-repair-ready",
+      "reuse": "IV-A/V-A模型参数/七方法比较/群模型及CV数字可用。",
+      "material_gap": "同人数句、CV标签已备修；五篇方法论文具体支持段落待完成。"
+    },
+    {
+      "role": 4,
+      "member": "CHEN Hanyu",
+      "source_count": 1,
+      "word_pages": 4,
+      "status": "received-and-reviewed",
+      "reuse": "IV-B/V-D/VI-B群画像、73/181/518、等79和试验提案可用。",
+      "material_gap": "无阻塞科学素材缺口；组员自报已读Lloyd/Rousseeuw相关段落，不冒称本轮重新全文阅读。"
+    },
+    {
+      "role": 5,
+      "member": "LIU Yuwei",
+      "source_count": 1,
+      "word_pages": 6,
+      "status": "received-substantive-revision-prepared",
+      "reuse": "三期数值、六组配对与嵌入SVG/PNG可取用。",
+      "material_gap": "CV正例、容量结论、范围/校准/配对解释需按修订稿换；缺独立引用清单。"
+    }
+  ],
+  "source_members_total": 72,
+  "core_word_documents": 5,
+  "total_rendered_pages": 22,
+  "archive_lock_temp_excluded": 2,
+  "originals_unchanged": true,
+  "member_revisions_confirmed": false,
+  "full_report_accepted": false
+}

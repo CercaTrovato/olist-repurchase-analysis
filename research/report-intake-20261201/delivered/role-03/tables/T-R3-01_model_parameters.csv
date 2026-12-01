@@ -1,0 +1,10 @@
+﻿run_id,configuration,actual_parameters,class_weighting,configuration_note
+H04-v02-screening,Logistic Regression (unweighted),C=1.0; max_iter=2000; solver=lbfgs; tol=1e-4; seed=2026,None,Fixed initial setting; not a tuned optimum.
+H04-v02-screening,Logistic Regression (balanced),C=1.0; max_iter=2000; solver=lbfgs; tol=1e-4; seed=2026,class_weight=balanced,Same LR settings; balanced weights alter class contribution.
+H04-v02-screening,Random Forest (unweighted),300 trees; max_depth=8; min_samples_leaf=20; seed=2026; n_jobs=2,None,Tree count with depth/leaf constraints; not exhaustively tuned.
+H04-v02-screening,Random Forest (balanced),300 trees; max_depth=8; min_samples_leaf=20; seed=2026; n_jobs=2,class_weight=balanced,Same forest settings; balanced weights alter class contribution.
+H04-v02-screening,CatBoost (unweighted),300 iterations; depth=6; learning_rate=0.05; L2=5; Logloss; seed=2026; threads=2,None,Moderate depth and gradual updates with regularization; H04 inputs one-hot encoded.
+H04-v02-screening,CatBoost (balanced),300 iterations; depth=6; learning_rate=0.05; L2=5; Logloss; seed=2026; threads=2,auto_class_weights=Balanced,Same CatBoost settings plus automatic class weighting.
+R3-member-declared,F0 global Logistic Regression,C=1.0; max_iter=2000; seed=2026,balanced,Eight-feature R3 pipeline; preprocessing fit within each training fold for CV.
+R3-groups-fixed-H05,B: global LR + cluster ID,C=1.0; max_iter=2000; seed=2026,balanced,One global LR with H05 cluster label as an additional categorical input.
+R3-groups-fixed-H05,C: separate group LR / fallback,C=1.0; max_iter=2000; seed=2026,balanced,Groups 0 and 1 use separate weighted LRs; group 2 uses global weighted LR fallback.

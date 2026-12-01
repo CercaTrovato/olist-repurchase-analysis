@@ -1,0 +1,12 @@
+id,priority,role,source_location,issue,evidence_and_impact,repair_file,state,owner
+I01,P0,5,Word p1 / P003,424被写成每折实际复购人数,全十月只有211正例；分层五折每折42/43。424是ceil(4232×10%)名单容量。,merge-ready/role05-corrected-draft.md,替换稿已备，原稿不改,本人合稿，5号核原概念
+I02,P0,5,Word p5 / P024,称5/10/20%下相对方向全部相同,四月加权/普通5%为40/42、10%为65/64、20%为102/95；五月/六月20%均打平。,merge-ready/tables/T-R5-03-capacity-direction.csv,九项底表已备，替换结论,本人合稿，5号核
+I03,P1,3,Word p2 / P011,同选2937人被写成同一批2937客户,50和46命中已说明名单身份不同；共同的是候选样本、容量和条件。,merge-ready/role03-corrections.md,英文替换句已备,本人合稿
+I04,P1,3,Word p5 Table T-R3-04 / CSV variant vs model_label,F1/F2六行全标成F0,原CSV variant区分F0_base/F1_delivery/F2_review；仅显示标签错误，六行均值/SD等与金表吻合。,merge-ready/tables/T-R3-04-corrected.csv,保留数字并恢复变体身份,本人合稿，3号核标签
+I05,P1,2,Word p1–2 / P005–P006 and P012,四条公式丢失，后文仍引用四个E-R2编号,DOCX零OMML，实际PDF在numeric fields are后跳过公式；已交draft.md四式完整。,merge-ready/role02-equations.md,从原MD恢复，无需重跑/重交,本人合稿
+I06,P1,5,Word p1 / P002–P004,所有比较同协议/三期完全独立/任意校准都不改变排名等泛化,主线与80/20扩展不同；四月此前已见且三期重叠；群CV有固定H05条件；严格单调单模型校准才有保序性质。,merge-ready/role05-corrected-draft.md,限定对象后的替换稿已备,本人合稿，5号核
+I07,P1,5,Word p3 Table 1 / P012,三期主表缺两条recency且P/R单位与全稿规则不同,应为三方法×三期9行；补五月57、六月48命中及N/正例/K，P/R统一百分比。,merge-ready/tables/T-R5-01-complete-top10.csv,完整九行表已备,本人合稿
+I08,P1,5,Word p2/p4–5 / P007/P021,配对正例捕获被泛称正确/错误，未显著被写成未发现有意义差异,实为已观测复购者中两个名单的独有捕获；p未调多重比较，未检出不代表等效/无实质差异。,merge-ready/role05-corrected-draft.md,原6个计数和p值吻合，解释修订已备,本人合稿，5号核
+I09,P1,3/5,3号references.csv / 5号Word全文,支持段落核读与文献绑定尚未齐,3号五篇期刊明确写reading pending；5号无文献/引用清单。都不能从候选池元数据升级为全文核验。,references/support-status.csv,存在性/候选已核；最终逐句引用支持待补,3/5号及本人合稿
+I10,P2,all,各稿排版与稳定资产ID,字体、表格、编号、引用、拼接需统一,Word页数3/4/5/4/6共22，不是合稿页数；2/3号表字小，3号表跨页，5号图多面板字号需按最终尺寸适配。,MERGE-PLAN.md,正常合稿工作，不要求成员学LaTeX或重做全部,本人
+I11,P2,4,ZIP role-04/~$le04_Report_Draft.docx and ~WRL0003.tmp,夹入Word锁文件和临时文件,锁文件不是坏掉的正式稿，核心DOCX可读；两项不计成果、不公开，完整原包库外保留。,receipt.json,已识别并排除发布,本人

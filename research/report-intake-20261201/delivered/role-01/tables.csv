@@ -1,0 +1,13 @@
+﻿asset_id,stage,unit,records,snapshot,use,history_start_inclusive,history_end_exclusive,label_start_inclusive,label_end_exclusive,customers,positives,note
+T-R1-01,Orders,order rows,99441,,,,,,,,,One row per order ID.
+T-R1-01,Order items,item rows,112650,,,,,,,,,One row per order ID and item number.
+T-R1-01,Customers,order-associated customer records,99441,,,,,,,,,"One row per customer ID. There are 96,096 distinct buyer keys."
+T-R1-01,Item totals,orders with matched items,98666,,,,,,,,,One merchandise total and freight total per order with item rows.
+T-R1-01,Joined orders,order rows,99441,,,,,,,,,775 missing item totals. All customer keys matched.
+T-R1-01,With approval time,order rows,99281,,,,,,,,,Excluded 160 orders without an approval timestamp.
+T-R1-01,Eligible orders,eligible orders,98652,,,,,,,,,Excluded 629 remaining orders with missing item totals. Eligible orders have a positive merchandise total.
+T-R1-02,,distinct buyers within the snapshot,,2017-10-01,Training,2017-04-01,2017-10-01,2017-10-01,2017-12-30,21160,211,buyer can recur across dates
+T-R1-02,,distinct buyers within the snapshot,,2018-01-01,Development,2017-07-01,2018-01-01,2018-01-01,2018-04-01,29368,230,buyer can recur across dates
+T-R1-02,,distinct buyers within the snapshot,,2018-04-01,Fixed-model evaluation,2017-10-01,2018-04-01,2018-04-01,2018-06-30,37813,299,buyer can recur across dates
+T-R1-02,,distinct buyers within the snapshot,,2018-05-01,Stability check,2017-11-01,2018-05-01,2018-05-01,2018-07-30,40025,284,buyer can recur across dates
+T-R1-02,,distinct buyers within the snapshot,,2018-06-01,Stability check,2017-12-01,2018-06-01,2018-06-01,2018-08-30,39804,271,buyer can recur across dates

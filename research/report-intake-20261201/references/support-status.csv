@@ -1,0 +1,11 @@
+key,roles,doi_url,verification_scope,supports_only
+kapoor2023,1,https://doi.org/10.1016/j.patter.2023.100804,publisher metadata/abstract verified this intake; member gives L2/L3.1 reading position,"Availability-at-prediction/leakage principle, not proof this dataset has no leakage"
+saito2015,2/3/5,https://doi.org/10.1371/journal.pone.0118432,metadata/abstract previously verified; role02 explicitly reports relevant body read; role03 says pending,PR interpretation under imbalance; do not use it to prove AP versus trapezoid PR AUC difference
+cox1958,3,https://doi.org/10.1111/j.2517-6161.1958.tb00292.x,metadata verified; role03 supporting passage pending; 1959 correction noted,Binary/logistic model background only
+breiman2001,3,https://doi.org/10.1023/A:1010933404324,metadata/abstract verified in prior source pack; role03 passage pending,Random-forest model family
+friedman2001,3,https://doi.org/10.1214/aos/1013203451,metadata/abstract verified in prior source pack; role03 passage pending,"Boosting family, not a CatBoost-specific journal origin"
+hegarcia2009,3,https://doi.org/10.1109/TKDE.2008.239,metadata/abstract verified in prior source pack; role03 passage pending,Imbalance overview; actual weights require implementation evidence
+lloyd1982,4,https://doi.org/10.1109/TIT.1982.1056489,metadata verified; member reports pp131–132; not newly full-text audited here,Centre updates/least squares method foundation
+rousseeuw1987,4,https://doi.org/10.1016/0377-0427(87)90125-7,metadata verified; member reports pp60–61,"Silhouette concept, not verified Olist k sweep"
+wilson1927,5,https://doi.org/10.1080/01621459.1927.10502953,metadata verified candidate available; not cited in submitted role5.docx,Conditional binomial interval definition
+mcnemar1947,5,https://doi.org/10.1007/BF02295996,metadata verified candidate available; not cited in submitted role5.docx,Matched capture indicator foundation; actual exact calculation from project code

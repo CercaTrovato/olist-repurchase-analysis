@@ -1,0 +1,82 @@
+{
+  "checks": [
+    {
+      "check": "Role02 fixed feature results",
+      "rows": 9,
+      "columns": [
+        "N",
+        "positive_count",
+        "K",
+        "hits",
+        "precision",
+        "recall",
+        "AP",
+        "ROC_AUC"
+      ],
+      "numeric_match": true
+    },
+    {
+      "check": "Role03 CV numeric rows",
+      "rows": 6,
+      "columns": [
+        "cv_hits_mean",
+        "cv_hits_std",
+        "cv_ap_mean",
+        "cv_roc_auc_mean"
+      ],
+      "numeric_match": true
+    },
+    {
+      "check": "Role04 current-profiles.csv",
+      "rows": 3,
+      "columns": [
+        "n",
+        "positives",
+        "R_median",
+        "M_median",
+        "r3_F0_selected",
+        "r3_F0_hits"
+      ],
+      "numeric_match": true
+    },
+    {
+      "check": "Role04 r3-group-methods.csv",
+      "rows": 9,
+      "columns": [
+        "hits",
+        "cluster_1_selected",
+        "cluster_1_hits"
+      ],
+      "numeric_match": true
+    },
+    {
+      "check": "CV positive support versus selected capacity",
+      "October_positive_total": 211,
+      "validation_N": 4232,
+      "selected_K": 424,
+      "stratified_positive_counts": [
+        42,
+        43
+      ],
+      "reason": "211 positives split across five stratified folds; 424 is ceil(0.1*4232), not positive support."
+    },
+    {
+      "check": "Role03 H04 seven-model table",
+      "rows": 7,
+      "numeric_match": true
+    },
+    {
+      "check": "Role03 group CV",
+      "rows": 3,
+      "numeric_match": true
+    }
+  ],
+  "original_docx_count": 5,
+  "original_attachments": 6,
+  "duplicate_role01_docx_same_sha256": true,
+  "new_model_fits": 0,
+  "test_rescoring": false,
+  "complete_top10_rows": 9,
+  "capacity_comparisons": 9,
+  "source_rows_used": 27
+}

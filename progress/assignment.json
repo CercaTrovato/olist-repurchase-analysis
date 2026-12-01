@@ -7,20 +7,20 @@
   "board_scope": "active",
   "group": "Six Sigma",
   "my_role": "业务目标与项目统筹（6 号）",
-  "summary": "按本人已认可模板完成6号英文初稿：摘要244词、正文979词，8页独立组件，含2矢量图/2表/3式/5引用，自动交叉引用和BibTeX已编译核阅，独立风险抽检通过。六岗主要子节现齐，整份报告仍待统一合稿/引用支持/本人及全组通读。封面学号待核；本轮Canvas侧栏停登录页，最新增量未核，不标可提交。",
+  "summary": "按本人已认可模板完成6号英文初稿：摘要244词、正文979词，8页独立组件，含2矢量图/2表/3式/5引用，自动交叉引用和BibTeX已编译核阅，独立风险抽检通过。六岗主要子节现齐，整份报告仍待统一合稿/引用支持/本人及全组通读。六人封面资料已在本地私有稿配齐；本轮Canvas侧栏停登录页，最新增量未核，不标可提交。",
   "stage": "6号英文稿已备｜六岗素材进入统一合稿",
-  "updated_at": "2026-12-01T11:59:10+08:00",
+  "updated_at": "2026-12-01T12:17:11+08:00",
   "reviewed_at": "2026-12-01",
   "progress_as_of": "2026-12-01",
   "task_scope_complete": false,
   "next_action": {
-    "title": "本人核阅6号内容，采用已核五岗素材和必要修补统一合稿；合并引用/自动编号与图表、补学号并核Canvas最新要求，组织实际全组通读。",
+    "title": "本人核阅6号内容并统一合稿；合并引用/自动编号和图表，核Canvas最新要求后组织实际全组通读。",
     "owner": "本人统筹合稿与核阅",
     "basis": "proposed"
   },
   "blockers": [
     "整份报告尚未统一合稿：引用支持、图表/公式自动编号、去重复、20–25页与实际全组通读未完成。",
-    "封面其他组员学号未核齐；Canvas当前需登录，最新格式/通知未在本轮回读。"
+    "Canvas当前需登录，最新格式/通知未在本轮回读。"
   ],
   "tasks": [
     {
@@ -148,7 +148,7 @@
       "title": "最终报告与复现核验",
       "status": "in_progress",
       "owner": "全组",
-      "note": "1–5号已核收，6号本轮已写工作稿并独立抽样核；主要子节齐，完整报告尚未融合/全组通读/提交。",
+      "note": "1–5号已核收，6号本轮已写工作稿并独立抽样核；主要子节齐，完整报告尚未融合/全组通读/提交。 12/1六人封面资料在私有稿配齐，整稿其他门槛不变。",
       "evidence": [
         "local-team-guide",
         "report-page",
@@ -164,7 +164,8 @@
         "report-intake-20261201",
         "report-intake-findings-20261201",
         "role06-draft-20261201",
-        "role06-pdf-20261201"
+        "role06-pdf-20261201",
+        "cover-status-20261201"
       ]
     },
     {
@@ -1728,6 +1729,14 @@
       "locator": "https://github.com/CercaTrovato/olist-repurchase-analysis/blob/main/research/role06-report-20261201/review/independent-review.md",
       "observed_at": "2026-12-01",
       "sha256": "6601529c778571a2c10867917e8a246c1fa6d23d661007153a8314cac194877e"
+    },
+    {
+      "id": "cover-status-20261201",
+      "kind": "web",
+      "label": "本地封面资料已配齐（不含学号值）",
+      "locator": "https://github.com/CercaTrovato/olist-repurchase-analysis/blob/main/research/cover-status-20261201/status.json",
+      "observed_at": "2026-12-01",
+      "sha256": "99996c87f5bcbba714a004060858c137e39de693831e47b7f60771db3f6cacd3"
     }
   ]
 }

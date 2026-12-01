@@ -5,9 +5,9 @@
   "root_thread_id": "01a1b491-403e-7651-9aba-13e5b647af93",
   "model": "gpt-6.1-sol",
   "status": "ready_for_review",
-  "updated_at": "2026-12-01T11:59:10+08:00",
-  "summary": "按本人已认可模板完成6号英文初稿：摘要244词、正文979词，8页独立组件，含2矢量图/2表/3式/5引用，自动交叉引用和BibTeX已编译核阅，独立风险抽检通过。六岗主要子节现齐，整份报告仍待统一合稿/引用支持/本人及全组通读。封面学号待核；本轮Canvas侧栏停登录页，最新增量未核，不标可提交。",
-  "report_path": "IS6400_Business_Data_Analytics/assignment/graded/A06-group-project/notes/supervision-role06-20261201.md",
+  "updated_at": "2026-12-01T12:17:11+08:00",
+  "summary": "按本人已认可模板完成6号英文初稿：摘要244词、正文979词，8页独立组件，含2矢量图/2表/3式/5引用，自动交叉引用和BibTeX已编译核阅，独立风险抽检通过。六岗主要子节现齐，整份报告仍待统一合稿/引用支持/本人及全组通读。六人封面资料已在本地私有稿配齐；本轮Canvas侧栏停登录页，最新增量未核，不标可提交。",
+  "report_path": "IS6400_Business_Data_Analytics/assignment/graded/A06-group-project/notes/supervision-cover-20261201.md",
   "decisions": [
     {
       "id": "IS6400-D01",
@@ -286,6 +286,17 @@
       "status": "decided",
       "answer": "本人认可样张，明确交叉引用、真实期刊/URL、首次全称、加粗图表标签和正文/题注不同写法；授权整理分工并发布GitHub。",
       "answer_source": "本会话本人2026-11-27直接消息；成员承接和内部时间不是本次已确认事实。"
+    },
+    {
+      "id": "IS6400-COVER-MAPPING-20261201",
+      "question": "所供组员身份资料的两处昵称与成员对应是否正确？",
+      "recommendation": "按本人确认补本地封面，不公开学号。",
+      "options": [
+        "确认对应并补本地封面"
+      ],
+      "status": "decided",
+      "answer": "本人答对的；六人资料配齐并生成私有稿。",
+      "answer_source": "本会话2026-12-01截图及本人后续确认；身份数值不进入本公开记录。"
     }
   ]
 }

@@ -4,7 +4,7 @@
   "course": "IS6400",
   "as_of": "2026-12-01",
   "timezone": "Asia/Shanghai",
-  "source_revision": "129888a043e68153016e4ee32dd1ff29d1b3ac204d28e7dcc7379dfe078165f8",
+  "source_revision": "d41a2579f991308f902e31b8719f52f56a36a61682913e05f2a7db6d8d762f19",
   "repository_url": "https://github.com/CercaTrovato/olist-repurchase-analysis",
   "stale": false,
   "scheduling_policy": {
@@ -50,23 +50,6 @@
       "date_state": "past_due_unverified"
     },
     {
-      "id": "write-role-06",
-      "title": "6号LI Binxiong报告子节与素材首稿（建议）",
-      "owner": "6号 · LI Binxiong",
-      "status": "needs_review",
-      "personal_action": "本人核阅6号内容并统一合稿；合并引用/自动编号和图表，核Canvas最新要求后组织实际全组通读。",
-      "readiness": "ready",
-      "target": {
-        "value": "2026-11-30T22:00:00+08:00",
-        "precision": "datetime",
-        "basis": "proposed"
-      },
-      "blocked_by": [],
-      "estimated_minutes": null,
-      "observed_on": "2026-12-01",
-      "date_state": "past_due_unverified"
-    },
-    {
       "id": "date-slides-target",
       "title": "补存已提交 Slides 的独立回执（不重交）",
       "owner": "本人或实际提交人提供记录",
@@ -85,10 +68,10 @@
     },
     {
       "id": "delivery",
-      "title": "六岗草稿已备，完整报告统一融合",
+      "title": "25页合稿已备，整稿认可与提交待完成",
       "owner": "全组；本人负责统筹",
       "status": "in_progress",
-      "personal_action": "本人核阅6号内容并统一合稿；合并引用/自动编号和图表，核Canvas最新要求后组织实际全组通读。",
+      "personal_action": "本人及全组通读25页合稿，按页码返回必要修订；确认最终内容和报告提交代表，再作提交前核查及本人正式上传。",
       "readiness": "ready",
       "target": {
         "value": null,
@@ -97,7 +80,7 @@
       },
       "blocked_by": [],
       "estimated_minutes": null,
-      "observed_on": "2026-11-27",
+      "observed_on": "2026-12-01",
       "date_state": "unscheduled"
     },
     {
@@ -119,10 +102,10 @@
     },
     {
       "id": "my-delivery",
-      "title": "本人下一步：核6号并统一合稿",
+      "title": "本人下一步：通读25页合稿并统筹修订",
       "owner": "本人 · 统筹",
       "status": "in_progress",
-      "personal_action": "本人核阅6号内容并统一合稿；合并引用/自动编号和图表，核Canvas最新要求后组织实际全组通读。",
+      "personal_action": "本人及全组通读25页合稿，按页码返回必要修订；确认最终内容和报告提交代表，再作提交前核查及本人正式上传。",
       "readiness": "ready",
       "target": {
         "value": null,
@@ -131,7 +114,7 @@
       },
       "blocked_by": [],
       "estimated_minutes": null,
-      "observed_on": "2026-11-27",
+      "observed_on": "2026-12-01",
       "date_state": "unscheduled"
     },
     {

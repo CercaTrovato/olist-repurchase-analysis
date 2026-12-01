@@ -1,0 +1,63 @@
+{
+  "pages": 25,
+  "executive_summary_pages": [
+    2
+  ],
+  "chapter_count": 6,
+  "figures": 6,
+  "tables": 11,
+  "equations": 8,
+  "all_numbered_objects_referenced": true,
+  "duplicate_labels": false,
+  "unresolved_references": false,
+  "overfull_boxes": 0,
+  "underfull_alignment_notices": 2,
+  "body_font_bp": 11,
+  "body_baseline_bp": 22,
+  "author_visual_check": {
+    "viewed_pages": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25
+    ],
+    "method": "five contact sheets of rendered pages; then full page6 after repairing clipped legend",
+    "table_caption_gap": "visually separated on Tables I–XI, including user-reported extension table",
+    "remaining_layout_notes": "Figure6 occupies a dedicated float page; two harmless underfull alignment notices, no overfull boxes"
+  },
+  "independent_review": "Completed once by uninvolved gpt-6.1-sol; scope and findings in review/independent-review.md",
+  "new_model_fits": 0,
+  "formal_submission": false,
+  "writing_check": {
+    "rule": "_meta/作业规范.md §4b",
+    "scope": "full source paragraphs, generated tables/captions and extracted PDF text",
+    "removed": "undelivered-private-table caveat and member-intake bookkeeping from formal prose",
+    "retained": "scientifically material limits, actual protocol distinctions and truthful one-sentence Codex assistance",
+    "body_nonnumeric_bold": "none; explicit user-approved caption label exception"
+  },
+  "source_verification": "claim-data-map and reference-support; not full-text certification of every historical journal",
+  "table_caption_extra_gap_bp": 8,
+  "caption_below_skip_bp": 6,
+  "table_title_to_rule_effective_gap_bp": 14
+}

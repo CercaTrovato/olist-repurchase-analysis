@@ -1,0 +1,4 @@
+rule,evaluation_date,strategy,family,scope,capacity,pool_N,K,hits,precision,recall,captured_G,G_share,captured_orders,long_seats,long_hits,long_G,zero_score_count,zero_score_long_count,boundary_score,boundary_tie_pool_count,boundary_tie_selected_count,boundary_tie_unselected_count,reference
+p,2018-01-01,single,p_wlr,global,0.1,29368,2937,43.0,0.0146407899216887,0.1869565217391304,4598.15,0.1508664035941648,52.0,79.0,2.0,177.0,0.0,0.0,0.0114167767042431,1.0,1.0,0.0,
+purchase_F_M,2018-01-01,single,p_wlr,global,0.1,29368,2937,37.0,0.0125978890023833,0.1608695652173913,6557.400000000001,0.2151498656912839,45.0,938.0,7.0,1974.54,0.0,0.0,2.846122848832335,1.0,1.0,0.0,
+expected_G,2018-01-01,single,p_wlr,global,0.1,29368,2937,30.0,0.010214504596527,0.1304347826086956,5857.29,0.1921790887874614,38.0,740.0,6.0,1655.66,0.0,0.0,1.7492160496463358,1.0,1.0,0.0,

@@ -1,0 +1,19 @@
+[
+  {
+    "key": "vancalster2019",
+    "doi": "10.1186/s12916-019-1466-7",
+    "scope": "Publisher main discussion of calibration and distinction from discrimination; clinical methodological opinion, no e-commerce outcome transferred.",
+    "read_on": "2026-12-01"
+  },
+  {
+    "key": "shmueli2010",
+    "doi": "10.1214/10-STS330",
+    "scope": "Published abstract and introduction p289; prediction versus causal explanation only, not full-article verification.",
+    "read_on": "2026-12-01"
+  },
+  {
+    "key": "gammadoc",
+    "scope": "Official log link, alpha and parameter definitions; actual settings/features from frozen project code, not current defaults.",
+    "read_on": "2026-12-01"
+  }
+]

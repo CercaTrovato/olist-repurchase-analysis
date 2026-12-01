@@ -7,20 +7,20 @@
   "board_scope": "active",
   "group": "Six Sigma",
   "my_role": "业务目标与项目统筹（6 号）",
-  "summary": "按本人已认可模板完成6号英文初稿：摘要244词、正文979词，8页独立组件，含2矢量图/2表/3式/5引用，自动交叉引用和BibTeX已编译核阅，独立风险抽检通过。六岗主要子节现齐，整份报告仍待统一合稿/引用支持/本人及全组通读。六人封面资料已在本地私有稿配齐；本轮Canvas侧栏停登录页，最新增量未核，不标可提交。",
-  "stage": "6号英文稿已备｜六岗素材进入统一合稿",
-  "updated_at": "2026-12-01T12:17:11+08:00",
+  "summary": "六岗内容已按认可模板合成25页英文报告审阅版：封面/一页摘要/六章/参考文献，6图11表8式16引用；表题间距已修，自动引用、关键数据与独立风险抽检已核。六人学号只在本地封面，公开稿无学号。12/1侧栏Canvas实核截止12/6 23:59及20–25页/11号字/双倍行距。本人及全组整稿通读、修订确认和正式提交仍待。",
+  "stage": "25页合稿已备｜本人及全组通读待确认",
+  "updated_at": "2026-12-01T12:45:49+08:00",
   "reviewed_at": "2026-12-01",
   "progress_as_of": "2026-12-01",
   "task_scope_complete": false,
   "next_action": {
-    "title": "本人核阅6号内容并统一合稿；合并引用/自动编号和图表，核Canvas最新要求后组织实际全组通读。",
-    "owner": "本人统筹合稿与核阅",
+    "title": "本人及全组通读25页合稿，按页码返回必要修订；确认最终内容和报告提交代表，再作提交前核查及本人正式上传。",
+    "owner": "本人统筹与全组实际核阅",
     "basis": "proposed"
   },
   "blockers": [
-    "整份报告尚未统一合稿：引用支持、图表/公式自动编号、去重复、20–25页与实际全组通读未完成。",
-    "Canvas当前需登录，最新格式/通知未在本轮回读。"
+    "25页合稿尚待本人及全组实际通读、必要修订与最终内容认可。",
+    "正式报告提交代表及实际上传/成功回执待确认；尚未正式提交。"
   ],
   "tasks": [
     {
@@ -148,7 +148,7 @@
       "title": "最终报告与复现核验",
       "status": "in_progress",
       "owner": "全组",
-      "note": "1–5号已核收，6号本轮已写工作稿并独立抽样核；主要子节齐，完整报告尚未融合/全组通读/提交。 12/1六人封面资料在私有稿配齐，整稿其他门槛不变。",
+      "note": "六岗内容已按认可模板合成25页英文报告审阅版：封面/一页摘要/六章/参考文献，6图11表8式16引用；表题间距已修，自动引用、关键数据与独立风险抽检已核。六人学号只在本地封面，公开稿无学号。12/1侧栏Canvas实核截止12/6 23:59及20–25页/11号字/双倍行距。本人及全组整稿通读、修订确认和正式提交仍待。",
       "evidence": [
         "local-team-guide",
         "report-page",
@@ -165,7 +165,10 @@
         "report-intake-findings-20261201",
         "role06-draft-20261201",
         "role06-pdf-20261201",
-        "cover-status-20261201"
+        "cover-status-20261201",
+        "report-merge-20261201",
+        "report-merge-review-20261201",
+        "report-merge-canvas-20261201"
       ]
     },
     {
@@ -1737,6 +1740,38 @@
       "locator": "https://github.com/CercaTrovato/olist-repurchase-analysis/blob/main/research/cover-status-20261201/status.json",
       "observed_at": "2026-12-01",
       "sha256": "99996c87f5bcbba714a004060858c137e39de693831e47b7f60771db3f6cacd3"
+    },
+    {
+      "id": "report-merge-20261201",
+      "kind": "web",
+      "label": "六岗25页统一合稿与源包",
+      "locator": "https://github.com/CercaTrovato/olist-repurchase-analysis/blob/main/research/report-merge-20261201/README.md",
+      "observed_at": "2026-12-01",
+      "sha256": "0f012bcb80db6955071d66eb63a84908e4ed9613b6a06616c1bb8301aaaabb3b"
+    },
+    {
+      "id": "report-merge-pdf-20261201",
+      "kind": "web",
+      "label": "公开合稿PDF（无学号）25页",
+      "locator": "https://github.com/CercaTrovato/olist-repurchase-analysis/blob/main/research/report-merge-20261201/IS6400_Report.pdf",
+      "observed_at": "2026-12-01",
+      "sha256": "328a7b86be99b42451ae60f9c8cbb02cd0745f626b8cc8a09ee3060029457301"
+    },
+    {
+      "id": "report-merge-review-20261201",
+      "kind": "web",
+      "label": "合稿独立风险抽检",
+      "locator": "https://github.com/CercaTrovato/olist-repurchase-analysis/blob/main/research/report-merge-20261201/review/independent-review.md",
+      "observed_at": "2026-12-01",
+      "sha256": "81b3c2c799eecb0b175dee90fbe0719ab7d3f12bdc3ff929186ea105800a20fb"
+    },
+    {
+      "id": "report-merge-canvas-20261201",
+      "kind": "web",
+      "label": "12/1侧栏实核当前报告要求",
+      "locator": "https://github.com/CercaTrovato/olist-repurchase-analysis/blob/main/research/report-merge-20261201/evidence/canvas-requirements-20261201.json",
+      "observed_at": "2026-12-01",
+      "sha256": "6e45f4c32e7097a4a46ebe749b5650906bb48821a7ca5f44eaa81b088b96cd41"
     }
   ]
 }

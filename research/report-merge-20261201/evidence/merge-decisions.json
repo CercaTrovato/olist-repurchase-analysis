@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-01",
+  "user_approved": "Role 06 draft except table-title spacing; proceed with full merge",
+  "new_model_fits": 0,
+  "new_customer_scores": 0,
+  "capacity_changes_not_model_reselection": true,
+  "adopted_intake_corrections": [
+    "role02 four omitted Word equations restored",
+    "role03 equal-sized lists, not same identities",
+    "role03 corrected CV variants; main text reports only two F0 rows",
+    "role05 42/43 positives per CV fold, not 424",
+    "role05 separate full-October and fit/calibration protocols",
+    "role05 April prior exploration and dependent later windows",
+    "role05 restore May/June recency rows",
+    "role05 capacity ordering can reverse",
+    "role05 calibration/ensemble rank boundary",
+    "role05 positive-only paired tests and no equivalence claim"
+  ],
+  "private_student_numbers_publication": false,
+  "all_six_roles_integrated": true,
+  "formal_submission": false,
+  "table_caption_extra_gap_bp": 8,
+  "caption_below_skip_bp": 6,
+  "table_title_to_rule_effective_gap_bp": 14
+}

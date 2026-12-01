@@ -1,0 +1,4 @@
+cell,role,rows,unique_customers,positive_rows,unique_positive_customers,duplicate_customer_rows,target_order_rows,unique_target_orders,repeated_target_order_rows,max_label_end,future_gmv_total
+2018-01-01__single,fit,16928,16928,169,169,0,183,183,0,2017-12-30,23006.72
+2018-01-01__single,cal,4232,4232,42,42,0,47,47,0,2017-12-30,4721.1
+2018-01-01__single,eval,29368,29368,230,230,0,248,248,0,2018-04-01,30478.29

@@ -1,0 +1,13 @@
+\begin{table}[!htbp]
+\centering\tablecap{Source Records and Order Eligibility\label{tab:flow}}
+\begin{tabularx}{\linewidth}{@{}Xrl@{}}\toprule
+Stage & Records & Unit or action\\\midrule
+Orders & 99,441 & One row per order\\
+Order items & 112,650 & Order and item number\\
+Customers & 99,441 & 96,096 persistent buyer keys\\
+Order item totals & 98,666 & Aggregate before joining\\
+Joined orders & 99,441 & 775 without item totals\\
+With approval & 99,281 & 160 excluded\\
+Eligible orders & 98,652 & 629 further exclusions\\
+\bottomrule\end{tabularx}
+\end{table}

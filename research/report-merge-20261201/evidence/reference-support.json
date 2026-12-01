@@ -1,0 +1,18 @@
+{
+  "olist2021": "Official Kaggle version 2 metadata; accessed Dec 1; source data, not a journal.",
+  "shmueli2010": "Published Statistical Science abstract and opening p289 read in Role06 batch; only predictive versus causal/explanatory distinction claimed.",
+  "projectdata": "Own aggregate project evidence pinned to c7485e6d; not independent external validation.",
+  "kapoor2023": "Published Patterns article DOI and PMC full text; current Dec1 metadata/summary and intake timing-leakage passage; only predictor-time leakage principle claimed.",
+  "breiman2001": "Publisher abstract read in intake; ensemble-tree method only.",
+  "friedman2001": "Published Annals of Statistics abstract recorded in intake; stagewise boosting only; not a CatBoost journal article.",
+  "catdoc": "Official CatBoost parameter documentation; implementation source, not journal evidence for own results.",
+  "hegarcia2009": "Published IEEE TKDE metadata/abstract intake; class-imbalance background. Exact settings from saved model-parameters.",
+  "lloyd1982": "Member support record pp131–132 mean-centre conditions; journal least-squares principle only, no proof of optimal k.",
+  "apdoc": "Official sklearn API read Dec1: recall-increment-weighted AP, not trapezoidal interpolation; API formula support only, no claim current docs establish historical package version.",
+  "saito2015": "Published PLOS ONE metadata/abstract and role02 support record; precision–recall under imbalance, not AP/trapezoid equivalence.",
+  "wilson1927": "Verified JASA publication metadata and interval method; numeric stored intervals checked against aggregate counts, conditional limitations explicit.",
+  "mcnemar1947": "Published Psychometrika metadata; paired-discordance principle only. Exact algorithm documented separately via SciPy.",
+  "binomdoc": "Official SciPy API read Dec1: two-sided test at p0.5; saved six pairs independently recalculated in intake.",
+  "vancalster2019": "Published BMC Medicine main text read Role06 batch; calibration/discrimination and mean-rate limitation; general concept used, no claim clinical validation transfers to Olist.",
+  "gammadoc": "Official sklearn GammaRegressor API read Role06 batch; log link and estimator parameters. Own four-field specification from exact stored code excerpt."
+}

@@ -1,0 +1,73 @@
+[
+  {
+    "item": "III / Tables I–III / Figure 1",
+    "owner": "roles 01/02",
+    "data": [
+      "dataset-flow.csv",
+      "class-support.csv",
+      "source-field-time-audit.csv",
+      "service-field-definitions.csv"
+    ],
+    "support": "原始粒度、时点与过滤；role02方程从已交MD恢复"
+  },
+  {
+    "item": "IV-A / V-A / Table IV / Figure 2",
+    "owner": "role03",
+    "data": [
+      "h04-screening.csv",
+      "model-parameters.csv"
+    ],
+    "support": "H04单独7配置，主线8字段；不混R3 AUC"
+  },
+  {
+    "item": "IV-B / V-D / Tables V, IX / Figure 4",
+    "owner": "role04 + role03",
+    "data": [
+      "r3-group-methods.csv",
+      "current-profiles.csv",
+      "fixed-long79.csv"
+    ],
+    "support": "R3群模型、固定79和覆盖；H05固定k3"
+  },
+  {
+    "item": "V-B / Table VI",
+    "owner": "role02 formulas; repair26 fits",
+    "data": [
+      "feature-experiment-results.csv",
+      "feature-experiment-plan.json",
+      "feature-transform-fit.csv"
+    ],
+    "support": "G1/G2新固定run，不与R3F1/F2混同"
+  },
+  {
+    "item": "IV-C / V-C / Tables VII–VIII / Figure 3",
+    "owner": "role05 adopted corrections",
+    "data": [
+      "frozen-test-metrics.csv",
+      "frozen-test-paired.csv",
+      "T-R5-01-complete-top10.csv",
+      "T-R3-04-corrected.csv"
+    ],
+    "support": "完整九行、配对positive-only、条件区间、CV42/43正例"
+  },
+  {
+    "item": "V-E / Tables X–XI / Figures 5–6",
+    "owner": "role06",
+    "data": [
+      "role06-T-R6-01-fit-cal-eval.csv",
+      "T-R6-02-value-comparison.csv",
+      "F09-probability-diagnostics.csv",
+      "role06-protocol.json",
+      "extension-value-capacity.csv"
+    ],
+    "support": "原已审6号数值复用；169正例Gamma四字段"
+  },
+  {
+    "item": "VI-B / Equation 8",
+    "owner": "role04",
+    "data": [
+      "trial-plan.csv"
+    ],
+    "support": "10,654每臂，未实施内容试验"
+  }
+]

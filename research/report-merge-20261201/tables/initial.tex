@@ -1,0 +1,13 @@
+\begin{table}[!htbp]
+\centering\tablecap{H04 Initial January Screening; $N=29{,}368$, $K=2{,}937$\label{tab:initial}}
+\begin{tabularx}{\linewidth}{@{}Xrrrrr@{}}\toprule
+Method & Hits & Precision (\%) & Recall (\%) & AP & ROC AUC\\\midrule
+Ordinary LR & 46 & 1.566 & 20.000 & 0.0282 & 0.5778\\
+Weighted LR & 50 & 1.702 & 21.739 & 0.0298 & 0.5820\\
+Random forest & 44 & 1.498 & 19.130 & 0.0176 & 0.5862\\
+Weighted forest & 36 & 1.226 & 15.652 & 0.0115 & 0.5605\\
+CatBoost & 45 & 1.532 & 19.565 & 0.0236 & 0.5865\\
+Weighted CatBoost & 35 & 1.192 & 15.217 & 0.0123 & 0.5280\\
+Recency rule & 30 & 1.021 & 13.043 & 0.0086 & 0.5225\\
+\bottomrule\end{tabularx}
+\end{table}

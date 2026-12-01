@@ -1,0 +1,15 @@
+\begin{table}[!htbp]
+\centering\tablecap{Historical Inputs and Service Candidates\label{tab:features}}
+\begin{tabularx}{\linewidth}{@{}lX@{}}\toprule
+Field & Customer-level definition\\\midrule
+Recency ($R$) & Days since latest eligible approval\\
+Frequency ($F$) & Eligible orders in the six-month history\\
+Merchandise ($M$) & Sum of item prices, excluding freight\\
+Item-row average & Mean item-row count per eligible order\\
+Freight share & Freight / (merchandise + freight)\\
+Recent activity & Order count and merchandise total in latest 30 days\\
+State & Exported customer state; categorical\\
+G1 service fields & Pending deliveries, logged mean delivery days, missing flag\\
+G2 review fields & Mean valid answered score, review coverage, missing flag\\
+\bottomrule\end{tabularx}
+\end{table}

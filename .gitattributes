@@ -45,3 +45,10 @@ research/role06-report-20261201/**/*.csv whitespace=cr-at-eol
 research/role06-report-20261201/**/*.json whitespace=cr-at-eol
 research/role06-report-20261201/**/*.svg whitespace=-blank-at-eol,-blank-at-eof,cr-at-eol
 research/role06-report-20261201/IEEEtran.cls whitespace=-blank-at-eol,-blank-at-eof
+
+# Preserve reviewed merged-report and original IEEE class bytes.
+research/report-merge-20261201/** -text
+research/report-merge-20261201/**/*.csv whitespace=cr-at-eol
+research/report-merge-20261201/**/*.json whitespace=cr-at-eol
+research/report-merge-20261201/**/*.svg whitespace=-blank-at-eol,-blank-at-eof,cr-at-eol
+research/report-merge-20261201/IEEEtran.cls whitespace=-blank-at-eol,-blank-at-eof

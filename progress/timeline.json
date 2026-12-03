@@ -3,10 +3,10 @@
   "assignment_id": "IS6400-A06",
   "course": "IS6400",
   "timezone": "Asia/Shanghai",
-  "as_of": "2026-12-01",
-  "basis_revision": "10f7c2a21aab22c096454f0cda5c91b0d62960bad3e0713323592fb2446a83b7",
+  "as_of": "2026-12-03",
+  "basis_revision": "557f4c9d15c531c322f9deaab102602c068399a6175073461772c2de0e612319",
   "repository_url": "https://github.com/CercaTrovato/olist-repurchase-analysis",
-  "summary": "六岗内容已按认可模板合成25页英文报告审阅版：封面/一页摘要/六章/参考文献，6图11表8式16引用；表题间距已修，自动引用、关键数据与独立风险抽检已核。六人学号只在本地封面，公开稿无学号。12/1侧栏Canvas实核截止12/6 23:59及20–25页/11号字/双倍行距。本人及全组整稿通读、修订确认和正式提交仍待。",
+  "summary": "已按本人12/3决定采纳4号修订并生成25页最终报告：IV-B/V-D/VI-B更新，Table IX复购率、Figure4和Equation8统一，6图11表8式17引用；本轮定向独立复核已完成，未新增训练或评分。公开稿无学号，含学号PDF/可编辑源只在本地。文件定稿与正式提交分开：12/3侧栏停登录页，最新Canvas增量待核，未正式上传。",
   "date_policy": "日期建议不等于承诺；未知实际开始、完成日期与工时保留 null。",
   "items": [
     {
@@ -709,15 +709,15 @@
     },
     {
       "id": "delivery",
-      "title": "25页合稿已备，整稿认可与提交待完成",
+      "title": "25页最终文件已备，正式上传待完成",
       "status": "in_progress",
       "owner": "全组；本人负责统筹",
       "owner_role": "team",
       "scope": "team",
-      "summary": "六岗内容已按认可模板合成25页英文报告审阅版：封面/一页摘要/六章/参考文献，6图11表8式16引用；表题间距已修，自动引用、关键数据与独立风险抽检已核。六人学号只在本地封面，公开稿无学号。12/1侧栏Canvas实核截止12/6 23:59及20–25页/11号字/双倍行距。本人及全组整稿通读、修订确认和正式提交仍待。",
+      "summary": "已按本人12/3决定采纳4号修订并生成25页最终报告：IV-B/V-D/VI-B更新，Table IX复购率、Figure4和Equation8统一，6图11表8式17引用；本轮定向独立复核已完成，未新增训练或评分。公开稿无学号，含学号PDF/可编辑源只在本地。文件定稿与正式提交分开：12/3侧栏停登录页，最新Canvas增量待核，未正式上传。",
       "deliverable": "按同一版结论交 Slides、讲稿与报告，再核排练和提交回执。",
-      "next_action": "本人及全组通读25页合稿，按页码返回必要修订；确认最终内容和报告提交代表，再作提交前核查及本人正式上传。",
-      "my_next_action": "本人及全组通读25页合稿，按页码返回必要修订；确认最终内容和报告提交代表，再作提交前核查及本人正式上传。",
+      "next_action": "使用12/3最终版做上传前核对，登录Canvas复核最新要求并确认报告提交代表；由本人执行正式上传及保存成功回执。",
+      "my_next_action": "使用12/3最终版做上传前核对，登录Canvas复核最新要求并确认报告提交代表；由本人执行正式上传及保存成功回执。",
       "depends_on": [
         "ppt-a-first-draft-review",
         "date-slides"
@@ -770,7 +770,7 @@
       },
       "started_on": null,
       "completed_on": null,
-      "observed_on": "2026-12-01",
+      "observed_on": "2026-12-03",
       "estimated_minutes": null,
       "state_basis": "Slides 本人确认已提交；课堂展示/报告与回执独立核验仍分别待完成。",
       "evidence": [
@@ -930,20 +930,25 @@
           "observed_on": "2026-12-01",
           "status": "in_progress",
           "note": "制作/独立风险样本和Canvas要求已核，转整稿实际通读。"
+        },
+        {
+          "observed_on": "2026-12-03",
+          "status": "in_progress",
+          "note": "按本人决定完成4号修订与最终文件，未正式上传。"
         }
       ]
     },
     {
       "id": "my-delivery",
-      "title": "本人下一步：通读25页合稿并统筹修订",
+      "title": "本人下一步：核Canvas并准备正式上传",
       "status": "in_progress",
       "owner": "本人 · 统筹",
       "owner_role": "me",
       "scope": "team",
-      "summary": "六岗内容已按认可模板合成25页英文报告审阅版：封面/一页摘要/六章/参考文献，6图11表8式16引用；表题间距已修，自动引用、关键数据与独立风险抽检已核。六人学号只在本地封面，公开稿无学号。12/1侧栏Canvas实核截止12/6 23:59及20–25页/11号字/双倍行距。本人及全组整稿通读、修订确认和正式提交仍待。",
+      "summary": "已按本人12/3决定采纳4号修订并生成25页最终报告：IV-B/V-D/VI-B更新，Table IX复购率、Figure4和Equation8统一，6图11表8式17引用；本轮定向独立复核已完成，未新增训练或评分。公开稿无学号，含学号PDF/可编辑源只在本地。文件定稿与正式提交分开：12/3侧栏停登录页，最新Canvas增量待核，未正式上传。",
       "deliverable": "完成核对或交接，并将实际答复更新回任务记录。",
-      "next_action": "本人及全组通读25页合稿，按页码返回必要修订；确认最终内容和报告提交代表，再作提交前核查及本人正式上传。",
-      "my_next_action": "本人及全组通读25页合稿，按页码返回必要修订；确认最终内容和报告提交代表，再作提交前核查及本人正式上传。",
+      "next_action": "使用12/3最终版做上传前核对，登录Canvas复核最新要求并确认报告提交代表；由本人执行正式上传及保存成功回执。",
+      "my_next_action": "使用12/3最终版做上传前核对，登录Canvas复核最新要求并确认报告提交代表；由本人执行正式上传及保存成功回执。",
       "depends_on": [],
       "dependency_gates": [],
       "acceptance": [
@@ -960,7 +965,7 @@
       },
       "started_on": null,
       "completed_on": null,
-      "observed_on": "2026-12-01",
+      "observed_on": "2026-12-03",
       "estimated_minutes": null,
       "state_basis": "11/26 本人确认 11/25 展示已完成、无教师反馈；最终报告正文未开始，当前先确认审计采用范围及六岗认领，不编造内部承诺日期。正式报告截止由独立 deadline 入口保留。",
       "evidence": [
@@ -1087,6 +1092,11 @@
           "observed_on": "2026-12-01",
           "status": "in_progress",
           "note": "制作/独立风险样本和Canvas要求已核，转整稿实际通读。"
+        },
+        {
+          "observed_on": "2026-12-03",
+          "status": "in_progress",
+          "note": "按本人决定完成4号修订与最终文件，未正式上传。"
         }
       ]
     },
@@ -2039,9 +2049,9 @@
       "owner": "全组；提交代表待确认",
       "owner_role": "team",
       "scope": "team",
-      "summary": "25页合稿已完成作者核验和一次独立风险抽检；本人及全组实际通读仍待。",
+      "summary": "本轮4号修订已合入并独立定向复核；全组实际通读记录未另收到。",
       "deliverable": "报告合稿、复跑与核数（建议）",
-      "next_action": "本人及全组通读25页合稿，按页码返回必要修订；确认最终内容和报告提交代表，再作提交前核查及本人正式上传。",
+      "next_action": "使用12/3最终版做上传前核对，登录Canvas复核最新要求并确认报告提交代表；由本人执行正式上传及保存成功回执。",
       "my_next_action": null,
       "depends_on": [
         "date-report-sections"
@@ -2061,7 +2071,7 @@
       },
       "started_on": "2026-12-01",
       "completed_on": null,
-      "observed_on": "2026-12-01",
+      "observed_on": "2026-12-03",
       "estimated_minutes": null,
       "state_basis": "沿用原截止记录；内部节点为建议，日期已过不自动标迟交。",
       "evidence": [
@@ -2087,13 +2097,13 @@
     {
       "id": "date-report-freeze",
       "title": "形成报告合稿待审版（建议）",
-      "status": "planned",
+      "status": "done",
       "owner": "全组；提交代表待确认",
       "owner_role": "team",
       "scope": "team",
-      "summary": "6号统一融合，5号核关键数字/引用；尚不是全组定稿确认。",
+      "summary": "本人要求按4号修订定稿，12/3最终文件已生成；原内部日期为建议，实际本日完成。正式上传另记。",
       "deliverable": "团队核准报告定稿（建议）",
-      "next_action": "收齐各岗素材并完成统一结构、编号、缩写和引用整合。",
+      "next_action": "使用12/3最终版做上传前核对，登录Canvas复核最新要求并确认报告提交代表；由本人执行正式上传及保存成功回执。",
       "my_next_action": null,
       "depends_on": [
         "date-report-review"
@@ -2102,8 +2112,11 @@
       "acceptance": [
         {
           "id": "receipt",
-          "label": "对应交件或活动有可核完成记录",
-          "status": "unknown"
+          "label": "本人指定修订的最终文件已产生",
+          "status": "pass",
+          "evidence": [
+            "report-final-20261203"
+          ]
         }
       ],
       "target": {
@@ -2112,8 +2125,8 @@
         "basis": "proposed"
       },
       "started_on": null,
-      "completed_on": null,
-      "observed_on": "2026-11-26",
+      "completed_on": "2026-12-03",
+      "observed_on": "2026-12-03",
       "estimated_minutes": null,
       "state_basis": "沿用原截止记录；内部节点为建议，日期已过不自动标迟交。",
       "evidence": [
@@ -2138,6 +2151,11 @@
           "status": "planned",
           "note": "12/4定位合稿待审版，12/5全组通读另列；原内部节点为建议。",
           "previous_title": "团队核准报告定稿（建议）"
+        },
+        {
+          "observed_on": "2026-12-03",
+          "status": "done",
+          "note": "只完成最终文件制作，不代表正式提交或全组实际通读。"
         }
       ],
       "milestone_kind": "internal"
@@ -4330,9 +4348,9 @@
       "owner": "4号 · CHEN Hanyu",
       "owner_role": "team",
       "scope": "team",
-      "summary": "对应英文首稿与素材已收到并核读；主体可进入合稿。",
+      "summary": "12/3收到成员修订并按本人决定合入IV-B/V-D/VI-B；核心数值与方法边界已核。",
       "deliverable": "Word/Markdown英文稿、图表/公式/底数据/图源/引用及未决问题。",
-      "next_action": "本人按核收报告合稿；针对具体问题核引用支持和修订。",
+      "next_action": "使用12/3最终版做上传前核对，登录Canvas复核最新要求并确认报告提交代表；由本人执行正式上传及保存成功回执。",
       "my_next_action": null,
       "depends_on": [
         "report-writing-release-20261127"
@@ -4383,6 +4401,11 @@
           "status": "done",
           "note": "本人提供实际回传；收件与合稿修订/成员认可分开。",
           "previous_status": "planned"
+        },
+        {
+          "observed_on": "2026-12-03",
+          "status": "done",
+          "note": "新回传已采纳定稿，不推定成员读过全篇。"
         }
       ],
       "milestone_kind": "internal"
@@ -4688,7 +4711,57 @@
           "note": "完成制作与抽检，整体内容认可/正式提交仍待。"
         }
       ]
+    },
+    {
+      "id": "report-final-20261203",
+      "title": "4号修订及25页最终文件制作完成",
+      "status": "done",
+      "owner": "本人统一处理（Codex辅助）",
+      "owner_role": "me",
+      "scope": "supporting",
+      "summary": "已按本人12/3决定采纳4号修订并生成25页最终报告：IV-B/V-D/VI-B更新，Table IX复购率、Figure4和Equation8统一，6图11表8式17引用；本轮定向独立复核已完成，未新增训练或评分。公开稿无学号，含学号PDF/可编辑源只在本地。文件定稿与正式提交分开：12/3侧栏停登录页，最新Canvas增量待核，未正式上传。",
+      "deliverable": "25页最终PDF/可编辑LaTeX与公开源包；私有封面另存。",
+      "next_action": "使用12/3最终版做上传前核对，登录Canvas复核最新要求并确认报告提交代表；由本人执行正式上传及保存成功回执。",
+      "my_next_action": null,
+      "depends_on": [
+        "report-merge-20261201"
+      ],
+      "dependency_gates": [],
+      "acceptance": [
+        {
+          "id": "made",
+          "label": "指定修订已定稿并定向复核",
+          "status": "pass",
+          "evidence": [
+            "report-final-20261203",
+            "report-final-review-20261203"
+          ]
+        }
+      ],
+      "target": {
+        "value": null,
+        "precision": "unknown",
+        "basis": "unknown"
+      },
+      "started_on": "2026-12-03",
+      "completed_on": "2026-12-03",
+      "observed_on": "2026-12-03",
+      "estimated_minutes": null,
+      "state_basis": "本环节只验收制作与发布准备，不推定成员承接/正文/正式提交。",
+      "evidence": [
+        {
+          "label": "12/3最终报告",
+          "url": "https://github.com/CercaTrovato/olist-repurchase-analysis/blob/main/research/report-final-20261203/README.md"
+        }
+      ],
+      "history": [
+        {
+          "observed_on": "2026-12-03",
+          "status": "done",
+          "note": "最终文件已制作，正式上传未发生。"
+        }
+      ]
     }
   ],
-  "basis_management_revision": "c795b57d11da8e2377e17e232bd35f2b0105677a1f5aa8e0e3371aebfa747069"
+  "basis_management_revision": "d57da0b53502753c0d58dd56df01340849221278408563243be51142ca11b240"
 }

@@ -5,9 +5,9 @@
   "root_thread_id": "01a1b491-403e-7651-9aba-13e5b647af93",
   "model": "gpt-6.1-sol",
   "status": "ready_for_review",
-  "updated_at": "2026-12-01T12:45:49+08:00",
-  "summary": "六岗内容已按认可模板合成25页英文报告审阅版：封面/一页摘要/六章/参考文献，6图11表8式16引用；表题间距已修，自动引用、关键数据与独立风险抽检已核。六人学号只在本地封面，公开稿无学号。12/1侧栏Canvas实核截止12/6 23:59及20–25页/11号字/双倍行距。本人及全组整稿通读、修订确认和正式提交仍待。",
-  "report_path": "IS6400_Business_Data_Analytics/assignment/graded/A06-group-project/notes/supervision-merge-20261201.md",
+  "updated_at": "2026-12-03T16:54:21+08:00",
+  "summary": "已按本人12/3决定采纳4号修订并生成25页最终报告：IV-B/V-D/VI-B更新，Table IX复购率、Figure4和Equation8统一，6图11表8式17引用；本轮定向独立复核已完成，未新增训练或评分。公开稿无学号，含学号PDF/可编辑源只在本地。文件定稿与正式提交分开：12/3侧栏停登录页，最新Canvas增量待核，未正式上传。",
+  "report_path": "IS6400_Business_Data_Analytics/assignment/graded/A06-group-project/notes/supervision-final-20261203.md",
   "decisions": [
     {
       "id": "IS6400-D01",
@@ -308,6 +308,17 @@
       "status": "decided",
       "answer": "本人确认无其他问题，指出表题过近；已授权合稿。",
       "answer_source": "本会话2026-12-01最新消息；不等于认可尚未看到的整稿或正式提交。"
+    },
+    {
+      "id": "IS6400-ROLE04-FINAL-20261203",
+      "question": "是否按4号修订更新并生成最终版？",
+      "recommendation": "采用修订，编号统一并保留两处已核边界。",
+      "options": [
+        "按修订定稿"
+      ],
+      "status": "decided",
+      "answer": "本人明确要求按这份修改改内容、编号统一，生成最终版。",
+      "answer_source": "本会话2026-12-03用户原话；不包含正式提交授权。"
     }
   ]
 }

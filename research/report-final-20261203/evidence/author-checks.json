@@ -1,0 +1,68 @@
+{
+  "pages": 25,
+  "executive_summary_pages": [
+    2
+  ],
+  "chapter_count": 6,
+  "figures": 6,
+  "tables": 11,
+  "equations": 8,
+  "all_numbered_objects_referenced": true,
+  "duplicate_labels": false,
+  "unresolved_references": false,
+  "overfull_boxes": 0,
+  "underfull_alignment_notices": 1,
+  "body_font_bp": 11,
+  "body_baseline_bp": 22,
+  "author_visual_check": {
+    "viewed_pages": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25
+    ],
+    "method": "five contact sheets of current rendered pages; final cover label then separately rechecked",
+    "issues": "none; retained known Figure6 dedicated float page"
+  },
+  "independent_review": "Completed once on the changed sections and affected pages; scope in review/independent-review.md",
+  "new_model_fits": 0,
+  "formal_submission": false,
+  "table_caption_extra_gap_bp": 8,
+  "caption_below_skip_bp": 6,
+  "table_title_to_rule_effective_gap_bp": 14,
+  "references": 17,
+  "other_body_source_unchanged": true,
+  "unchanged_assets": 86,
+  "numbering_verified": {
+    "Table IX": "profiles",
+    "Figure 4": "coverage",
+    "Equation 8": "trial"
+  },
+  "writing_check": {
+    "scope": "full formal source and extracted PDF; changed member text checked in context",
+    "non_numeric_bold": "none except user-approved caption labels",
+    "private_management_in_paper": false,
+    "truthful_Codex_statement": true
+  }
+}

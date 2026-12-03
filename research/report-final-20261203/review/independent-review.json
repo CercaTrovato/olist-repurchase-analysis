@@ -1,0 +1,99 @@
+{
+  "date": "2026-12-03",
+  "reviewer": "/root/role04_final_review",
+  "reviewer_participated_in_writing": false,
+  "scope": [
+    "IV-B",
+    "V-D",
+    "VI-B",
+    "Table IX",
+    "Figure 4",
+    "Equation 8",
+    "new Rousseeuw reference"
+  ],
+  "candidate_pdf_sha256": "e4ccd7f65ed7b3de11f9e611b6b1f3416216b0a738feab53a5288a91a1a0ee70",
+  "candidate_pages": 25,
+  "visual_pages": [
+    10,
+    16,
+    17,
+    18,
+    22,
+    23,
+    24
+  ],
+  "independently_rerendered_and_viewed_pages": [
+    16,
+    18
+  ],
+  "defects": [],
+  "severity_counts": {
+    "P0": 0,
+    "P1": 0,
+    "P2": 0
+  },
+  "decision": "scoped_pass",
+  "content_revision_released": true,
+  "full_report_reaudit": false,
+  "formal_submission": false,
+  "canvas_latest_increment_verified": false,
+  "reference_live_readback": "attempted but unavailable; local metadata and existing support record checked",
+  "new_fits": 0,
+  "new_scores": 0,
+  "git_operations": 0,
+  "independent_data_checks": {
+    "segment_rates_percent": [
+      "0.686",
+      "0.730",
+      "3.983"
+    ],
+    "global_group1_seats": [
+      73,
+      181,
+      518
+    ],
+    "global_hits": [
+      50,
+      50,
+      49
+    ],
+    "fixed79_hits": [
+      2,
+      2,
+      1
+    ],
+    "other_groups_lost_hits": 3,
+    "trial_per_arm_normal_approx": 10653.675226615267,
+    "trial_per_arm_ceil": 10654,
+    "trial_total": 21308,
+    "trial_shortfall": 8978
+  },
+  "unreviewed": [
+    "private cover/identity",
+    "unchanged chapters and experiments",
+    "all 86 asset byte comparisons independently",
+    "all reference full texts",
+    "fresh Canvas contents"
+  ],
+  "input_sha256": {
+    "IS6400_Report.pdf": "e4ccd7f65ed7b3de11f9e611b6b1f3416216b0a738feab53a5288a91a1a0ee70",
+    "IS6400_Report.tex": "403b7d09d2ff42b39da88c92d06adafa367fba36d25d9beecb62fe8f860e64a0",
+    "sources/Role04_Report_Revised.md": "dc9fccf700cec9e63453feebd78b1a70069628fb694ec0dcde2b7e00c03054ce",
+    "tables/profiles.tex": "e0e0e9c1ff24079cbcad044b86c49408c0ff38c7d9246bcdb8c79c6b0003631c",
+    "data/current-profiles.csv": "51236520d7d1919d40017086f04fb89908f5af8677ae7fd70b47dc23897e924c",
+    "data/cluster-rfm-distributions.csv": "55e606744bfb0ca688d533d9a536b0a472eadfe0c33c41a97e9c76daae17bdcc",
+    "data/r3-group-methods.csv": "8aba93c0c0f417e8c1f2a599051472f0a1f0ba35c79385b858cd2bac6c854ace",
+    "data/fixed-long79.csv": "ff5b4682f929406b127235007b0dc18f07e540bfd9c6f60b7b12d32333f4ad7f",
+    "data/trial-plan.csv": "f6d2122c75d1b06b58d0d647f23783719c5c88fbd1275b7156c8eca8dd6e603d",
+    "data/trial-theme-support.csv": "4b164f930c0192f6fe3a9b3e74b6e9bc847f125d7e877852dc1d5cb0c00b02a4",
+    "evidence/source-diff.patch": "bb8177045d62e950925a67d7db7f091ab8b9359c3efa48137f6e57af62050610",
+    "evidence/change-record.json": "6da81b2befbd660f9c83d63e40a899f372faec31581b843e17cce2cecdc24d20",
+    "evidence/author-checks.json": "b203e7c5e0a23c16333e54d5649ad23f76b692ef166811b75aade70af4737c2b",
+    "evidence/unchanged-source-verification.json": "20c2955fa9d97072cb36f44600560fc2c706dd91ef3d06e57d947d6cebde3aca",
+    "evidence/reference-support.json": "482eead27d72d3eaba1b67c4b264bd145bc33e75e9da147b25e7af57c60a02f2",
+    "evidence/canvas-access-20261203.json": "b9050dae9bb2b63c88da3f38aa893b14347da1d85a1ef300bde591a35d23ac68",
+    "references.bib": "2789912b1e74f3564e8dec634815ad4b1ebcab7f695ac785a2273f4f1c1a4291",
+    "IS6400_Report.aux": "587f2d6500fc5bb3e7511977370c52a187a25ed9f54ea17e5ddad7d5defeb890"
+  },
+  "report_markdown_sha256": "b83a5346c68e174b7550e58145c5e0d8f12cd0d5ceafbb277a84cd23b37a5809"
+}

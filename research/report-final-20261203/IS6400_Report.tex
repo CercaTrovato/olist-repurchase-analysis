@@ -1,0 +1,288 @@
+\RequirePackage[T1]{fontenc}
+\documentclass[11pt,a4paper,journal,onecolumn]{IEEEtran}
+\usepackage[a4paper,margin=25mm,headheight=14bp,headsep=6mm,footskip=11mm]{geometry}
+\usepackage{fontspec}
+\setmainfont{Times New Roman}[SmallCapsFeatures={Letters=SmallCaps}]
+\usepackage{graphicx,amsmath,amssymb,array,booktabs,tabularx,xurl,placeins}
+\usepackage[unicode,hidelinks,pdfencoding=auto]{hyperref}
+\hypersetup{pdftitle={IS6400 Six Sigma Group Project Report},pdfauthor={Team Six Sigma},pdfsubject={Olist repeat-purchase prediction and segmentation}}
+\urlstyle{same}
+\makeatletter
+\renewcommand\normalsize{\fontsize{11bp}{22bp}\selectfont}
+\renewcommand\small{\fontsize{11bp}{22bp}\selectfont}
+\renewcommand\footnotesize{\fontsize{11bp}{22bp}\selectfont}
+\def\ps@sample{\def\@oddhead{\normalfont\fontsize{11bp}{13bp}\selectfont IS6400\hfil Six Sigma Report}\let\@evenhead\@oddhead\def\@oddfoot{\normalfont\fontsize{11bp}{13bp}\selectfont\hfil\thepage\hfil}\let\@evenfoot\@oddfoot}
+\newcommand{\tablecap}[1]{\begingroup\def\@captype{table}\caption{#1}\endgroup}
+\newcommand{\figurecap}[1]{\begingroup\def\@captype{figure}\caption{#1}\endgroup}
+% Course convention: full Figure/Table in prose; only caption labels are bold.
+\long\def\@makecaption#1#2{%
+ \vskip\abovecaptionskip
+ \begingroup\normalsize
+ \def\sampletable{table}%
+ \ifx\@captype\sampletable
+  \centering\textbf{Table \Roman{table}.}\par
+  \textsc{#2}\par\vskip8bp
+ \else
+  \noindent\textbf{Fig. \arabic{figure}.}\ #2\par
+ \fi
+ \endgroup\vskip\belowcaptionskip
+}
+
+\renewenvironment{thebibliography}[1]{\normalsize\list{[\arabic{enumiv}]}{\setlength{\labelwidth}{15bp}\setlength{\labelsep}{5bp}\setlength{\leftmargin}{20bp}\setlength{\itemsep}{5bp}\setlength{\parsep}{0pt}\usecounter{enumiv}}\raggedright\sloppy}{\endlist}
+\makeatother
+\setlength{\parindent}{1em}
+\setlength{\parskip}{0pt}
+\setlength{\tabcolsep}{5bp}
+\renewcommand{\arraystretch}{1}
+\setlength{\abovedisplayskip}{8bp}
+\setlength{\belowdisplayskip}{8bp}
+\setlength{\abovedisplayshortskip}{6bp}
+\setlength{\belowdisplayshortskip}{6bp}
+\widowpenalty=10000\clubpenalty=10000
+\emergencystretch=1em
+
+\setlength{\textfloatsep}{13bp}
+\setlength{\intextsep}{13bp}
+\setlength{\floatsep}{13bp}
+\setlength{\abovecaptionskip}{7bp}
+\setlength{\belowcaptionskip}{6bp}
+\renewcommand{\topfraction}{.93}
+\renewcommand{\bottomfraction}{.85}
+\renewcommand{\textfraction}{.08}
+\renewcommand{\floatpagefraction}{.7}
+\setcounter{topnumber}{3}\setcounter{bottomnumber}{2}\setcounter{totalnumber}{4}
+\begin{document}
+\normalsize\pagestyle{sample}
+\begin{center}\vspace*{12mm}
+{\fontsize{14bp}{22bp}\selectfont IS6400 Business Data Analytics\par}\vspace{9mm}
+{\fontsize{24bp}{30bp}\selectfont Finding Repeat Buyers\\with Limited Capacity\par}\vspace{5mm}
+{\fontsize{14bp}{22bp}\selectfont Prediction and Customer Segmentation on Olist\par}\vspace{12mm}
+Team Six Sigma\\[4mm]
+\input{cover-members.tex}
+\vspace{10mm}\par Group Project Final Report\\3 December 2026
+\end{center}\clearpage
+\begin{center}\textsc{Executive Summary}\end{center}
+This project studies repeat purchasing among customers in the Brazilian Olist marketplace dataset. A customer-management team with limited outreach capacity needs a practical way to prioritise existing customers. We construct customer snapshots from information available before prediction and observe qualifying purchases over the following 90 days.
+
+In the initial seven-configuration development comparison, weighted logistic regression selected 2,937 customers and captured 50 repeat buyers, compared with 30 for the recency rule. Separate delivery/review field checks did not improve the primary hit count. Fixed-model later-period checks varied: weighted versus ordinary logistic regression captured 65/64 buyers in April, 65/67 in May and 59/53 in June. The evidence supports a useful reference model, with performance monitored over time.
+
+Segmentation explains the composition of the list. The longer-inactive single-order group contained 90 January repeat buyers, but the global reference list captured only two. Such profiles identify coverage gaps and content hypotheses even when adding a group label does not increase total hits.
+
+A separate probability/value extension illustrates a different objective. At the same list size, probability ranking captured 43 buyers and 4,598.15 Brazilian reais (BRL) in observed merchandise amount; a historical value score captured 37 buyers and BRL6,557.40. These are retrospective amounts, not additional revenue caused by contact.
+
+We recommend matching the ranking rule to the business objective, checking group coverage and evaluating proposed content through a controlled pilot. Operational use requires current data, contact permission and cost information.
+\clearpage
+\section{Introduction}\label{sec:introduction}
+We study repeat purchasing in Olist's anonymised Brazilian marketplace transaction records from 2016--2018~\cite{olist2021}. For a customer-management team with limited outreach capacity, the practical question is which existing customers to prioritise and how to understand the resulting list. Contacting every previous buyer consumes resources; choosing only the most recent buyers is simple, but may overlook other useful purchase-history patterns.
+
+The project combines a customer ranking with behavioural profiles. The ranking prioritises customers under a fixed list capacity. Segmentation shows which types of customers occupy those places and which are missed. Together they provide a clearer basis for deciding what to investigate and test. Predictive performance and causal explanation serve different purposes~\cite{shmueli2010}; our purchase predictions do not identify the effect of sending a message.
+
+We first compare fixed prediction configurations on a common development cohort. We then examine additional service fields, customer-group coverage and saved-model performance in later periods. A separate probability/value extension asks whether a different business objective changes the list. This sequence connects the data construction to the eventual business recommendation, while keeping experiments with different fitting protocols distinct.
+
+\section{Problem Statement}\label{sec:problem}
+The primary question is: at a prediction date, which eligible existing customers should appear on a limited-capacity shortlist? The outcome is at least one qualifying purchase in the next 90 days. Each comparison holds the candidate cohort and list size $K$ constant. The 10\% capacity is an experimental comparison point; an operating capacity would depend on actual resources and costs. Success means finding more observed repeat buyers within those places, supported by precision, recall and ranking diagnostics.
+
+A second question concerns coverage: which customer groups are underrepresented in the list, and what common characteristics do missed repeat buyers share? This information can guide content ideas without imposing a quota or claiming a predictive improvement. A segment label describes historical behaviour; it does not by itself establish a customer's willingness to respond to a campaign.
+
+The value extension asks whether covering future merchandise amount changes the list. More buyers need not mean more merchandise. Historical purchases evaluate rankings; a controlled intervention is needed to evaluate the effect of acting on a list.
+
+\clearpage
+\section{Data Description and Preparation}\label{sec:data}
+\subsection{Data Sources and Record Grain}\label{sec:source}
+We used the Brazilian E-Commerce Public Dataset released by Olist on Kaggle~\cite{olist2021}. Its nine source tables describe anonymised transactions across Brazilian marketplaces. The main analysis uses orders, order items and customers for approval times, merchandise prices, freight and buyer identifiers. Delivery and review timestamps support supplementary service fields. The 99,441 customer records contain 96,096 distinct persistent buyer keys. Project tables and figures use the saved aggregate records and experiment registry~\cite{projectdata}.
+
+An order can contain several item rows. We summed item prices and freight separately by order identifier before joining these totals to orders. We then joined customers through the order-associated customer identifier. The persistent buyer key links the same anonymous buyer across orders. Aggregating items first prevents multiple item rows from multiplying an order's contribution to customer features. Both joins preserved 99,441 order rows and every customer key matched. Table~\ref{tab:flow} records the row counts and subsequent eligibility filters.
+\input{tables/flow.tex}
+
+Of 775 orders without matched item totals, 146 also lacked approval times. These were already among the first 160 excluded orders. Removing the remaining 629 orders with missing merchandise totals left 98,652 eligible orders. This sequential accounting avoids counting overlapping exclusions twice. Eligibility requires a recorded approval timestamp and a known, positive merchandise total, excluding freight. Final exported order status is not used to reconstruct historical eligibility.
+
+\subsection{Customer Snapshots, History and Labels}\label{sec:windows}
+Each modelling row is a buyer snapshot identified by a persistent buyer key and prediction date $t$. A buyer enters the cohort if at least one eligible order was approved in the preceding six calendar months. The history interval is $[t-6\text{ calendar months},t)$; the outcome interval is $[t,t+90\text{ days})$. Starts are included and ends excluded. Approval time determines when an order belongs to history or outcome.
+
+Let $N_{i,t}^{(90)}$ count eligible orders for buyer $i$ approved in the 90-day outcome interval. The label is
+\begin{equation}Y_{i,t}=\mathbf{1}\{N_{i,t}^{(90)}\geq1\}.\label{eq:label}\end{equation}
+In Equation~\eqref{eq:label}, the indicator equals one when at least one qualifying purchase occurs and zero otherwise. A valid zero requires complete follow-up within the usable observation period. For the 1 January 2018 snapshot, approvals from 1 July through 31 December 2017 build features; an approval on 1 January contributes to the outcome. The last included outcome day is 31 March.
+
+Figure~\ref{fig:time} and Table~\ref{tab:cohorts} show the sequence. October training labels matured before the January development snapshot. January was used repeatedly for model comparisons and is not a blind final test. Later checks apply saved October-trained models and preprocessing without refitting. April outcomes had previously been explored. May and June provide additional historical checks, with outcome windows overlapping April's by 60 and 29 days. Customers can also recur between snapshots.
+\input{figures/time-insert.tex}
+\input{tables/cohorts.tex}
+
+We used 1 September 2018 as the exclusive working observation cutoff. August has 6,512 purchase timestamps and 6,620 approvals; September has 16 purchases and one approval, and October has four purchases and no approvals. Although purchases extend to 17 October, the approval tail is sparse. All five reported outcome windows end before the cutoff. This is a working boundary for the extract, not proof of source-system completeness.
+
+The audit also found no eligible approvals on 21--23 April. The 641 orders placed on those dates were approved and met eligibility on 24, 25 or 27 April, within the same April outcome window. The gap therefore does not remove those orders from that label window. Purchase dates and approval dates answer different questions; substituting one for the other would change both features and labels.
+
+\subsection{Cleaning and Prediction-Day Availability}\label{sec:availability}
+Features must use information available at prediction time; otherwise evaluation can become optimistic through leakage~\cite{kapoor2023}. We excluded outcome labels, future order counts and future merchandise totals from inputs. The final exported order status was excluded because historical status snapshots are unavailable. State and item values use exported records, with historical stability assumed where revision logs are absent.
+
+For delivery features, a valid actual delivery had to occur on or after purchase and approval and strictly before the snapshot. For reviews, an answered score had to be between one and five, answered before the snapshot and on or after purchase and any recorded review-creation time. We selected the latest eligible answer per order after applying the time filter. A response recorded after prediction cannot replace an earlier answer available at prediction.
+
+A zero recent-order count means no observed qualifying activity during that interval. A missing delivery-time or review-score mean means no valid observation was available. These missing values remain distinct from zero before model-specific training transformations. Imputation, scale parameters and category encodings are learned from training data, as described in Section~\ref{sec:pipeline}.
+
+The static export has no historical revision or ingestion log. Payment and promised-delivery fields, when explored, require assumptions about availability at approval and later revision. We excluded a candidate late-delivery ratio from the new service comparison because the promised date cannot be proven known and unchanged at approval. Event-time filtering reduces a specific leakage risk, but does not establish complete historical source availability.
+
+\subsection{Descriptive Patterns and Candidate Fields}\label{sec:eda}
+Table~\ref{tab:features} summarises the eight shared purchase-history inputs and the additional service candidates. Here recency ($R$) measures days since the latest eligible approval, frequency ($F$) counts historical eligible orders and merchandise ($M$) sums their item prices in Brazilian reais (BRL). Recent activity covers the last 30 days within the six-month history.
+\input{tables/features.tex}
+
+Exploratory data analysis (EDA) screened fourteen prediction-day candidates on October's 21,160 customers, including 211 repeat buyers. The retained groups are G1 fulfilment and G2 reviews. Let $D$ count historical eligible orders with valid delivery before the snapshot, and $V$ those with a valid answered review. With $d$ the mean approval-to-delivery duration in days and $q$ the mean valid star score, the numeric candidates are
+\begin{align}
+u&=F-D,\qquad \ell=\log(1+\max(d,0)),\label{eq:delivery}\\
+c&=V/F,\qquad q=\operatorname{mean}(\text{valid answered stars}).\label{eq:review}
+\end{align}
+Equation~\eqref{eq:delivery} gives pending deliveries and logged delivery duration. Equation~\eqref{eq:review} gives review coverage and the mean score on its original one-to-five scale. Since cohort membership requires $F\geq1$, the review-coverage denominator is positive. Each group also includes a flag for its missing mean. Missing reviews do not mean negative reviews, and the delivery duration is not logged twice downstream.
+
+October pending counts and review coverage are complete. Logged delivery duration is available for 19,131 customers (90.411\%) and mean review score for 19,015 (89.863\%). The corresponding missingness flags are complete. Repeat buyers show slightly more pending orders, shorter logged delivery duration, higher review scores and lower coverage, with descriptive standardised mean differences of 0.170, $-0.163$, 0.186 and $-0.129$. These unadjusted associations do not demonstrate a predictive gain or a causal service effect.
+
+We excluded low-review share because its correlation with retained mean score was 0.860. The fixed development comparison in Section~\ref{sec:newfields} tests whether adding the retained groups improves the agreed shortlist objective. It is separate from earlier R3 delivery/review variants; matching names or field themes do not make experimental runs interchangeable.
+
+\FloatBarrier\clearpage
+\section{Methodology}\label{sec:methods}
+\subsection{Prediction Pipeline and Model Specifications}\label{sec:pipeline}
+We compared three prediction families and a recency rule. Logistic regression (LR) assigns a score from a linear combination of transformed inputs. Random forests aggregate decision trees, allowing nonlinear patterns and interactions~\cite{breiman2001}. Gradient boosting adds trees sequentially to improve the fitted function~\cite{friedman2001}; CatBoost is the implementation used here, with implementation-specific parameters recorded separately~\cite{catdoc}. The recency baseline ranks more recent eligible purchasers first.
+
+The initial H04 screening used the same eight inputs for all six learned configurations. The seven numeric fields received log-one-plus transformations and training-fitted standardisation; state was one-hot encoded. CatBoost in this screening received the shared encoded inputs, rather than the native 141-field representation used by the separate extension. The later R3 pipeline additionally records training-fitted numeric imputation and missingness indicators; categorical missing values use the training mode and unseen categories are ignored. H04 and R3 are retained as separate experiment identities.
+
+Only 211 of October's 21,160 customers were positive, a rate of 0.997\%. We compared ordinary and class-weighted fits to address the imbalance, an established classification concern~\cite{hegarcia2009}. Balanced weights increase the minority class contribution to training loss. They do not duplicate customers or delete negative customers. Development and later cohorts retain their observed class proportions. Ranking scores from weighted loss are not automatically calibrated natural probabilities.
+
+The fixed LR settings were $C=1$, an L2 penalty, the lbfgs solver, tolerance $10^{-4}$, a maximum of 2,000 iterations and seed 2026. Random forests used 300 trees, maximum depth eight, minimum leaf size 20, seed 2026 and two threads. CatBoost used 300 iterations, depth six, learning rate 0.05, L2 leaf regularisation five, Logloss, seed 2026 and two threads. Each family had an ordinary version and a balanced version; CatBoost used its automatic Balanced class weights. Together with recency, this gives seven initial configurations.
+
+These settings were practical fixed starting configurations of moderate complexity. There was no exhaustive search proving globally optimal hyperparameters. We compared tested configurations using January fixed-capacity hits, supported by additional metrics. The resulting choice is the strongest tested development reference for that objective, rather than a universal best model.
+
+For the R3 group comparison, configuration F0 is the global weighted LR reference. Configuration B adds the fixed cluster label to one global weighted LR. Configuration C fits separate weighted LR models for groups zero and one, while the small group two uses the global model as a fallback. Scores are pooled to construct one global list. Group-specific scores were not calibrated across groups, which limits direct comparability of that pooled ranking.
+
+\subsection{Customer Segmentation}\label{sec:clustering}
+We grouped customers by purchase history to examine which buyers a contact list limited to 10\% of the cohort was likely to miss. For each customer, we measured three features over the six months before the snapshot. Recency ($R$) was the number of days since the last eligible order, frequency ($F$) was the number of eligible orders, and monetary value ($M$) was total merchandise spending in Brazilian reais. We kept recency in days and applied $\ln(1+F)$ and $\ln(1+M)$ before standardising all three features. The log transformations reduced the influence of unusually large order counts and spending amounts on the distances between customers.
+
+We fitted the scaler and a three-cluster k-means model using the 21,160 customers in the October 2017 training cohort. The algorithm assigns customers to their nearest centre and updates each centre to the mean of its assigned customers ~\cite{lloyd1982}. The reference fit used seed 42. We used k-means++ initialisation with 20 starts, a maximum of 300 iterations per start, and a convergence tolerance of 0.0001. We then applied the October scaler and centres to the January cohort. Each customer's assignment depended only on purchases recorded before the January snapshot.
+
+Table~\ref{tab:profiles} describes the three January segments. Customers in clusters 0 and 1 had each placed one order during the six-month window. Those in cluster 0 had purchased more recently, while those in cluster 1 had gone longer since their purchase. Cluster 2 contained customers with multiple orders. To check stability, we repeated the fit with random seeds 7 and 91. Compared with the January assignments obtained using seed 42, the adjusted Rand indices were 0.9932 and 0.9939, respectively. The assignments were therefore stable across these seeds with the number of clusters fixed at three. Three clusters were fixed for this analysis; the seed checks do not establish that three is the optimal number. Comparing average silhouette widths across candidate partitions would address the separate question of how many clusters to retain ~\cite{rousseeuw1987}.
+
+\subsection{Validation Design, Metrics and Uncertainty}\label{sec:evaluation}
+October supplies training and January supplies development comparisons. Saved October-trained models and transformations are later applied to April, May and June without refitting. These are fixed-model historical checks, with April previously explored and overlapping windows and customers. They are not three independent prospective blind tests. The probability/value extension uses its own fitting and calibration split in Section~\ref{sec:extension}.
+
+An internal diagnostic uses five stratified folds within October. Each validation fold contains 4,232 customers and each training partition 16,928. With 211 positives in total, validation folds contain 42 or 43 positives. Predictive preprocessing is fitted within each training partition. Group-model cross-validation (CV) is conditional on the October cluster mapping fixed before the folds; it is not a fully nested evaluation of clustering and prediction.
+
+For $N$ candidates and capacity fraction $\alpha$, a method selects its highest scores into $K=\lceil\alpha N\rceil$ places. Ties use ascending anonymous buyer key. Lists have equal size within a comparison, although their members can differ. Let $H$ be selected observed repeat buyers and $P$ the cohort's total repeat buyers. Then
+\begin{equation}\operatorname{Precision@}K=H/K,\qquad\operatorname{Recall@}K=H/P.\label{eq:metrics}\end{equation}
+Equation~\eqref{eq:metrics} separates list concentration from coverage of all positives. Hits $H$ are the primary measure at the common capacity. We also report 5\% and 20\% capacities as sensitivity checks, not as new model fits.
+
+Average precision (AP) summarises precision weighted by recall increments across the full ranking; it is not the trapezoidal area under a precision--recall curve~\cite{apdoc}. The area under the receiver operating characteristic curve (ROC AUC) measures positive--negative pairwise discrimination, accounting for ties. Precision--recall analysis is especially useful with rare positives~\cite{saito2015}. AP and ROC AUC do not change when only $K$ changes while scores remain fixed.
+
+Stored 95\% Wilson intervals provide conditional binomial reference intervals for the precision or recall of a fixed model/list~\cite{wilson1927}. They omit uncertainty from fitting, model search, dependence and temporal drift. CV fold means and standard deviations address a different diagnostic question. Neither should be interpreted as full uncertainty for an operational campaign.
+
+The paired check considers observed repeat buyers selected only by weighted LR and those selected only by its comparator. Under equal positive-capture probability, the two discordant counts are compared through a two-sided exact binomial calculation with probability one-half~\cite{mcnemar1947,binomdoc}. This is a positive-only paired comparison, not overall classification accuracy across all negatives. The checks are secondary and unadjusted for multiplicity. A nonsignificant result does not establish equivalence.
+
+\FloatBarrier\clearpage
+\section{Experiment and Discussion}\label{sec:results}
+\subsection{Initial Screening and Group Models}\label{sec:initial}
+Table~\ref{tab:initial} and Figure~\ref{fig:screening} report the initial H04 screening on January's 29,368 customers and 230 positives. Every method receives 2,937 places. Weighted LR captures 50 repeat buyers, versus 46 for ordinary LR, 45 for CatBoost, 44 for random forest, 36 for weighted forest, 35 for weighted CatBoost and 30 for recency. With $N$ and $K$ fixed, weighted LR also has the highest precision (1.702\%) and recall (21.739\%).
+\input{tables/initial.tex}
+\input{figures/screening-insert.tex}
+
+Weighted LR has the highest AP, 0.0298, while CatBoost has the highest ROC AUC, 0.5865. These measures answer different questions: finding more positives in the first 2,937 positions need not yield the strongest pairwise separation over all thresholds. A uniform random list would contain about 23 positives in expectation at this capacity; that is a mathematical reference, not a separately fitted algorithm or an observed random campaign.
+
+The later R3 comparison uses its own saved F0 pipeline. Table~\ref{tab:groups} shows 50 hits for the global model, 50 after adding the cluster label and 49 for separate models with fallback. H04 weighted LR has ROC AUC 0.5820, while R3 F0 has 0.5817. Matching hit counts do not establish byte-identical scores or lists. We retain each run's own metrics and discuss group coverage in Section~\ref{sec:coverage}.
+\input{tables/groups.tex}
+
+Within October, ordinary F0 averaged 7.0 hits per validation fold (standard deviation 2.55), compared with 6.8 (1.92) for weighted F0. Mean AP was 0.0306 versus 0.0286; mean ROC AUC was 0.5569 versus 0.5418. Each fold's top-10\% capacity is 424, not its number of positives. The small hit difference does not demonstrate a consistent weighting advantage. These fold results are not directly comparable with January's 50 hits because customers, time setting and capacity differ. Conditional group-model CV averaged 6.8 hits for B and 5.8 for C, against F0's 6.8.
+
+\subsection{Additional Delivery and Review Fields}\label{sec:newfields}
+The 26 November repair run compared three fixed configurations: F0 with eight shared fields, G1 adding delivery fields from Equation~\eqref{eq:delivery}, and G2 adding reviews from Equation~\eqref{eq:review}, each with its missingness flag. All used balanced LR with the same $C=1$, L2 penalty, 2,000-iteration limit, $10^{-4}$ tolerance and seed 2026. Fitting used October and evaluation used the already-seen January development cohort. No test-month reselection followed.
+
+New columns were median-imputed and standardised using October only. Base numeric fields kept their log-one-plus transformation; the already logged delivery duration was not logged again and star scores remained on their original scale. This reconstructed-formula run, \texttt{repair-G1G2-20261126}, is recorded separately from the earlier R3 F1/F2 service variants.
+
+Table~\ref{tab:newfields} shows 50, 49 and 48 buyers at the primary capacity. AP declines from 0.0298 to 0.0264 and 0.0220, while ROC AUC rises from 0.5817 to 0.5857 and 0.5898. The new fields improve one all-threshold discrimination metric but not the primary shortlist outcome or AP.
+\input{tables/newfields.tex}
+
+At 5\% capacity ($K=1,469$), F0, G1 and G2 capture 31, 34 and 36 buyers; at 20\% ($K=5,874$), all capture 75. Relative performance therefore depends on capacity. Descriptive separation does not automatically become extra hits at the agreed operating point. Overlap with purchase history and the small positive count are possible explanations, but were not tested as causal mechanisms. The results do not establish that all service information is useless; these particular additions did not improve the primary metric under this protocol.
+
+\subsection{Fixed-Model Later Checks and Robustness}\label{sec:later}
+April has 37,813 customers and 299 positives; May has 40,025 and 284; June has 39,804 and 271. Their 10\% capacities are 3,782, 4,003 and 3,981. Table~\ref{tab:later} keeps all nine method--month rows, including each recency baseline. Weighted versus ordinary LR captures 65/64, 65/67 and 59/53 buyers. Recency captures 45, 57 and 48. May therefore prevents a claim that weighting always gives more hits.
+\input{tables/later.tex}
+
+For April weighted LR, precision is 1.719\% and recall 21.739\%. Their conditional Wilson intervals are 1.351--2.185\% and 17.438--26.757\%. These intervals describe limited positive support under a fixed list, with the restrictions in Section~\ref{sec:evaluation}. They are not a confidence statement about campaign profit or model superiority after selection.
+
+Table~\ref{tab:paired} reports the positive-only paired checks. Weighted-minus-ordinary hit differences are $+1$, $-2$ and $+6$, with discordant counts 9/8, 7/9 and 11/5. Corresponding two-sided exact $p$-values are 1.000, 0.804 and 0.210. No difference is detected at a nominal 5\% level, but the evidence does not establish equivalence or exclude a practically useful difference. The April comparison against recency gives nominal $p=0.012$ before multiplicity adjustment; the other months give 0.366 and 0.135.
+\input{tables/paired.tex}
+
+Figure~\ref{fig:capacity} shows why capacity must be stated with a ranking result. April weighted/ordinary hits are 40/42 at 5\%, 65/64 at 10\% and 102/95 at 20\%. May gives 41/42, 65/67 and 103/103; June gives 38/32, 59/53 and 88/88. Increasing capacity raises hits and recall for these nested lists, while the relative model ordering can reverse or disappear. The reported precision decreases at these points, although monotonic decline is not a mathematical requirement for every ranking. AP and ROC AUC remain unchanged within a saved score ranking.
+\input{figures/capacity-insert.tex}
+
+We report the periods separately. Overlapping outcomes, repeated customers and prior April exploration limit independence. No fresh model fitting or score generation was performed to assemble this report. These results assess the saved configurations historically and motivate monitoring on a genuinely fresh cohort before deployment.
+
+\subsection{Segment Coverage and Missed Buyers}\label{sec:coverage}
+\input{tables/profiles.tex}
+
+Section~\ref{sec:initial} compared the models by how many repeat buyers they captured. Here we examine which customers made it onto the list. Of the 29,368 January customers, 230 placed a qualifying order in the following 90 days. The global weighted logistic regression model selected the 2,937 customers with the highest scores. It selected 674 of the 703 customers with multiple prior orders, capturing 27 of the 28 who went on to repurchase.
+
+The longer-inactive single-order group accounted for 41.984\% of the January cohort but only 2.486\% of the global list. The model selected 73 of the group's 12,330 members. Two of those 73 repurchased, leaving 88 of the group's 90 repeat buyers outside the list. The two single-order groups had similar observed repurchase rates, yet the model captured 21 of the 112 repeat buyers in the more recent group and only two of the 90 in the longer-inactive group.
+
+Figure~\ref{fig:coverage} shows how the allocation changed when the models used segment information. Adding the cluster label to the global model increased the number of longer-inactive customers selected from 73 to 181. The number of repeat buyers captured in that group remained at two. The segmented model selected 518 and captured four. Compared with the original global model, it captured two additional repeat buyers in this segment and three fewer across the other segments combined. The overall totals were 50 for the global model, 50 after adding the cluster label, and 49 for the segmented model. As discussed in Section~\ref{sec:initial}, the segmented model pooled scores without calibrating them across groups, which limits how confidently we can compare scores from different segments.
+
+To examine ranking within the longer-inactive group, we gave each model the same 79 places. The global weighted model and the model with a cluster label each captured two repeat buyers. The segmented model captured one. Giving this segment more places increased its representation on the global list, but the equal-size comparison offers little evidence that the segmented model identified its repeat buyers more effectively.
+\input{figures/coverage-insert.tex}
+
+\subsection{Separate Probability and Value Extension}\label{sec:extension}
+This extension uses a separate fitting and calibration protocol. For the January single-snapshot example, October customers are split 80/20 into disjoint fitting and calibration samples, as shown in Table~\ref{tab:split}. The fitting sample has 169 positive customers and calibration 42. January remains a previously examined development cohort; customers can recur between October and January.
+\input{tables/split.tex}
+
+Ordinary and weighted LR use eight base fields, $C=1$, L2, lbfgs, a 5,000-iteration limit and tolerance $10^{-10}$. Native-input CatBoost uses 141 fields, 300 iterations, depth three, learning rate 0.03 and L2 leaf regularisation ten, with seeds 2026, 2027 and 2028. Numeric missing values are imputed from fitting data; categoricals keep their native representation. No early stopping selects a best iteration. Each model receives its own sigmoid calibration, and the three CatBoost probabilities are then averaged.
+
+For raw score $s_i$, slope $a$ and intercept $b$ fitted on the calibration sample give
+\begin{equation}\hat p_i=\frac{1}{1+\exp[-(a s_i+b)]},\qquad a>0.\label{eq:cal}\end{equation}
+The positive slope in Equation~\eqref{eq:cal} preserves the ordering of one fixed model's scores. Calibration seeks agreement between probabilities and observed frequencies, a different property from discrimination~\cite{vancalster2019}. This does not guarantee that averaging separately calibrated models preserves a base ranking. The full-October ranking model and the 80\% fitting model have different protocols and optimisation settings; their 50 and 43 hits belong to different comparisons.
+
+Figure~\ref{fig:calibration} shows imperfect January calibration. Mean predictions are 0.990\%, 0.985\% and 0.997\%, against the observed 0.783\%. Brier scores, measuring squared probability error, are 0.007769, 0.007758 and 0.007672; log losses are 0.045788, 0.045462 and 0.044864. A mean-rate check alone does not establish calibration across risk levels. Stored LR fits stopped by relative objective change rather than meeting the requested gradient tolerance.
+\input{figures/calibration-insert.tex}
+
+With historical frequency $F_i$ and six-month merchandise $M_i$, a historical-preference score is
+\begin{equation}S_i^{\mathrm{hist}}=\hat p_i F_i M_i.\label{eq:pfm}\end{equation}
+Equation~\eqref{eq:pfm} gives extra priority to frequent, high-spending customers. Since $M_i$ already sums past orders, $F_i$ emphasises frequency again. This is a preference rule, rather than a forecast of future currency. Replacing $F_i$ by $\max(F_i-1,0)$ assigns zero to all 28,665 January single-order customers, making tie-breaking important.
+
+For a monetary target, let $G_i$ be 90-day qualifying merchandise in BRL, $Y_i$ the purchase indicator and $x_i$ available history. We estimate
+\begin{equation}\hat v_i=\hat p_i\hat\mu_+(x_i),\qquad\hat\mu_+(x_i)\approx\mathbb E[G_i\mid Y_i=1,x_i].\label{eq:expected}\end{equation}
+In Equation~\eqref{eq:expected}, a log-link Gamma regression estimates the conditional positive amount from four fields: historical frequency, merchandise total, average order value and maximum order value~\cite{gammadoc}. It uses only the 169 positive fitting customers, fitting-only log-one-plus transformation and standardisation, regularisation $\alpha=1$, 2,000 maximum iterations and tolerance $10^{-8}$. The target is scaled by its fitting mean; predictions are capped at the fitting maximum positive amount.
+
+Table~\ref{tab:value} and Figure~\ref{fig:value} compare three rules using the same calibrated weighted-LR probabilities, candidates and 2,937 places. Probability ranking captures 43 buyers and BRL4,598.15; the historical score captures 37 and BRL6,557.40. Learned expected amount captures 30 and BRL5,857.29. It exceeds probability ranking in amount but not the historical rule in this example. Neither captured amount is additional revenue caused by contact.
+\input{tables/value.tex}
+\input{figures/value-insert.tex}
+
+The wider rolling extension has 18 contexts: November 2017, December 2017 and January 2018, each with single-snapshot or pooled-history training and three probability families. Historical and learned-amount rules each exceed probability ranking in captured merchandise in 15 contexts; learned amount exceeds the historical score in 11. Repeated customers and overlapping outcome windows make these dependent comparisons, not 18 independent trials. The results show an objective trade-off, rather than a validated profit policy.
+
+\FloatBarrier\clearpage
+\section{Conclusion}\label{sec:conclusion}
+\subsection{Business Recommendation}\label{sec:recommendation}
+Use weighted LR as a transparent reference for finding repeat buyers, choosing actual capacity from available resources. It was the strongest tested initial configuration for the fixed-10\% objective, while later-period results show that weighting is not universally superior. Monitor both list concentration and capture of all repeat buyers on fresh cohorts before operational use.
+
+Use segment profiles to explain list composition and omissions. Adding a label did not increase total January hits, but it showed how places shifted. The missed longer-inactive customers provide a concrete topic for a content experiment. Group coverage is a diagnostic for investigating missed opportunities; the evidence does not establish a quota, a guaranteed response or an automatic reason to discard the global ranking.
+
+Keep buyer-finding and amount-oriented objectives explicit. If merchandise coverage matters, compare the historical score and learned-amount rule while adding actual margin and contact-cost information. The retrospective totals demonstrate that more buyers and more merchandise are different targets. They do not measure incremental revenue, lifetime value or profit.
+
+An operating workflow would validate data timing and contact permission, construct the agreed snapshot, apply a frozen transformation and scoring version, then review capacity and group coverage before an authorised campaign. After the 90-day outcome matures, report the same metrics and compare with the chosen reference. Record data and model versions so changes in extraction, policy and performance remain distinguishable.
+
+\subsection{Proposed Content Experiment}\label{sec:trial}
+The longer-inactive group accounted for 90 repeat buyers in January, although few appeared on the global list. We propose testing whether the content of a marketing message affects 90-day repurchase in this group. We would compare a guide to bed, bath, and table products with a general shopping guide. In the corresponding October segment, 838 of 9,121 customers had bought products from this category. This gives us a practical topic to test, even though the proportion was lower than in the October cohort overall.
+
+We would randomly assign eligible customers who can be reached and have agreed to receive marketing messages to the two guides in equal numbers. Both groups would receive one message through the same channel, at the same time, with the same layout and no discount. The primary outcome would be a qualifying purchase within 90 days. Equation~\eqref{eq:trial} shows how we would estimate the difference in repurchase rates. For each group, $y$ counts customers who repurchase and $n$ counts all customers assigned to receive that guide, including those who do not open the message.
+
+\begin{equation}\widehat{\Delta}=\frac{y_{\mathrm{guide}}}{n_{\mathrm{guide}}}-\frac{y_{\mathrm{general}}}{n_{\mathrm{general}}}.\label{eq:trial}\end{equation}
+
+Equation~\eqref{eq:trial} compares two content versions among contacted customers. Estimating the effect of contact itself would require a separate suitable no-contact control and design.
+
+In the historical segment, 90 of 12,330 customers repurchased, a rate of about 0.730\%. A 50\% relative increase would bring that rate to about 1.095\%. Detecting a difference of this size with 80\% power at a two-sided 5\% significance level would require approximately 10,654 customers per group, or 21,308 in total. Even if every customer in the historical segment could participate, the trial would still be 8,978 customers short.
+
+A feasible pilot needs a recruitment estimate and a prespecified follow-up period.
+
+\subsection{Limitations and Next Decisions}\label{sec:limitations}
+January was repeatedly used for development, and April had prior historical exploration. Later windows and customers overlap, limiting independence. The probability extension has only 42 calibration events and 169 positive amount-fitting customers in its January example. Rare events, heavy-tailed amounts and temporal change can affect estimates. Conditional intervals and secondary paired tests do not incorporate all these uncertainties.
+
+The export lacks historical revision and ingestion logs, so event-time filtering does not prove complete source availability. Anonymised historical records contain no live contact permission, channel cost, margin or intervention outcome. The proposed content comparison remains a proposal, and segment names summarise historical behaviour rather than immutable customer types.
+
+The report's aggregate tables, figure data, parameter records and experiment registry are retained with the project evidence~\cite{projectdata}. The later checks reuse saved models without refitting or reselection on those cohorts. The next decisions are to confirm the business objective and practical capacity, verify current data, freeze the implementation and assess a fresh cohort before a controlled pilot.
+
+\par\smallskip\noindent\textit{Codex assisted with data checks, figure preparation and drafting.}
+
+\FloatBarrier\clearpage
+\section*{Appendix --- References}
+\bibliographystyle{IEEEtran}\bibliography{references}
+\end{document}

@@ -7,20 +7,20 @@
   "board_scope": "active",
   "group": "Six Sigma",
   "my_role": "业务目标与项目统筹（6 号）",
-  "summary": "六岗内容已按认可模板合成25页英文报告审阅版：封面/一页摘要/六章/参考文献，6图11表8式16引用；表题间距已修，自动引用、关键数据与独立风险抽检已核。六人学号只在本地封面，公开稿无学号。12/1侧栏Canvas实核截止12/6 23:59及20–25页/11号字/双倍行距。本人及全组整稿通读、修订确认和正式提交仍待。",
-  "stage": "25页合稿已备｜本人及全组通读待确认",
-  "updated_at": "2026-12-01T12:45:49+08:00",
-  "reviewed_at": "2026-12-01",
-  "progress_as_of": "2026-12-01",
+  "summary": "已按本人12/3决定采纳4号修订并生成25页最终报告：IV-B/V-D/VI-B更新，Table IX复购率、Figure4和Equation8统一，6图11表8式17引用；本轮定向独立复核已完成，未新增训练或评分。公开稿无学号，含学号PDF/可编辑源只在本地。文件定稿与正式提交分开：12/3侧栏停登录页，最新Canvas增量待核，未正式上传。",
+  "stage": "25页最终文件已生成｜尚未正式提交",
+  "updated_at": "2026-12-03T16:54:21+08:00",
+  "reviewed_at": "2026-12-03",
+  "progress_as_of": "2026-12-03",
   "task_scope_complete": false,
   "next_action": {
-    "title": "本人及全组通读25页合稿，按页码返回必要修订；确认最终内容和报告提交代表，再作提交前核查及本人正式上传。",
-    "owner": "本人统筹与全组实际核阅",
+    "title": "使用12/3最终版做上传前核对，登录Canvas复核最新要求并确认报告提交代表；由本人执行正式上传及保存成功回执。",
+    "owner": "本人及确认后的提交代表",
     "basis": "proposed"
   },
   "blockers": [
-    "25页合稿尚待本人及全组实际通读、必要修订与最终内容认可。",
-    "正式报告提交代表及实际上传/成功回执待确认；尚未正式提交。"
+    "12/3侧栏Canvas当前需登录，最新公告/附件增量与上传前要求待回读。",
+    "正式报告提交代表、实际上传和成功回执尚未确认；文件最终版不等于已提交。"
   ],
   "tasks": [
     {
@@ -148,7 +148,7 @@
       "title": "最终报告与复现核验",
       "status": "in_progress",
       "owner": "全组",
-      "note": "六岗内容已按认可模板合成25页英文报告审阅版：封面/一页摘要/六章/参考文献，6图11表8式16引用；表题间距已修，自动引用、关键数据与独立风险抽检已核。六人学号只在本地封面，公开稿无学号。12/1侧栏Canvas实核截止12/6 23:59及20–25页/11号字/双倍行距。本人及全组整稿通读、修订确认和正式提交仍待。",
+      "note": "已按本人12/3决定采纳4号修订并生成25页最终报告：IV-B/V-D/VI-B更新，Table IX复购率、Figure4和Equation8统一，6图11表8式17引用；本轮定向独立复核已完成，未新增训练或评分。公开稿无学号，含学号PDF/可编辑源只在本地。文件定稿与正式提交分开：12/3侧栏停登录页，最新Canvas增量待核，未正式上传。",
       "evidence": [
         "local-team-guide",
         "report-page",
@@ -168,7 +168,9 @@
         "cover-status-20261201",
         "report-merge-20261201",
         "report-merge-review-20261201",
-        "report-merge-canvas-20261201"
+        "report-merge-canvas-20261201",
+        "report-final-20261203",
+        "report-final-review-20261203"
       ]
     },
     {
@@ -1772,6 +1774,46 @@
       "locator": "https://github.com/CercaTrovato/olist-repurchase-analysis/blob/main/research/report-merge-20261201/evidence/canvas-requirements-20261201.json",
       "observed_at": "2026-12-01",
       "sha256": "6e45f4c32e7097a4a46ebe749b5650906bb48821a7ca5f44eaa81b088b96cd41"
+    },
+    {
+      "id": "report-final-20261203",
+      "kind": "web",
+      "label": "12/3最终报告及可编辑源",
+      "locator": "https://github.com/CercaTrovato/olist-repurchase-analysis/blob/main/research/report-final-20261203/README.md",
+      "observed_at": "2026-12-03",
+      "sha256": "ea2ef3f9fc44fd95a6bac227bfeecca31b1078d873e2e2103478da4cd786605f"
+    },
+    {
+      "id": "report-final-pdf-20261203",
+      "kind": "web",
+      "label": "25页最终PDF（公开封面无学号）",
+      "locator": "https://github.com/CercaTrovato/olist-repurchase-analysis/blob/main/research/report-final-20261203/IS6400_Report.pdf",
+      "observed_at": "2026-12-03",
+      "sha256": "e4ccd7f65ed7b3de11f9e611b6b1f3416216b0a738feab53a5288a91a1a0ee70"
+    },
+    {
+      "id": "report-final-review-20261203",
+      "kind": "web",
+      "label": "本轮修改独立定向复核",
+      "locator": "https://github.com/CercaTrovato/olist-repurchase-analysis/blob/main/research/report-final-20261203/review/independent-review.md",
+      "observed_at": "2026-12-03",
+      "sha256": "b83a5346c68e174b7550e58145c5e0d8f12cd0d5ceafbb277a84cd23b37a5809"
+    },
+    {
+      "id": "report-final-change-20261203",
+      "kind": "web",
+      "label": "4号采纳与实际变更",
+      "locator": "https://github.com/CercaTrovato/olist-repurchase-analysis/blob/main/research/report-final-20261203/evidence/change-record.json",
+      "observed_at": "2026-12-03",
+      "sha256": "6da81b2befbd660f9c83d63e40a899f372faec31581b843e17cce2cecdc24d20"
+    },
+    {
+      "id": "report-final-canvas-20261203",
+      "kind": "web",
+      "label": "12/3Canvas侧栏访问状态",
+      "locator": "https://github.com/CercaTrovato/olist-repurchase-analysis/blob/main/research/report-final-20261203/evidence/canvas-access-20261203.json",
+      "observed_at": "2026-12-03",
+      "sha256": "b9050dae9bb2b63c88da3f38aa893b14347da1d85a1ef300bde591a35d23ac68"
     }
   ]
 }

@@ -1,0 +1,24 @@
+{
+  "date": "2026-12-03",
+  "request": "Adopt the supplied role04 revision, unify numbering and produce the final version.",
+  "source_sha256": "dc9fccf700cec9e63453feebd78b1a70069628fb694ec0dcde2b7e00c03054ce",
+  "baseline_public_pdf_sha256": "328a7b86be99b42451ae60f9c8cbb02cd0745f626b8cc8a09ee3060029457301",
+  "changed_sections": [
+    "IV-B Customer Segmentation",
+    "V-D Segment Coverage and Missed Buyers",
+    "VI-B Proposed Content Experiment"
+  ],
+  "other_body_sections": "byte-identical source text aside from cover date/final label",
+  "changes": [
+    "adopt revised prose",
+    "Table IX uses member repurchase rates; original hits remain in prose and Figure4",
+    "Delta estimate gets hat; Equation8",
+    "existing fixed-k and no-contact-control boundaries retained",
+    "UK spelling and percentage precision unified",
+    "add formal journal Rousseeuw1987 reference"
+  ],
+  "new_model_fits": 0,
+  "new_scores": 0,
+  "tables_and_figures_renumbered": "automatic labels retained",
+  "formal_submission": false
+}

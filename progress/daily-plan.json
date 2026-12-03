@@ -2,9 +2,9 @@
   "schema_version": 1,
   "assignment_id": "IS6400-A06",
   "course": "IS6400",
-  "as_of": "2026-12-01",
+  "as_of": "2026-12-03",
   "timezone": "Asia/Shanghai",
-  "source_revision": "d41a2579f991308f902e31b8719f52f56a36a61682913e05f2a7db6d8d762f19",
+  "source_revision": "ff334d4640752010f6b748575cc99b3d3222c1787348bf5f904ba56b7623ad80",
   "repository_url": "https://github.com/CercaTrovato/olist-repurchase-analysis",
   "stale": false,
   "scheduling_policy": {
@@ -50,6 +50,23 @@
       "date_state": "past_due_unverified"
     },
     {
+      "id": "date-report-full-read",
+      "title": "全组通读并确认报告定稿（建议）",
+      "owner": "全组；提交代表待确认",
+      "status": "planned",
+      "personal_action": "组织实际通读，收真实确认。",
+      "readiness": "ready",
+      "target": {
+        "value": "2026-12-05T21:00:00+08:00",
+        "precision": "datetime",
+        "basis": "proposed"
+      },
+      "blocked_by": [],
+      "estimated_minutes": null,
+      "observed_on": "2026-11-27",
+      "date_state": "next_7_days"
+    },
+    {
       "id": "date-slides-target",
       "title": "补存已提交 Slides 的独立回执（不重交）",
       "owner": "本人或实际提交人提供记录",
@@ -68,10 +85,10 @@
     },
     {
       "id": "delivery",
-      "title": "25页合稿已备，整稿认可与提交待完成",
+      "title": "25页最终文件已备，正式上传待完成",
       "owner": "全组；本人负责统筹",
       "status": "in_progress",
-      "personal_action": "本人及全组通读25页合稿，按页码返回必要修订；确认最终内容和报告提交代表，再作提交前核查及本人正式上传。",
+      "personal_action": "使用12/3最终版做上传前核对，登录Canvas复核最新要求并确认报告提交代表；由本人执行正式上传及保存成功回执。",
       "readiness": "ready",
       "target": {
         "value": null,
@@ -80,7 +97,7 @@
       },
       "blocked_by": [],
       "estimated_minutes": null,
-      "observed_on": "2026-12-01",
+      "observed_on": "2026-12-03",
       "date_state": "unscheduled"
     },
     {
@@ -102,10 +119,10 @@
     },
     {
       "id": "my-delivery",
-      "title": "本人下一步：通读25页合稿并统筹修订",
+      "title": "本人下一步：核Canvas并准备正式上传",
       "owner": "本人 · 统筹",
       "status": "in_progress",
-      "personal_action": "本人及全组通读25页合稿，按页码返回必要修订；确认最终内容和报告提交代表，再作提交前核查及本人正式上传。",
+      "personal_action": "使用12/3最终版做上传前核对，登录Canvas复核最新要求并确认报告提交代表；由本人执行正式上传及保存成功回执。",
       "readiness": "ready",
       "target": {
         "value": null,
@@ -114,27 +131,8 @@
       },
       "blocked_by": [],
       "estimated_minutes": null,
-      "observed_on": "2026-12-01",
+      "observed_on": "2026-12-03",
       "date_state": "unscheduled"
-    },
-    {
-      "id": "date-report-full-read",
-      "title": "全组通读并确认报告定稿（建议）",
-      "owner": "全组；提交代表待确认",
-      "status": "planned",
-      "personal_action": "组织实际通读，收真实确认。",
-      "readiness": "waiting_dependency",
-      "target": {
-        "value": "2026-12-05T21:00:00+08:00",
-        "precision": "datetime",
-        "basis": "proposed"
-      },
-      "blocked_by": [
-        "date-report-freeze"
-      ],
-      "estimated_minutes": null,
-      "observed_on": "2026-11-27",
-      "date_state": "next_7_days"
     },
     {
       "id": "date-report",

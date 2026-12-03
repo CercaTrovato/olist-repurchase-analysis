@@ -1,0 +1,25 @@
+{
+  "observed_date": "2026-12-01",
+  "method": "current-chat sidebar iab; read-only",
+  "assignment_url": "https://canvas.cityu.edu.hk/courses/71457/assignments/339541",
+  "due": "2026-12-06T23:59:00+08:00",
+  "submission_type": "file upload",
+  "points": 20,
+  "assignment_details": "No additional details",
+  "guideline_url": "https://canvas.cityu.edu.hk/courses/71457/files/15909539",
+  "guideline_pages_read": 2,
+  "pages": [
+    20,
+    25
+  ],
+  "font_size_pt": 11,
+  "double_spacing": true,
+  "cover_and_one_page_summary": true,
+  "references_count_in_limit": true,
+  "figures_tables_in_main_body": true,
+  "guideline_May_1_date_obsolete": true,
+  "announcements": "Six listed; newest Nov 5; no newer report-format notice observed",
+  "files_index": "redirected to modules; guideline reached through project module",
+  "formal_submission": false,
+  "attachment_byte_equality_checked": false
+}

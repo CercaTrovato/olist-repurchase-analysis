@@ -63,3 +63,8 @@ research/report-final-20261203/IEEEtran.cls whitespace=-blank-at-eol,-blank-at-e
 
 # Preserve the observed submission receipt and structured record bytes.
 submission/report-20261203/** -text
+
+# Preserve browser-publisher source and verified publication records.
+operations/browser-publisher-20261203/** -text
+# Retain the exact deployed client bytes, including its harmless final blank line.
+operations/browser-publisher-20261203/source/src/publish-client.mjs whitespace=-blank-at-eof

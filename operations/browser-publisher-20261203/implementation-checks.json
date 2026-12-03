@@ -1,0 +1,48 @@
+{
+  "project": "cityu-board-online",
+  "purpose": "Complete the authorized same-course publication in a normally validated browser; no challenge/session forgery.",
+  "new_publication_path": "/assets/publish.html",
+  "server_api_changed": "Existing upload-ticket route now recovers an already stored object only after size and SHA256 match, then marks the draft asset verified.",
+  "server_authentication_changed": false,
+  "member_or_owner_roles_changed": false,
+  "firewall_changed": false,
+  "cookie_or_challenge_tokens_copied": false,
+  "course_data_or_credential_literals_in_deployment": false,
+  "token_persistence": "none; original token used only in local private job and browser memory, then cleared",
+  "existing_tests_passed": 40,
+  "new_browser_flow_validation": "live publication and board verification pending",
+  "source_mirror_changes": [
+    {
+      "file": "_meta/assignment-board/online-source/src/publish.html",
+      "old_sha256": null,
+      "new_sha256": "bb457fae27939c1300da43696feb6e895ac52a5f56643196ea56169561f992bd"
+    },
+    {
+      "file": "_meta/assignment-board/online-source/src/publish-client.mjs",
+      "old_sha256": null,
+      "new_sha256": "8073c9c581498c6c551fe0e50076cdc7107e2d5080ff821ca09e0dcde74aeb01"
+    },
+    {
+      "file": "_meta/assignment-board/online-source/scripts/build.mjs",
+      "old_sha256": "b6e79ca50ecaba2df349d90a0666b7be77a7b0379074a227085e157e83f7afce",
+      "new_sha256": "7cf774b3c776dc688f8ccb9284e6ab456acf5025e7ed59bb99916ce674d1b585"
+    },
+    {
+      "file": "_meta/assignment-board/online-source/server/app.mjs",
+      "old_sha256": "cce9d4d52c4c9e0be977be2bcec7fc883ce69e8ab0d61e342087527766cb3875",
+      "new_sha256": "e1165223377d356ef6a2ce6d55af5a96e1e5b6efe2eddff6069140e68a765b17"
+    },
+    {
+      "file": "_meta/assignment-board/online-source/test/resume-upload.test.mjs",
+      "old_sha256": null,
+      "new_sha256": "a7a952841918d57cb6db6f27e7947a37141df3affea852b4de6c5be91a9db26b"
+    }
+  ],
+  "root_vault_git_committed": false,
+  "duplicate_recovery_tests": [
+    "matching bytes recovered",
+    "wrong digest rejected",
+    "wrong length rejected",
+    "missing bytes preserve error"
+  ]
+}

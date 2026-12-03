@@ -1,0 +1,14 @@
+import fs from 'node:fs/promises';import {execFileSync} from 'node:child_process';
+import {buildCourse} from 'file:///E:/AIworkspace/codex-workspace/cityu-board-online/scripts/export.mjs';
+const B='E:/AIworkspace/codex-workspace/cityu-board-online',S='E:/app-data/codex/scratchpad/is6400-submission-online-sync-20261203';
+const cfg=JSON.parse(await fs.readFile(B+'/.local/publisher.json','utf8')),policy=cfg.courses.find(x=>x.course==='IS6400');
+const data=await(await fetch(cfg.local_api||'http://127.0.0.1:8766/api/assignments')).json(),record=data.assignments.find(x=>x.id===policy.assignment_id);
+if(record.submission.status!=='submitted'||record.completion_percent!==100||!record.management.fresh||record.timeline.stale)throw Error('Local submission state not ready');
+const b=await buildCourse(record,policy,{cacheDir:cfg.cache_dir});
+const token=execFileSync('D:/anaconda3/python.exe',['-X','utf8',B+'/scripts/windows-secrets.py','read',B+'/.local/publish-token.dpapi'],{windowsHide:true,encoding:'utf8'}).trim();
+const assets=b.assets.map(({buffer,...meta})=>({...meta,...(/^(text\/|application\/(json|javascript))/.test(meta.mime)?{base64:buffer.toString('base64')}:{})}));
+if(!assets.every(x=>x.asset_id&&x.sha256&&x.mime))throw Error('Asset metadata schema changed');
+const job={course:'IS6400',displayState:record.stage,token,snapshot:b.snapshot,assets};
+await fs.writeFile(S+'/publish-job-private.json',JSON.stringify(job));
+await fs.writeFile(S+'/job-summary.json',JSON.stringify({course:'IS6400',state:record.stage,content_hash:b.snapshot.content_hash,assets:assets.length,included_text_bodies:assets.filter(x=>x.base64).length,body_policy:'Only text bodies included. Existing binary files must be reused by server verification; otherwise the client stops without commit.',private_job_bytes:(await fs.stat(S+'/publish-job-private.json')).size},null,2));
+console.log(await fs.readFile(S+'/job-summary.json','utf8'));

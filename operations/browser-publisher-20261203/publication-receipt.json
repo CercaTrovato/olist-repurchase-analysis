@@ -1,0 +1,101 @@
+{
+  "verified_at": "2026-12-03T20:39:57+08:00",
+  "course": "IS6400",
+  "state": "published",
+  "release": "975351b8-2b57-47a6-aa7f-8fb85a452152",
+  "content_hash": "c8bf0470f3ba4513f836380dabad06b798e89d1cced8cb8066743a7ced380ff8",
+  "files": 250,
+  "reused": 249,
+  "new_uploads": 1,
+  "browser": {
+    "observed_at": "2026-12-03T20:39:57+08:00",
+    "url": "https://cityu-board-online.vercel.app/",
+    "method": "current chat iab, actual refresh, project overview and IS6400 project brief; screenshot actually viewed",
+    "publication_endpoint_browser_result": {
+      "state": "published",
+      "active_release": "975351b8-2b57-47a6-aa7f-8fb85a452152",
+      "content_hash": "c8bf0470f3ba4513f836380dabad06b798e89d1cced8cb8066743a7ced380ff8",
+      "verified_assets": 250,
+      "reused_assets": 249,
+      "uploaded_assets": 1,
+      "credential_file_input_cleared": true
+    },
+    "rendered_publication_time": "2026/12/3 20:32:49",
+    "rendered_project_title": "IS6400 · 数据分析",
+    "rendered_project_status": "最终报告已提交，等待评分",
+    "rendered_submission_detail": "Submitted!、Dec 3 at 5:10pm、IS6400_SixSigma_Final_Report.pdf",
+    "rendered_delivery": "Slides、展示和最终报告已完成交付",
+    "rendered_receipt_node": "最终报告正式提交确认与回执",
+    "screenshot_sha256": "3c46fe411b317588e88e79070a1f6947433a9afae89219cc83f1f1291d62f429",
+    "grading_status": "unknown",
+    "private_member_ids_in_publication": false
+  },
+  "deployment": {
+    "id": "dpl_97KqVC3PjHSR4gQ6Qhhxqq7fj41V",
+    "url": "cityu-board-online-cmc1hyoq2-cercatrovato-5991s-projects.vercel.app",
+    "projectId": "prj_ptZKmClqANQezyQqYVcyOoH2WQqR",
+    "teamId": "team_2rZrewNI4g0Kj6vOf5Qge8Ik",
+    "target": "production",
+    "state": "READY",
+    "productionAlias": "cityu-board-online.vercel.app",
+    "testsPassed": 40,
+    "authenticationChanged": false,
+    "firewallChanged": false
+  },
+  "tests": {
+    "passed": 40,
+    "failed": 0
+  },
+  "security": {
+    "firewall_changed": false,
+    "authentication_or_course_roles_changed": false,
+    "challenge_cookie_copied_or_forged": false,
+    "credentials_or_course_data_in_deployment": false,
+    "actual_source_object_verified_before_recovery": [
+      {
+        "name": "README-shared.md",
+        "status": 200,
+        "expected_bytes": 4558,
+        "actual_bytes": 4558,
+        "sha256_matches": true
+      }
+    ]
+  },
+  "root_source_mirrors": [
+    {
+      "file": "_meta/assignment-board/online-source/src/publish.html",
+      "old_sha256": null,
+      "new_sha256": "bb457fae27939c1300da43696feb6e895ac52a5f56643196ea56169561f992bd"
+    },
+    {
+      "file": "_meta/assignment-board/online-source/src/publish-client.mjs",
+      "old_sha256": null,
+      "new_sha256": "8073c9c581498c6c551fe0e50076cdc7107e2d5080ff821ca09e0dcde74aeb01"
+    },
+    {
+      "file": "_meta/assignment-board/online-source/scripts/build.mjs",
+      "old_sha256": "b6e79ca50ecaba2df349d90a0666b7be77a7b0379074a227085e157e83f7afce",
+      "new_sha256": "7cf774b3c776dc688f8ccb9284e6ab456acf5025e7ed59bb99916ce674d1b585"
+    },
+    {
+      "file": "_meta/assignment-board/online-source/server/app.mjs",
+      "old_sha256": "cce9d4d52c4c9e0be977be2bcec7fc883ce69e8ab0d61e342087527766cb3875",
+      "new_sha256": "e1165223377d356ef6a2ce6d55af5a96e1e5b6efe2eddff6069140e68a765b17"
+    },
+    {
+      "file": "_meta/assignment-board/online-source/test/resume-upload.test.mjs",
+      "old_sha256": null,
+      "new_sha256": "a7a952841918d57cb6db6f27e7947a37141df3affea852b4de6c5be91a9db26b"
+    }
+  ],
+  "root_cityu_git_committed": false,
+  "private_job_cleanup": "Completed: exact local private job removed after success; browser input and token memory cleared.",
+  "source_git_before_fix": "e7a2237ddf61b4bed32d13ad7bd6cf404f26cf85",
+  "local": {
+    "submitted": true,
+    "completion_percent": 100,
+    "management_fresh": true,
+    "timeline_stale": false,
+    "warnings": []
+  }
+}

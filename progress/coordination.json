@@ -5,9 +5,9 @@
   "root_thread_id": "01a1b491-403e-7651-9aba-13e5b647af93",
   "model": "gpt-6.1-sol",
   "status": "ready_for_review",
-  "updated_at": "2026-12-03T16:54:21+08:00",
-  "summary": "已按本人12/3决定采纳4号修订并生成25页最终报告：IV-B/V-D/VI-B更新，Table IX复购率、Figure4和Equation8统一，6图11表8式17引用；本轮定向独立复核已完成，未新增训练或评分。公开稿无学号，含学号PDF/可编辑源只在本地。文件定稿与正式提交分开：12/3侧栏停登录页，最新Canvas增量待核，未正式上传。",
-  "report_path": "IS6400_Business_Data_Analytics/assignment/graded/A06-group-project/notes/supervision-final-20261203.md",
+  "updated_at": "2026-12-03T19:53:27+08:00",
+  "summary": "本人确认最终报告已提交，Canvas截图显示Submitted!、Dec 3 at 5:10pm、IS6400_SixSigma_Final_Report.pdf。25页最终文件及成功回执已归档；Slides已交和11/25展示完成事实保留。报告上传/成功回执待办已关闭，评分尚未确认；无需重新提交。",
+  "report_path": "IS6400_Business_Data_Analytics/assignment/graded/A06-group-project/notes/supervision-submitted-20261203.md",
   "decisions": [
     {
       "id": "IS6400-D01",

@@ -7,21 +7,18 @@
   "board_scope": "active",
   "group": "Six Sigma",
   "my_role": "业务目标与项目统筹（6 号）",
-  "summary": "已按本人12/3决定采纳4号修订并生成25页最终报告：IV-B/V-D/VI-B更新，Table IX复购率、Figure4和Equation8统一，6图11表8式17引用；本轮定向独立复核已完成，未新增训练或评分。公开稿无学号，含学号PDF/可编辑源只在本地。文件定稿与正式提交分开：12/3侧栏停登录页，最新Canvas增量待核，未正式上传。",
-  "stage": "25页最终文件已生成｜尚未正式提交",
-  "updated_at": "2026-12-03T16:54:21+08:00",
+  "summary": "本人确认最终报告已提交，Canvas截图显示Submitted!、Dec 3 at 5:10pm、IS6400_SixSigma_Final_Report.pdf。25页最终文件及成功回执已归档；Slides已交和11/25展示完成事实保留。报告上传/成功回执待办已关闭，评分尚未确认；无需重新提交。",
+  "stage": "最终报告已提交｜等待评分",
+  "updated_at": "2026-12-03T19:53:27+08:00",
   "reviewed_at": "2026-12-03",
   "progress_as_of": "2026-12-03",
-  "task_scope_complete": false,
+  "task_scope_complete": true,
   "next_action": {
-    "title": "使用12/3最终版做上传前核对，登录Canvas复核最新要求并确认报告提交代表；由本人执行正式上传及保存成功回执。",
-    "owner": "本人及确认后的提交代表",
+    "title": "保留最终文件与提交回执，等待评分或教师反馈。",
+    "owner": "本人",
     "basis": "proposed"
   },
-  "blockers": [
-    "12/3侧栏Canvas当前需登录，最新公告/附件增量与上传前要求待回读。",
-    "正式报告提交代表、实际上传和成功回执尚未确认；文件最终版不等于已提交。"
-  ],
+  "blockers": [],
   "tasks": [
     {
       "id": "briefing",
@@ -146,9 +143,9 @@
     {
       "id": "report",
       "title": "最终报告与复现核验",
-      "status": "in_progress",
+      "status": "done",
       "owner": "全组",
-      "note": "已按本人12/3决定采纳4号修订并生成25页最终报告：IV-B/V-D/VI-B更新，Table IX复购率、Figure4和Equation8统一，6图11表8式17引用；本轮定向独立复核已完成，未新增训练或评分。公开稿无学号，含学号PDF/可编辑源只在本地。文件定稿与正式提交分开：12/3侧栏停登录页，最新Canvas增量待核，未正式上传。",
+      "note": "本人确认最终报告已提交，Canvas截图显示Submitted!、Dec 3 at 5:10pm、IS6400_SixSigma_Final_Report.pdf。25页最终文件及成功回执已归档；Slides已交和11/25展示完成事实保留。报告上传/成功回执待办已关闭，评分尚未确认；无需重新提交。",
       "evidence": [
         "local-team-guide",
         "report-page",
@@ -170,7 +167,9 @@
         "report-merge-review-20261201",
         "report-merge-canvas-20261201",
         "report-final-20261203",
-        "report-final-review-20261203"
+        "report-final-review-20261203",
+        "report-submitted-20261203",
+        "report-submitted-receipt-20261203"
       ]
     },
     {
@@ -241,16 +240,18 @@
     },
     {
       "id": "report",
-      "title": "最终报告（正文未开始，需分工）",
+      "title": "最终报告（本人确认并有成功回执）",
       "due": "2026-12-06T23:59:00+08:00",
       "precision": "datetime",
       "kind": "submission",
-      "status": "todo",
-      "channel": "Canvas",
+      "status": "submitted",
+      "channel": "Canvas；本人确认，成功页显示12/3 17:10，账号未显示",
       "evidence": [
         "deadline-chat",
         "report-page",
-        "post-presentation-facts-20261126"
+        "post-presentation-facts-20261126",
+        "report-submitted-20261203",
+        "report-submitted-receipt-20261203"
       ]
     },
     {
@@ -387,47 +388,53 @@
     },
     {
       "id": "report-review",
-      "title": "报告合稿、复跑与核数（建议）",
-      "due": "2026-12-02T21:00:00+08:00",
-      "precision": "datetime",
+      "title": "历史建议：全组交叉检查（未另核，报告已提交）",
+      "due": null,
+      "precision": "unknown",
       "kind": "internal",
       "status": "todo",
-      "channel": "组内拟定",
+      "channel": "历史建议；不再作为提交前待办，不推定已实际通读。",
       "evidence": [
         "local-team-guide"
       ]
     },
     {
       "id": "report-freeze",
-      "title": "团队核准报告定稿（建议）",
+      "title": "本人指定最终文件已制作并提交",
       "due": "2026-12-04T18:00:00+08:00",
       "precision": "datetime",
       "kind": "internal",
-      "status": "todo",
-      "channel": "组内拟定",
+      "status": "done",
+      "channel": "12/3本人指定4号修订定稿，后确认提交；不推定逐人通读",
       "evidence": [
-        "local-team-guide"
+        "local-team-guide",
+        "report-final-20261203",
+        "report-submitted-20261203"
       ]
     },
     {
       "id": "report-target",
-      "title": "经确认的代表提交报告（建议）",
+      "title": "报告实际提交已完成（原内部建议目标）",
       "due": "2026-12-05T18:00:00+08:00",
       "precision": "datetime",
       "kind": "internal",
-      "status": "todo",
-      "channel": "组内拟定",
+      "status": "submitted",
+      "channel": "Canvas；本人确认，成功页显示12/3 17:10，账号未显示",
       "evidence": [
-        "local-team-guide"
+        "local-team-guide",
+        "report-submitted-20261203",
+        "report-submitted-receipt-20261203"
       ]
     }
   ],
   "submission": {
     "status": "submitted",
-    "note": "仅指Slides：本人11/15确认已提交Canvas；成功页/准确时刻/账号未独立核验。11/26本人确认11/25展示完成、没有老师反馈；最终报告正文未开始，未提交。",
+    "note": "Slides：本人11/15确认已交。课堂展示：本人确认11/25完成，无老师反馈。最终报告：12/3本人确认已提交，附Submitted成功截图、显示17:10及最终文件名；评分未知。",
     "evidence": [
       "ppt-final-user-confirmation",
-      "ppt-final-record"
+      "ppt-final-record",
+      "report-submitted-20261203",
+      "report-submitted-receipt-20261203"
     ]
   },
   "sources": [
@@ -1814,6 +1821,22 @@
       "locator": "https://github.com/CercaTrovato/olist-repurchase-analysis/blob/main/research/report-final-20261203/evidence/canvas-access-20261203.json",
       "observed_at": "2026-12-03",
       "sha256": "b9050dae9bb2b63c88da3f38aa893b14347da1d85a1ef300bde591a35d23ac68"
+    },
+    {
+      "id": "report-submitted-20261203",
+      "kind": "web",
+      "label": "报告已提交：本人确认及截图记录",
+      "locator": "https://github.com/CercaTrovato/olist-repurchase-analysis/blob/main/submission/report-20261203/submission-record.json",
+      "observed_at": "2026-12-03",
+      "sha256": "9caea0983946f7016f1388957ad11254ea92fad6e10a0b88e42950938c484fea"
+    },
+    {
+      "id": "report-submitted-receipt-20261203",
+      "kind": "web",
+      "label": "Canvas Submitted成功截图",
+      "locator": "https://github.com/CercaTrovato/olist-repurchase-analysis/blob/main/submission/report-20261203/receipt.png",
+      "observed_at": "2026-12-03",
+      "sha256": "3920019d425c67cc903593124f8dc4ad6ed9ffadda2cf23452d0cb8b1677f070"
     }
   ]
 }

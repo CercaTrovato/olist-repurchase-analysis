@@ -1,6 +1,6 @@
 # IS6400 · 项目时间线
 
-已按本人12/3决定采纳4号修订并生成25页最终报告：IV-B/V-D/VI-B更新，Table IX复购率、Figure4和Equation8统一，6图11表8式17引用；本轮定向独立复核已完成，未新增训练或评分。公开稿无学号，含学号PDF/可编辑源只在本地。文件定稿与正式提交分开：12/3侧栏停登录页，最新Canvas增量待核，未正式上传。
+本人确认最终报告已提交，Canvas截图显示Submitted!、Dec 3 at 5:10pm、IS6400_SixSigma_Final_Report.pdf。25页最终文件及成功回执已归档；Slides已交和11/25展示完成事实保留。报告上传/成功回执待办已关闭，评分尚未确认；无需重新提交。
 
 进度依据截至 2026-12-03；时区 Asia/Shanghai。完成日期未知时只记录核实日期。
 
@@ -34,34 +34,6 @@ v0.4 材料齐备。课程会话复跑最近购买／原版／加权三份名单
 - 开始／完成：未记录 ／ 未记录；核实日期：2026-11-25
 - 验收：✓ 评分入口已提供并检查；✓ 十月重新拟合所用配置可追溯；✓ 三份逐人名单复现一致；待补 交接说明准确交代重新拟合与四月已见
 - 依据：H04 v0.4 四月评分补件核验摘要
-
-### 25页最终文件已备，正式上传待完成 · `delivery`
-
-**正在推进** · 负责人：全组；本人负责统筹 · 尚未安排 · 日期未定
-
-已按本人12/3决定采纳4号修订并生成25页最终报告：IV-B/V-D/VI-B更新，Table IX复购率、Figure4和Equation8统一，6图11表8式17引用；本轮定向独立复核已完成，未新增训练或评分。公开稿无学号，含学号PDF/可编辑源只在本地。文件定稿与正式提交分开：12/3侧栏停登录页，最新Canvas增量待核，未正式上传。
-
-- 本环节交付：按同一版结论交 Slides、讲稿与报告，再核排练和提交回执。
-- 下一步：使用12/3最终版做上传前核对，登录Canvas复核最新要求并确认报告提交代表；由本人执行正式上传及保存成功回执。
-- 前置依赖：ppt-a-first-draft-review、date-slides
-- 开始／完成：未记录 ／ 未记录；核实日期：2026-12-03
-- 总监督可做：使用12/3最终版做上传前核对，登录Canvas复核最新要求并确认报告提交代表；由本人执行正式上传及保存成功回执。
-- 验收：待核 方法与最终评价已冻结；✓ Slides／讲稿已合并并核数；待核 正式提交回执已核验
-- 依据：课程当前进度记录及总监督管理复核；依据日期 2026-11-10；[A v2 认可状态：本人转述已核原消息](https://github.com/CercaTrovato/olist-repurchase-analysis/blob/07bfcac704da37deb34d15ebf7fe8b0e5e2e685e/slides/a-draft-20261115/decision.json)；[本人认可 A v3 与 3 号提交安排](https://github.com/CercaTrovato/olist-repurchase-analysis/blob/b688bda713ad80b55cff8e922b103ff95281768a/slides/a-v3-20261115/decision.json)；[本人确认提交与展示安排](https://github.com/CercaTrovato/olist-repurchase-analysis/blob/fc5186ecb804149cb5aad177d5c10dfb3b16fb85/slides/submitted-20261115/submission-record.json)；[11/23 最终13页展示准备与Q&A](https://github.com/CercaTrovato/olist-repurchase-analysis/blob/main/docs/presentation-prep-20261123/presentation-prep-20261123.md)
-
-### 本人下一步：核Canvas并准备正式上传 · `my-delivery`
-
-**正在推进** · 负责人：本人 · 统筹 · 尚未安排 · 日期未定
-
-已按本人12/3决定采纳4号修订并生成25页最终报告：IV-B/V-D/VI-B更新，Table IX复购率、Figure4和Equation8统一，6图11表8式17引用；本轮定向独立复核已完成，未新增训练或评分。公开稿无学号，含学号PDF/可编辑源只在本地。文件定稿与正式提交分开：12/3侧栏停登录页，最新Canvas增量待核，未正式上传。
-
-- 本环节交付：完成核对或交接，并将实际答复更新回任务记录。
-- 下一步：使用12/3最终版做上传前核对，登录Canvas复核最新要求并确认报告提交代表；由本人执行正式上传及保存成功回执。
-- 前置依赖：无已登记前置
-- 开始／完成：未记录 ／ 未记录；核实日期：2026-12-03
-- 总监督可做：使用12/3最终版做上传前核对，登录Canvas复核最新要求并确认报告提交代表；由本人执行正式上传及保存成功回执。
-- 验收：待核 已核对并登记实际结果或待回复内容
-- 依据：课程当前进度记录及总监督管理复核；依据日期 2026-11-10；[本人认可 A v3 与 3 号提交安排](https://github.com/CercaTrovato/olist-repurchase-analysis/blob/b688bda713ad80b55cff8e922b103ff95281768a/slides/a-v3-20261115/decision.json)；[本人确认提交与展示安排](https://github.com/CercaTrovato/olist-repurchase-analysis/blob/fc5186ecb804149cb5aad177d5c10dfb3b16fb85/slides/submitted-20261115/submission-record.json)；[11/23 最终13页展示准备与Q&A](https://github.com/CercaTrovato/olist-repurchase-analysis/blob/main/docs/presentation-prep-20261123/presentation-prep-20261123.md)
 
 ### 本人下一步：团队四月名单复现与交接说明 · `my-team-april`
 
@@ -132,12 +104,12 @@ v0.4 材料齐备。课程会话复跑最近购买／原版／加权三份名单
 
 ### 交叉核数、引用支持与证据补齐（建议） · `date-report-review`
 
-**正在推进** · 负责人：全组；提交代表待确认 · 2026-12-02T21:00:00+08:00 · 内部建议
+**进展待确认** · 负责人：全组；提交代表待确认 · 尚未安排 · 日期未定
 
-本轮4号修订已合入并独立定向复核；全组实际通读记录未另收到。
+历史内部通读/交叉检查建议未单独确认；最终报告已正式提交，不再作为当前提交前待办。
 
 - 本环节交付：报告合稿、复跑与核数（建议）
-- 下一步：使用12/3最终版做上传前核对，登录Canvas复核最新要求并确认报告提交代表；由本人执行正式上传及保存成功回执。
+- 下一步：仅有复盘需要时补记实际通读情况；当前等待评分。
 - 前置依赖：date-report-sections
 - 开始／完成：2026-12-01 ／ 未记录；核实日期：2026-12-03
 - 验收：待核 对应交件或活动有可核完成记录
@@ -184,6 +156,19 @@ v0.4 材料齐备。课程会话复跑最近购买／原版／加权三份名单
 - 验收：待核 仍缺的3/5号说明修订及实际确认已核；1–5号已收件另有历史依据
 - 依据：[本地后续结果与可视化](https://github.com/CercaTrovato/olist-repurchase-analysis/blob/main/docs/team/round-3-extension.md)
 
+### 全组通读并确认报告定稿（建议） · `date-report-full-read`
+
+**进展待确认** · 负责人：全组；提交代表待确认 · 尚未安排 · 日期未定
+
+历史内部通读/交叉检查建议未单独确认；最终报告已正式提交，不再作为当前提交前待办。
+
+- 本环节交付：全组真实审阅意见与定稿版本。
+- 下一步：仅有复盘需要时补记实际通读情况；当前等待评分。
+- 前置依赖：date-report-freeze
+- 开始／完成：未记录 ／ 未记录；核实日期：2026-12-03
+- 验收：待核 全组通读与版本确认有实际记录
+- 依据：已发布的六人协作与交付倒排
+
 ### 2号LIU Xiuqi报告子节与素材首稿（建议） · `write-role-02`
 
 **待核阅或修订** · 负责人：2号 · LIU Xiuqi · 2026-11-30T22:00:00+08:00 · 内部建议
@@ -224,47 +209,6 @@ v0.4 材料齐备。课程会话复跑最近购买／原版／加权三份名单
 - 依据：[本批回传与核收](https://github.com/CercaTrovato/olist-repurchase-analysis/blob/main/research/report-intake-20261201/AUDIT.md)
 
 ## 未来安排
-
-### 最终报告 · `date-report`
-
-**后续计划** · 负责人：全组；提交代表待确认 · 2026-12-06T23:59:00+08:00 · 正式截止
-
-本人确认最终报告正文未开始；本批完成前审计，尚需分工。12/6 23:59 HKT正式截止保留。
-
-- 本环节交付：最终报告
-- 下一步：本人评审审计R02范围单及六岗建议；先整理实验身份、修R3元数据、数据时间图和三期完整报告表，再确认正文分工；不默认开启新模型训练。
-- 前置依赖：scope、team-april
-- 开始／完成：未记录 ／ 未记录；核实日期：2026-11-26
-- 总监督可做：本人评审审计R02范围单及六岗建议；先整理实验身份、修R3元数据、数据时间图和三期完整报告表，再确认正文分工；不默认开启新模型训练。
-- 验收：待核 对应交件或活动有可核完成记录
-- 依据：11 月 7 日整理各课程作业截止时间表（已登录 Canvas 核对）；[Canvas 最终报告正式截止（沿用 11 月 7 日已核会话）](https://canvas.cityu.edu.hk/courses/71457/assignments/339541)
-
-### 经确认的代表提交报告（建议） · `date-report-target`
-
-**后续计划** · 负责人：全组；提交代表待确认 · 2026-12-06T18:00:00+08:00 · 内部建议
-
-渠道：组内拟定。这是交付节点；实际制作、审批和提交状态须分别核验。
-
-- 本环节交付：经确认的代表提交报告（建议）
-- 下一步：本人最终核准后由实际代表提交，保留23:59前缓冲与成功回执。
-- 前置依赖：date-report-full-read
-- 开始／完成：未记录 ／ 未记录；核实日期：2026-11-26
-- 验收：待核 对应交件或活动有可核完成记录
-- 依据：已发布的六人协作与交付倒排
-
-### 全组通读并确认报告定稿（建议） · `date-report-full-read`
-
-**后续计划** · 负责人：全组；提交代表待确认 · 2026-12-05T21:00:00+08:00 · 内部建议
-
-逐人读实际合稿，核本人内容/身份/贡献和关键结论；未发生不记已完成。
-
-- 本环节交付：全组真实审阅意见与定稿版本。
-- 下一步：本人协调全组实际通读与问题关闭。
-- 前置依赖：date-report-freeze
-- 开始／完成：未记录 ／ 未记录；核实日期：2026-11-27
-- 总监督可做：组织实际通读，收真实确认。
-- 验收：待核 全组通读与版本确认有实际记录
-- 依据：已发布的六人协作与交付倒排
 
 ## 已完成的阶段成果
 
@@ -334,6 +278,34 @@ v0.4 新增四月评分脚本、配置、逐人分数和结果表；19 项文件
 - 验收：✓ 一月H06前后表已收并有逐人核验记录；✓ 一月样本、群标记与2,937名额一致；✓ 全体与逐群汇总已核对一致
 - 依据：[最新团队进度与验收边界（固定 GitHub 版本）](https://github.com/CercaTrovato/olist-repurchase-analysis/blob/86d0ead3d597e571cdf4fe7c13501cf3216181d1/docs/team/current-status.md)；[H06 一月加权前后对照（固定 GitHub 版本）](https://github.com/CercaTrovato/olist-repurchase-analysis/blob/86d0ead3d597e571cdf4fe7c13501cf3216181d1/docs/team/evidence/h06-weighting-comparison.csv)
 
+### 最终报告正式提交已确认 · `delivery`
+
+**已完成所述交付** · 负责人：本人确认；实际提交账号未显示 · 尚未安排 · 日期未定
+
+本人确认最终报告已提交，Canvas截图显示Submitted!、Dec 3 at 5:10pm、IS6400_SixSigma_Final_Report.pdf。25页最终文件及成功回执已归档；Slides已交和11/25展示完成事实保留。报告上传/成功回执待办已关闭，评分尚未确认；无需重新提交。
+
+- 本环节交付：按同一版结论交 Slides、讲稿与报告，再核排练和提交回执。
+- 下一步：保留最终文件与提交回执，等待评分或教师反馈。
+- 前置依赖：ppt-a-first-draft-review、date-slides
+- 开始／完成：未记录 ／ 2026-12-03；核实日期：2026-12-03
+- 总监督可做：保留最终文件与提交回执，等待评分或教师反馈。
+- 验收：✓ 报告正式提交成功有本人确认及截图
+- 依据：课程当前进度记录及总监督管理复核；依据日期 2026-11-10；[A v2 认可状态：本人转述已核原消息](https://github.com/CercaTrovato/olist-repurchase-analysis/blob/07bfcac704da37deb34d15ebf7fe8b0e5e2e685e/slides/a-draft-20261115/decision.json)；[本人认可 A v3 与 3 号提交安排](https://github.com/CercaTrovato/olist-repurchase-analysis/blob/b688bda713ad80b55cff8e922b103ff95281768a/slides/a-v3-20261115/decision.json)；[本人确认提交与展示安排](https://github.com/CercaTrovato/olist-repurchase-analysis/blob/fc5186ecb804149cb5aad177d5c10dfb3b16fb85/slides/submitted-20261115/submission-record.json)；[11/23 最终13页展示准备与Q&A](https://github.com/CercaTrovato/olist-repurchase-analysis/blob/main/docs/presentation-prep-20261123/presentation-prep-20261123.md)；[报告提交成功页及记录](https://github.com/CercaTrovato/olist-repurchase-analysis/blob/main/submission/report-20261203/README.md)
+
+### 本人报告交付已完成，等待评分 · `my-delivery`
+
+**已完成所述交付** · 负责人：本人确认；实际提交账号未显示 · 尚未安排 · 日期未定
+
+本人确认最终报告已提交，Canvas截图显示Submitted!、Dec 3 at 5:10pm、IS6400_SixSigma_Final_Report.pdf。25页最终文件及成功回执已归档；Slides已交和11/25展示完成事实保留。报告上传/成功回执待办已关闭，评分尚未确认；无需重新提交。
+
+- 本环节交付：完成核对或交接，并将实际答复更新回任务记录。
+- 下一步：保留最终文件与提交回执，等待评分或教师反馈。
+- 前置依赖：无已登记前置
+- 开始／完成：未记录 ／ 2026-12-03；核实日期：2026-12-03
+- 总监督可做：保留最终文件与提交回执，等待评分或教师反馈。
+- 验收：✓ 报告正式提交成功有本人确认及截图
+- 依据：课程当前进度记录及总监督管理复核；依据日期 2026-11-10；[本人认可 A v3 与 3 号提交安排](https://github.com/CercaTrovato/olist-repurchase-analysis/blob/b688bda713ad80b55cff8e922b103ff95281768a/slides/a-v3-20261115/decision.json)；[本人确认提交与展示安排](https://github.com/CercaTrovato/olist-repurchase-analysis/blob/fc5186ecb804149cb5aad177d5c10dfb3b16fb85/slides/submitted-20261115/submission-record.json)；[11/23 最终13页展示准备与Q&A](https://github.com/CercaTrovato/olist-repurchase-analysis/blob/main/docs/presentation-prep-20261123/presentation-prep-20261123.md)；[报告提交成功页及记录](https://github.com/CercaTrovato/olist-repurchase-analysis/blob/main/submission/report-20261203/README.md)
+
 ### 最终 Slides 已提交（本人确认） · `date-slides`
 
 **已完成所述交付** · 负责人：本人确认已提交；实际提交账号未核 · 2026-11-15T23:59:00+08:00 · 正式截止
@@ -359,6 +331,20 @@ v0.4 新增四月评分脚本、配置、逐人分数和结果表；19 项文件
 - 开始／完成：未记录 ／ 2026-11-25；核实日期：2026-11-26
 - 验收：✓ 本人确认课堂展示已完成
 - 依据：11 月 7 日整理各课程作业截止时间表（已登录 Canvas 核对）；[本人确认提交与展示安排](https://github.com/CercaTrovato/olist-repurchase-analysis/blob/fc5186ecb804149cb5aad177d5c10dfb3b16fb85/slides/submitted-20261115/submission-record.json)；11/17本人提供最新分周截图：Week13第2组，下周三11/25；[本人11/26新事实回传](https://github.com/CercaTrovato/olist-repurchase-analysis/blob/main/docs/report-gap-audit-20261126/user-facts-20261126.json)
+
+### 最终报告正式提交已确认 · `date-report`
+
+**已完成所述交付** · 负责人：本人确认；实际提交账号未显示 · 2026-12-06T23:59:00+08:00 · 正式截止
+
+本人确认最终报告已提交，Canvas截图显示Submitted!、Dec 3 at 5:10pm、IS6400_SixSigma_Final_Report.pdf。25页最终文件及成功回执已归档；Slides已交和11/25展示完成事实保留。报告上传/成功回执待办已关闭，评分尚未确认；无需重新提交。
+
+- 本环节交付：最终报告
+- 下一步：保留最终文件与提交回执，等待评分或教师反馈。
+- 前置依赖：scope、team-april
+- 开始／完成：未记录 ／ 2026-12-03；核实日期：2026-12-03
+- 总监督可做：保留最终文件与提交回执，等待评分或教师反馈。
+- 验收：✓ 报告正式提交成功有本人确认及截图
+- 依据：11 月 7 日整理各课程作业截止时间表（已登录 Canvas 核对）；[Canvas 最终报告正式截止（沿用 11 月 7 日已核会话）](https://canvas.cityu.edu.hk/courses/71457/assignments/339541)；[报告提交成功页及记录](https://github.com/CercaTrovato/olist-repurchase-analysis/blob/main/submission/report-20261203/README.md)
 
 ### 统一数据、整体 EDA 与比较框架交接（建议） · `date-data-v1`
 
@@ -450,6 +436,20 @@ v0.4 新增四月评分脚本、配置、逐人分数和结果表；19 项文件
 - 开始／完成：未记录 ／ 2026-12-03；核实日期：2026-12-03
 - 验收：✓ 本人指定修订的最终文件已产生
 - 依据：已发布的六人协作与交付倒排
+
+### 最终报告正式提交已确认 · `date-report-target`
+
+**已完成所述交付** · 负责人：本人确认；实际提交账号未显示 · 2026-12-06T18:00:00+08:00 · 内部建议
+
+本人确认最终报告已提交，Canvas截图显示Submitted!、Dec 3 at 5:10pm、IS6400_SixSigma_Final_Report.pdf。25页最终文件及成功回执已归档；Slides已交和11/25展示完成事实保留。报告上传/成功回执待办已关闭，评分尚未确认；无需重新提交。
+
+- 本环节交付：经确认的代表提交报告（建议）
+- 下一步：保留最终文件与提交回执，等待评分或教师反馈。
+- 前置依赖：date-report-full-read
+- 开始／完成：未记录 ／ 2026-12-03；核实日期：2026-12-03
+- 总监督可做：保留最终文件与提交回执，等待评分或教师反馈。
+- 验收：✓ 报告正式提交成功有本人确认及截图
+- 依据：已发布的六人协作与交付倒排；[报告提交成功页及记录](https://github.com/CercaTrovato/olist-repurchase-analysis/blob/main/submission/report-20261203/README.md)
 
 ### Project Briefing · `history-briefing`
 
@@ -841,6 +841,19 @@ A/B对照材料和当时选择B的记录保留；后续反馈后改回A，当前
 - 开始／完成：2026-12-03 ／ 2026-12-03；核实日期：2026-12-03
 - 验收：✓ 指定修订已定稿并定向复核
 - 依据：[12/3最终报告](https://github.com/CercaTrovato/olist-repurchase-analysis/blob/main/research/report-final-20261203/README.md)
+
+### 报告正式提交确认与截图归档完成 · `report-submitted-20261203`
+
+**已完成所述交付** · 负责人：本人统一处理（Codex辅助） · 尚未安排 · 日期未定
+
+本人确认最终报告已提交，Canvas截图显示Submitted!、Dec 3 at 5:10pm、IS6400_SixSigma_Final_Report.pdf。25页最终文件及成功回执已归档；Slides已交和11/25展示完成事实保留。报告上传/成功回执待办已关闭，评分尚未确认；无需重新提交。
+
+- 本环节交付：Canvas成功截图、结构化提交记录与Git/本地回读。
+- 下一步：保留最终文件与提交回执，等待评分或教师反馈。
+- 前置依赖：report-final-20261203
+- 开始／完成：2026-12-03 ／ 2026-12-03；核实日期：2026-12-03
+- 验收：✓ 本人确认与Submitted截图已保存
+- 依据：[报告提交回执](https://github.com/CercaTrovato/olist-repurchase-analysis/blob/main/submission/report-20261203/README.md)
 
 ## 维护约定
 
